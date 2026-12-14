@@ -498,5 +498,13 @@
   {
     "slug": "mealu",
     "title": "밀루(Mealu) 개인정보처리방침"
+  },
+  {
+    "slug": "gulchak",
+    "title": "굴착: 땅속 모험 개인정보처리방침",
+    "langs": [
+      "ko",
+      "en"
+    ]
   }
 ]
