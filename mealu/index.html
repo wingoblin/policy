@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>밀루(Mealu) 개인정보처리방침 · 네모팩토리</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0 auto; max-width: 720px; padding: 32px 20px 80px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", sans-serif;
+    font-size: 16px; line-height: 1.75;
+    color: #222; background: #fff;
+    word-break: keep-all; overflow-wrap: anywhere;
+  }
+  h1 { font-size: 26px; line-height: 1.4; margin: 32px 0 8px; }
+  h2 { font-size: 19px; line-height: 1.45; margin: 32px 0 8px; padding-top: 8px; border-top: 1px solid #eee; }
+  h3 { font-size: 17px; margin: 24px 0 6px; }
+  p, ul, ol { margin: 10px 0; }
+  ul, ol { padding-left: 22px; }
+  li { margin: 4px 0; }
+  a { color: #1a5fd0; }
+  table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 15px; }
+  th, td { border: 1px solid #ddd; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #f6f7f9; }
+  code { background: #f2f3f5; padding: 1px 5px; border-radius: 4px; font-size: 14px; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid #eee; font-size: 13px; color: #888; }
+  footer a { color: #888; }
+  /* 언어 탭 — JS 가 없으면 탭을 숨기고 모든 언어를 그냥 다 보여준다 */
+  .langs { display: none; }
+  .langs a {
+    display: inline-block; padding: 6px 14px; margin: 0 6px 6px 0;
+    border: 1px solid #ddd; border-radius: 999px;
+    font-size: 14px; text-decoration: none; color: #555;
+  }
+  .langs a.on { background: #222; border-color: #222; color: #fff; }
+  html.js .langs { display: block; margin-bottom: 8px; }
+  html.js .lang { display: none; }
+  html.js .lang.on { display: block; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e3e5e8; background: #16181c; }
+    h2 { border-top-color: #2a2d33; }
+    a { color: #7aa7f0; }
+    th, td { border-color: #2a2d33; }
+    th { background: #1e2126; }
+    code { background: #22262c; }
+    footer { border-top-color: #2a2d33; color: #7d8188; }
+    .langs a { border-color: #333840; color: #b9bec6; }
+    .langs a.on { background: #e3e5e8; border-color: #e3e5e8; color: #16181c; }
+  }
+</style>
+<script>
+  // 탭이 그려지기 전에 붙여야 언어가 바뀌며 깜빡이지 않는다
+  document.documentElement.className = 'js';
+  addEventListener('DOMContentLoaded', function () {
+    var secs = document.querySelectorAll('.lang');
+    if (!secs.length) return;
+    var have = [].map.call(secs, function (s) { return s.dataset.lang; });
+    function pick() {
+      var want = location.hash.slice(1);
+      if (!want) {
+        // 닻이 없으면 브라우저 언어로 고른다 — 스토어 목록에서 맨 주소로 들어오는 길이다.
+        // 중국어만 두 글자로 못 자른다. zh-TW·zh-HK·zh-Hant-* 는 번체, zh-CN·zh-SG 는 간체라
+        // 같은 'zh' 로 묶으면 간체 사용자에게 번체 판을 보여주게 된다(앱의 locale.ts 와 같은 판정).
+        var nav = navigator.language || 'en';
+        want = /^zh/i.test(nav) && /(Hant|TW|HK|MO)/i.test(nav) ? 'zhHant' : nav.slice(0, 2);
+      }
+      // 없는 언어로 들어오면 영문 — 첫 구역(한국어)으로 떨구면 간체·프랑스어 기기가 한글 방침을 본다.
+      return have.indexOf(want) >= 0 ? want : have.indexOf('en') >= 0 ? 'en' : have[0];
+    }
+    function show() {
+      var on = pick();
+      [].forEach.call(secs, function (s) { s.classList.toggle('on', s.dataset.lang === on); });
+      [].forEach.call(document.querySelectorAll('.langs a'), function (a) {
+        a.classList.toggle('on', a.hash.slice(1) === on);
+      });
+      document.documentElement.lang = on;
+    }
+    addEventListener('hashchange', show);
+    show();
+  });
+</script>
+</head>
+<body>
+<h1>밀루(Mealu) 개인정보처리방침</h1>
+
+<p><strong>시행일:</strong> 2026년 12월 14일<br /><strong>문의:</strong> contact@nemofactory.co.kr</p>
+
+<p><strong>한 줄 요약</strong><br />밀루는 <strong>회원가입도 로그인도 없고, 이용자의 기록을 모아 두는 저희 서버가 없습니다.</strong> 체중과 식단, 몸 정보, 걸음 수는 <strong>이용자의 기기에 저장</strong>됩니다. 예외는 하나입니다. 이용자가 「사진 칼로리」를 쓰면 <strong>그때 찍거나 고른 음식 사진</strong>이 칼로리를 읽기 위해 저희 서버를 거쳐 구글로 전송되며, 저희는 그 사진을 저장하지 않습니다(5항). 광고와 분석 도구는 없습니다.</p>
+
+<h2>1. 저희가 모으는 개인정보</h2>
+<p>이름, 연락처, 이메일, 결제정보를 받지 않으며, 계정 기능이 없습니다. 이용자가 앱에 적은 체중, 식단, 몸 정보는 저희에게 전송되지 않습니다. 음식 사진은 5항의 경우에만 저희 서버를 거쳐 구글로 전송되며, 저희가 따로 모아 두지 않습니다. 문의 메일을 보내시면 메일 주소와 내용을 문의를 확인하고 답하는 데에만 쓰고, 확인하는 즉시 지웁니다.</p>
+
+<h2>2. 기기에 저장되는 것</h2>
+<p>아래 값은 기기의 앱 전용 저장소에 저장됩니다.</p>
+<ul>
+<li><strong>체중 기록</strong>: 날짜, 체중, 메모, 건강 앱에서 가져온 기록인지 여부</li>
+<li><strong>식단 기록</strong>: 날짜, 끼니, 음식 이름과 양, 칼로리, 탄수화물, 단백질, 지방, 이용자가 붙인 사진</li>
+<li><strong>몸 정보</strong>: 성별, 태어난 해, 키, 활동량, 시작 체중과 목표 체중, 하루 칼로리. 하루 칼로리와 목표까지 걸리는 때를 계산하는 데에만 씁니다.</li>
+<li><strong>걸음 잠금</strong>: 하루 걸음 목표, 켜짐 여부, 잠글 앱. 아이폰에서는 애플이 준 알아볼 수 없는 토큰만 저장하고, 안드로이드에서는 고른 앱의 패키지 이름을 저장합니다.</li>
+<li><strong>설정</strong>: 식단 알림 시각, 화면 밝기, 건강 앱 권한을 물었는지와 가져오지 않을 날짜</li>
+<li><strong>구독 상태</strong>: 이용 중인 구독의 종류와 오늘 읽은 사진 수. 카드번호 같은 결제정보는 들어 있지 않습니다.</li>
+</ul>
+<p>아이폰에서는 걸음 잠금 화면을 띄우는 데 필요한 값을 이 앱만 쓰는 공유 저장소에도 둡니다. 휴대폰의 자체 백업(아이클라우드, 구글 백업)을 켜 두셨다면 앱의 기록이 이용자 본인의 백업에 함께 담길 수 있습니다. 저희는 그 백업을 볼 수 없습니다.</p>
+
+<h2>2-1. 백업 파일</h2>
+<p>MY 의 「백업과 복원」에서 백업 파일을 만들면 체중, 식단, 몸 정보, 설정이 한 파일에 담기고, 고르신 경우 식단 사진도 함께 담깁니다. 파일은 휴대폰의 공유 창으로 이용자가 고른 곳(파일 앱, 메일, 클라우드 등)에 저장되며, 저희에게는 전송되지 않습니다. 파일은 암호화되어 있지 않으니 믿을 수 있는 곳에 보관해 주세요. 복원할 때는 이용자가 고른 백업 파일만 읽습니다.</p>
+
+<h2>3. 건강 정보</h2>
+<p>이용자가 허락하면 아이폰은 Apple 건강, 안드로이드는 헬스 커넥트에서 <strong>걸음 수와 최근 30일의 체중을 읽기만</strong> 합니다. 건강 앱에 값을 쓰지 않습니다.</p>
+<ul>
+<li>걸음 목표와 체중 기록을 보여 주고 하루 칼로리를 계산하는 데에만 씁니다.</li>
+<li>기기 밖으로 보내지 않습니다. 광고나 마케팅에 쓰지 않고, 제3자에게 제공하거나 판매하지 않습니다.</li>
+<li>허락하지 않아도 직접 적어서 쓸 수 있습니다. 허락은 건강 앱이나 헬스 커넥트에서 언제든 거둘 수 있습니다.</li>
+</ul>
+
+<h2>4. 걸음 수와 앱 잠금</h2>
+<p>걸음 목표를 채우기 전까지 이용자가 고른 앱을 잠그는 기능입니다. 켠 경우에만 동작하며, 여기서 읽은 값은 기기 밖으로 나가지 않습니다.</p>
+<ul>
+<li><strong>걸음 수</strong>: 기기의 걸음 센서로 셉니다. 위치는 읽지 않습니다.</li>
+<li><strong>아이폰</strong>: 애플의 스크린 타임 기능을 씁니다. 앱을 고르는 화면은 애플이 띄우고, 저희는 어떤 앱을 골랐는지 알 수 없습니다. 본인 기기를 관리하는 용도로만 요청합니다.</li>
+<li><strong>안드로이드</strong>: 홈 화면에 있는 앱의 이름과 아이콘을 읽어 고르게 하고, 잠금이 켜진 동안 지금 맨 앞에 있는 앱이 무엇인지 확인해 잠근 앱이면 그 위에 잠금 화면을 띄웁니다. 앱 안에서 무엇을 했는지, 무엇을 입력했는지는 읽지 않습니다. 접근성 서비스는 쓰지 않습니다.</li>
+</ul>
+
+<h2>5. 사진 칼로리</h2>
+<p>구독 기능인 「사진 칼로리」는 음식 사진을 저희 서버를 거쳐 구글의 인공지능 서비스(Gemini)로 보내 음식 이름과 양, 칼로리, 영양소를 추정합니다. <strong>처음 쓸 때 동의를 받고, 동의하지 않으면 사진을 보내지 않습니다.</strong> 동의하지 않아도 식단을 직접 적고 사진을 붙이는 것은 그대로 할 수 있습니다.</p>
+<ul>
+<li><strong>보내는 것</strong>: 그때 찍거나 고른 음식 사진(크기를 줄여 보냄), 구독이 유효한지와 하루 사용 횟수를 확인하는 값. 체중, 몸 정보, 걸음 수, 다른 기록은 함께 보내지 않습니다. 통신 과정에서 접속 IP 가 전달됩니다.</li>
+<li><strong>거치는 곳</strong>: 저희 서버(Render Services, Inc. 의 클라우드에서 운영). 사진을 구글로 넘기고 결과를 돌려주는 일만 합니다.</li>
+<li><strong>받는 곳</strong>: Google LLC (Gemini API)</li>
+<li><strong>쓰는 목적</strong>: 사진 속 음식의 칼로리와 영양소 추정, 구독 확인, 오남용 방지</li>
+<li><strong>보관</strong>: 저희 서버는 사진과 분석 결과를 저장하지 않고, 결과를 돌려주면 바로 버립니다. 하루 사용 횟수를 세는 값은 그날이 지나면 지웁니다. 구글은 유료 API 약관에 따라 이 사진을 모델 학습에 쓰지 않으며, 부정 사용 감시를 위해 정해진 기간 동안 기록을 보관할 수 있습니다.</li>
+</ul>
+<p>음식이 아닌 사람 얼굴이나 문서가 함께 찍히지 않게 주의해 주세요. 결과는 추정값이라 실제와 다를 수 있으며, 이용자가 고칠 수 있습니다.</p>
+
+<h2>6. 건강에 관한 안내</h2>
+<p>밀루의 칼로리와 한마디는 이용자가 적은 기록으로 계산한 참고용 정보입니다. 진단이나 치료를 위한 것이 아닙니다. 질환이 있거나 임신 중이면 의료진과 상의해 주세요.</p>
+
+<h2>7. 구독과 결제</h2>
+<p>결제는 애플 App Store 와 Google Play 가 처리합니다. 저희는 카드번호 같은 결제정보를 받지 않으며, 앱은 구독이 유효한지만 스토어에 확인합니다.</p>
+
+<h2>8. 광고와 분석</h2>
+<p>광고가 없고, 분석 도구와 충돌 보고 도구도 넣지 않았습니다. 광고 식별자를 읽지 않습니다.</p>
+
+<h2>9. 앱이 인터넷으로 보내는 요청</h2>
+<ul>
+<li><strong>사진 칼로리</strong>: 5항의 사진 전송(저희 서버를 거쳐 구글로)</li>
+<li><strong>스토어</strong>: 가격 확인, 구독, 구매 복원, 구독 상태 확인</li>
+</ul>
+<p>체중과 식단 기록, 그래프, 걸음 잠금은 인터넷 없이 기기 안에서 동작합니다.</p>
+
+<h2>10. 앱 접근 권한</h2>
+<p>모두 선택 권한이며, 허락하지 않아도 나머지 기능은 쓸 수 있습니다.</p>
+<p><strong>공통</strong></p>
+<ul>
+<li><strong>카메라</strong>: 먹은 음식을 찍어 기록하려고</li>
+<li><strong>사진</strong>: 먹은 음식 사진을 골라 기록하려고</li>
+<li><strong>알림</strong>: 이용자가 켠 식단 알림을 보내려고. 안드로이드에서는 걸음 잠금이 켜져 있다는 표시에도 씁니다.</li>
+<li><strong>건강 정보(걸음, 체중 읽기)</strong>: 3항</li>
+</ul>
+<p><strong>아이폰</strong></p>
+<ul>
+<li><strong>동작 및 피트니스</strong>: 걸음 수를 세어 걸음 목표를 보여 주고, 다 걸으면 잠근 앱을 풀려고</li>
+<li><strong>스크린 타임</strong>: 고른 앱을 잠그려고</li>
+</ul>
+<p><strong>안드로이드</strong></p>
+<ul>
+<li><strong>신체 활동</strong>: 걸음 수를 세려고</li>
+<li><strong>사용정보 접근</strong>: 지금 앞에 있는 앱이 잠근 앱인지 확인하려고</li>
+<li><strong>다른 앱 위에 표시</strong>: 잠근 앱 위에 잠금 화면을 띄우려고</li>
+<li><strong>포그라운드 서비스, 부팅 완료</strong>: 앱을 닫거나 휴대폰을 껐다 켜도 잠금을 이어 가려고</li>
+</ul>
+<p>마이크, 위치, 연락처에는 접근하지 않습니다.</p>
+
+<h2>11. 보관과 삭제</h2>
+<ul>
+<li>체중과 식단은 앱에서 하나씩 지울 수 있습니다.</li>
+<li>앱을 삭제하면 기기에 저장된 값이 모두 지워집니다. 휴대폰 자체 백업이나 이용자가 만든 백업 파일에 담긴 기록은 그곳에서 따로 지워야 합니다.</li>
+<li>앱을 삭제해도 구독은 해지되지 않습니다. 스토어의 구독 설정에서 해지해 주세요.</li>
+</ul>
+
+<h2>12. 처리위탁과 국외 이전</h2>
+<p>사진 칼로리를 쓰는 경우에만 해당합니다. 개인정보를 판매하지 않습니다.</p>
+<ul>
+<li><strong>받는 곳</strong>: Render Services, Inc. (서버 운영, 문의: render.com/privacy), Google LLC (사진 분석, 문의: policies.google.com/privacy)</li>
+<li><strong>나라</strong>: 미국 등 두 회사의 데이터 센터가 있는 나라</li>
+<li><strong>옮기는 때와 방법</strong>: 이용자가 사진 읽기를 누를 때 암호화된 통신으로 전송</li>
+<li><strong>항목과 목적, 보관</strong>: 5항과 같습니다</li>
+<li><strong>거부하는 방법</strong>: 처음 묻는 화면에서 동의하지 않거나, 사진 칼로리를 쓰지 않으면 됩니다. 식단은 직접 적을 수 있습니다.</li>
+</ul>
+
+<h2>13. 만 14세 미만 아동</h2>
+<p>밀루는 만 14세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 알면서 모으지 않습니다.</p>
+
+<h2>14. 이용자의 권리</h2>
+<p>이용자는 개인정보의 열람, 정정, 삭제, 처리정지를 요구할 수 있습니다. 기기에 저장된 값은 앱에서 직접 보고 고치고 지울 수 있습니다. 그 밖의 요청은 contact@nemofactory.co.kr 로 보내 주세요.</p>
+
+<h2>15. 안전성 확보 조치</h2>
+<p>기록은 다른 앱이 읽을 수 없는 앱 전용 저장소에 두며, 인터넷으로 보내는 요청은 암호화된 통신을 씁니다.</p>
+
+<h2>16. 방침 변경</h2>
+<p>이 방침이 바뀌면 이 페이지에 시행일을 고쳐 알립니다. 바뀐 방침은 이 페이지에 올린 날부터 효력이 생깁니다.</p>
+
+<h2>17. 개인정보 보호책임자와 문의</h2>
+<ul>
+<li>제작자: 네모팩토리 (Nemo Factory)</li>
+<li>개인정보 보호책임자: 앱 제작자 본인</li>
+<li>문의: contact@nemofactory.co.kr</li>
+</ul>
+
+<h2>18. 권익침해 구제 방법</h2>
+<ul>
+<li>개인정보침해 신고센터: privacy.kisa.or.kr / 국번없이 118</li>
+<li>개인정보 분쟁조정위원회: kopico.go.kr / 1833-6972</li>
+<li>대검찰청 사이버수사과: spo.go.kr / 국번없이 1301</li>
+<li>경찰청 사이버수사국: ecrm.police.go.kr / 국번없이 182</li>
+</ul>
+
+<footer>
+  ⓒ Nemo Factory · 문의 <a href="mailto:contact@nemofactory.co.kr">contact@nemofactory.co.kr</a><br>
+  <a href="../">전체 목록</a>
+</footer>
+</body>
+</html>
