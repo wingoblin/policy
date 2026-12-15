@@ -497,7 +497,13 @@
   },
   {
     "slug": "mealu",
-    "title": "밀루(Mealu) 개인정보처리방침"
+    "title": "밀루(Mealu) 개인정보처리방침",
+    "langs": [
+      "ko",
+      "en",
+      "ja",
+      "zhHant"
+    ]
   },
   {
     "slug": "gulchak",

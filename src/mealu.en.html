@@ -1,0 +1,143 @@
+<h1>Mealu Privacy Policy</h1>
+
+<p><strong>Effective date:</strong> December 16, 2026<br /><strong>Contact:</strong> contact@nemofactory.co.kr</p>
+
+<p><strong>Summary</strong><br />Mealu has <strong>no sign-up or login, and we run no server that collects your records.</strong> Your weight, meals, body details and step counts are <strong>stored on your device</strong>. There is one exception: when you use "Photo Calories", <strong>the food photo you take or pick at that moment</strong> is sent through our server to Google to read its calories, and we do not store that photo (Section 5). When you save a photo result, only an anonymous numeric record used to improve calorie estimates is kept (Section 5-1). There are no ads and no analytics tools.</p>
+
+<h2>1. Personal information we collect</h2>
+<p>We do not collect your name, phone number, email or payment information, and there are no accounts. The weight, meals and body details you enter are not sent to us. Food photos are sent through our server to Google only in the case described in Section 5, and we do not keep them (except the anonymous correction record in Section 5-1). If you email us, we use your address and message only to read and answer it, and delete them as soon as we have handled it.</p>
+
+<h2>2. What is stored on your device</h2>
+<p>The following values are stored in the app's private storage on your device.</p>
+<ul>
+<li><strong>Weight records</strong>: date, weight, note, and whether the record came from a health app</li>
+<li><strong>Meal records</strong>: date, meal, food names and amounts, calories, carbohydrates, protein, fat, and photos you attach</li>
+<li><strong>Body details</strong>: sex, birth year, height, activity level, starting and goal weight, daily calories. Used only to calculate your daily calories and when you may reach your goal.</li>
+<li><strong>Step lock</strong>: daily step goal, whether it is on, and the apps to lock. On iPhone we store only the unreadable tokens Apple provides; on Android we store the package names of the apps you chose.</li>
+<li><strong>Settings</strong>: meal reminder times, screen brightness, whether health app permission was asked, and dates not to import</li>
+<li><strong>Subscription status</strong>: your subscription type and the number of photos read today. No payment information such as card numbers.</li>
+</ul>
+<p>On iPhone, values needed to show the step lock screen are also kept in a shared storage used only by this app. If your phone's own backup (iCloud, Google Backup) is on, app records may be included in your own backup. We cannot see that backup.</p>
+
+<h2>2-1. Backup files</h2>
+<p>When you create a backup file under "Backup &amp; Restore" in MY, your weight, meals, body details and settings are saved in one file, along with meal photos if you choose. The file is saved through your phone's share sheet to a place you pick (Files, mail, cloud, etc.) and is not sent to us. The file is not encrypted, so keep it somewhere you trust. When restoring, the app reads only the backup file you pick.</p>
+
+<h2>3. Health information</h2>
+<p>With your permission, Mealu <strong>only reads step counts and the last 30 days of weight</strong> from Apple Health on iPhone or Health Connect on Android. It does not write to health apps.</p>
+<ul>
+<li>Used only to show your step goal and weight records and to calculate daily calories.</li>
+<li>Never sent off your device. Not used for ads or marketing, and never shared with or sold to third parties.</li>
+<li>You can enter values yourself without granting permission. You can withdraw permission at any time in Health or Health Connect.</li>
+</ul>
+
+<h2>4. Step counts and app lock</h2>
+<p>This feature locks apps you choose until you reach your step goal. It works only when you turn it on, and the values it reads never leave your device.</p>
+<ul>
+<li><strong>Step count</strong>: counted with the device's step sensor. Location is not read.</li>
+<li><strong>iPhone</strong>: uses Apple's Screen Time features. Apple shows the app picker, and we cannot see which apps you chose. Requested only to manage your own device.</li>
+<li><strong>Android</strong>: reads the names and icons of apps on your home screen so you can choose, and while the lock is on checks which app is in front and, if it is a locked app, shows the lock screen over it. It does not read what you do or type inside apps. No accessibility service is used.</li>
+</ul>
+
+<h2>5. Photo Calories</h2>
+<p>"Photo Calories", a subscription feature, sends a food photo through our server to Google's AI service (Gemini) to estimate food names, amounts, calories and nutrients. <strong>The photo is sent to Google (Google AI) to read its calories and deleted from our server right after it is read. Using Photo Calories means you agree to sending the photo this way.</strong> If you do not want this, simply do not use Photo Calories; you can still log meals by hand and attach photos.</p>
+<ul>
+<li><strong>What is sent</strong>: the food photo you take or pick at that moment (resized), a store purchase proof to check your subscription, a device check value to confirm it is the genuine app (App Attest on iPhone, Play Integrity on Android), and an install check value used to count the in-app 7-day free period and daily uses. Weight, body details, steps and other records are not sent. Your IP address is passed along in the connection.</li>
+<li><strong>Passes through</strong>: our server (run on the cloud of Render Services, Inc.). It only forwards the photo to Google and returns the result.</li>
+<li><strong>Recipient</strong>: Google LLC (Gemini API)</li>
+<li><strong>Purpose</strong>: estimating calories and nutrients of food in the photo, checking the subscription, preventing abuse</li>
+<li><strong>Retention</strong>: our server does not store photos or results and discards them as soon as the result is returned. Only the anonymous numeric record kept when you save a result is used to improve calorie estimates (Section 5-1). The daily use count is deleted when the day is over. To count the in-app 7-day free period, the first-use time of each install is kept only in server memory, together with an unreadable transformed install value; it is not stored in a database and disappears when the server restarts. Subscription check results are remembered for 10 minutes only. Under its paid API terms Google does not use these photos to train models, and may keep logs for a set period to monitor abuse.</li>
+</ul>
+<p>Please avoid capturing people's faces or documents along with food. <strong>Calories and nutrients are reference values guessed by AI from the photo, may differ from reality, and are not intended for medical or nutritional diagnosis.</strong> You can correct the results.</p>
+
+<h2>5-1. Accuracy improvement record</h2>
+<p>When you save a Photo Calories result to your meals, the app sends our server one anonymous numeric line per food. It is used only to see how far estimates were from reality and to improve calorie estimates in the next version.</p>
+<ul>
+<li><strong>What is sent</strong>: food database number (or, if none, the food type name in English), food category and cooking method, estimated amount (g) and calories, the portion you chose (small, regular, large) and whether "oily" was set, whether the food was removed or added by you, saved amount and calories, version number of the method used, and app language and region setting</li>
+<li><strong>Not sent</strong>: photos, food names you typed, weight and body details, or any value identifying an install or device. Nothing that shows whose record it is is attached.</li>
+<li><strong>Where it is kept</strong>: there is no separate database. It remains as one line in the operating logs of our server (Render Services, Inc.).</li>
+<li><strong>Retention period</strong>: it stays in the server operating logs for <strong>up to 30 days</strong> and is then deleted automatically (Render's log retention period).</li>
+<li><strong>How to opt out</strong>: it is not sent if you do not use Photo Calories, or if you log meals by hand without saving the result.</li>
+</ul>
+
+<h2>6. Health notice</h2>
+<p>Mealu's calories and tips are reference information calculated from records you enter or guessed by AI from photos. They are not for diagnosis or treatment. If you have a medical condition or are pregnant, please consult a healthcare professional.</p>
+
+<h2>7. Subscriptions and payment</h2>
+<p>Payments are handled by Apple's App Store and Google Play. We do not receive payment information such as card numbers, and the app only checks with the store whether your subscription is active.</p>
+
+<h2>8. Ads and analytics</h2>
+<p>There are no ads, and no analytics or crash reporting tools. The advertising identifier is not read.</p>
+
+<h2>9. Requests the app sends over the internet</h2>
+<ul>
+<li><strong>Photo Calories</strong>: sending the photo in Section 5 (through our server to Google), and the anonymous accuracy record in Section 5-1 when you save a result</li>
+<li><strong>Store</strong>: price checks, subscribing, restoring purchases, subscription status checks</li>
+</ul>
+<p>Weight and meal records, charts and the step lock work on your device without the internet.</p>
+
+<h2>10. App permissions</h2>
+<p>All permissions are optional; you can use the other features without them.</p>
+<p><strong>Common</strong></p>
+<ul>
+<li><strong>Camera</strong>: to photograph and log what you eat</li>
+<li><strong>Photos</strong>: to pick food photos to log</li>
+<li><strong>Notifications</strong>: to send meal reminders you turned on. On Android, also to show that the step lock is on.</li>
+<li><strong>Health information (reading steps and weight)</strong>: Section 3</li>
+</ul>
+<p><strong>iPhone</strong></p>
+<ul>
+<li><strong>Motion &amp; Fitness</strong>: to count steps, show your step goal, and unlock locked apps when you finish</li>
+<li><strong>Screen Time</strong>: to lock the apps you chose</li>
+</ul>
+<p><strong>Android</strong></p>
+<ul>
+<li><strong>Physical activity</strong>: to count steps</li>
+<li><strong>Usage access</strong>: to check whether the app in front is a locked app</li>
+<li><strong>Display over other apps</strong>: to show the lock screen over a locked app</li>
+<li><strong>Foreground service, boot completed</strong>: to keep the lock running after you close the app or restart your phone</li>
+</ul>
+<p>The app does not access the microphone, location or contacts.</p>
+
+<h2>11. Retention and deletion</h2>
+<ul>
+<li>You can delete weight and meal records one by one in the app.</li>
+<li>Deleting the app removes all values stored on the device. Records in your phone's backup or in backup files you made must be deleted there separately.</li>
+<li>Deleting the app does not cancel your subscription. Please cancel in the store's subscription settings.</li>
+</ul>
+
+<h2>12. Outsourcing and international transfer</h2>
+<p>This applies only when you use Photo Calories. We do not sell personal information.</p>
+<ul>
+<li><strong>Recipients</strong>: Render Services, Inc. (server hosting, contact: render.com/privacy), Google LLC (photo analysis, contact: policies.google.com/privacy)</li>
+<li><strong>Countries</strong>: the United States and other countries where the two companies have data centers</li>
+<li><strong>When and how</strong>: when you start a photo reading (photo) and when you save a result (Section 5-1 record), sent over encrypted connections</li>
+<li><strong>Items, purpose and retention</strong>: as in Sections 5 and 5-1 (the accuracy record stays in server operating logs for up to 30 days and is then deleted automatically)</li>
+<li><strong>How to refuse</strong>: do not use Photo Calories. You can log meals by hand.</li>
+</ul>
+
+<h2>13. Children under 14</h2>
+<p>Mealu is not directed at children under 14 and does not knowingly collect children's personal information.</p>
+
+<h2>14. Your rights</h2>
+<p>You may request access to, correction, deletion or suspension of processing of your personal information. Values stored on your device can be viewed, edited and deleted directly in the app. For other requests, email contact@nemofactory.co.kr.</p>
+
+<h2>15. Security measures</h2>
+<p>Records are kept in app-private storage that other apps cannot read, and requests sent over the internet use encrypted connections.</p>
+
+<h2>16. Changes to this policy</h2>
+<p>If this policy changes, we will update the effective date on this page. The changed policy takes effect on the day it is posted here.</p>
+
+<h2>17. Privacy officer and contact</h2>
+<ul>
+<li>Developer: Nemo Factory</li>
+<li>Privacy officer: the app developer</li>
+<li>Contact: contact@nemofactory.co.kr</li>
+</ul>
+
+<h2>18. Remedies (Korea)</h2>
+<ul>
+<li>Personal Information Infringement Report Center: privacy.kisa.or.kr / 118 (in Korea)</li>
+<li>Personal Information Dispute Mediation Committee: kopico.go.kr / 1833-6972</li>
+<li>Supreme Prosecutors' Office Cyber Investigation: spo.go.kr / 1301 (in Korea)</li>
+<li>Korean National Police Agency Cyber Bureau: ecrm.police.go.kr / 182 (in Korea)</li>
+</ul>
