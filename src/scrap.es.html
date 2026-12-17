@@ -1,6 +1,6 @@
 <h1>Scrap — Política de privacidad</h1>
 
-<p><strong>Fecha de entrada en vigor:</strong> 18 de noviembre de 2026<br /><strong>Contacto:</strong> contact@nemofactory.co.kr</p>
+<p><strong>Fecha de entrada en vigor:</strong> 17 de diciembre de 2026 · Versión anterior en vigor desde: 18 de noviembre de 2026<br /><strong>Contacto:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>En una línea.</strong> Scrap <strong>no tiene ningún servidor que reciba sus datos.</strong> No hay registro ni inicio de sesión, y nunca le pedimos su nombre, sus datos de contacto ni ningún otro dato personal. Sus fotos y videos se leen <strong>únicamente en este dispositivo</strong>, y la app elimina de su fototeca exactamente los que usted decidió eliminar — <strong>sus fotos y videos nunca se envían a ninguna parte.</strong> Los únicos puntos en los que la app se conecta a internet son <strong>un archivo de estado</strong>, <strong>los anuncios</strong> y, cuando usted compra algo, <strong>el sistema de pago de la tienda</strong> (secciones 4 y 5). En Android, al completar una compra también se envía <strong>un aviso de venta de una línea</strong> a nuestro servidor de notificaciones (sección 4).</p>
 
@@ -9,6 +9,12 @@
 <p>Ninguna. No recopilamos su nombre, sus datos de contacto, su correo electrónico, su fecha de nacimiento ni ningún otro dato personal. La app no tiene cuentas, por lo que no existe registro ni inicio de sesión de ningún tipo.</p>
 
 <p>No operamos ningún servidor que reciba sus datos. No existe ningún lugar de nuestro lado en el que su información pueda acumularse. La única excepción son las compras en Android: al completarse una compra nos llega un aviso de venta de una línea que no incluye nada que te identifique (sección 4).</p>
+
+<p><strong>Qué nos llega y para qué</strong> — Solo nos llegan los dos elementos siguientes, y no los usamos para nada más que la finalidad indicada. Si una finalidad cambia, actualizaremos primero esta política. Los valores que las empresas de publicidad leen directamente de su dispositivo (sección 5) no nos llegan.</p>
+<ul>
+<li><strong>Correo de contacto</strong> (solo cuando usted lo envía) — su dirección de correo y lo que haya escrito. Finalidad: responderle y corregir problemas. Conservación: se elimina una vez atendido (sección 9).</li>
+<li><strong>Aviso de venta</strong> (una vez, cuando se completa una compra en Android) — nombre de la app, ID del producto, precio mostrado y número de pedido de la tienda. Finalidad: confirmar que se produjo una venta y contar las ventas. Conservación: queda como registro de ventas en nuestro chat de avisos (secciones 4 y 10).</li>
+</ul>
 
 <h2>2. Fotos y acceso a la fototeca</h2>
 
@@ -50,7 +56,7 @@
 <li><strong>Fotos de iCloud (iPhone y iPad)</strong> — en el caso de las fotos y los videos cuyos originales solo están en iCloud porque «Optimizar almacenamiento del iPhone» está activado, el framework de Fotos del dispositivo obtiene de iCloud una <strong>versión pequeña</strong> para que la tarjeta pueda mostrar una imagen. En el caso de los videos que solo están en iCloud, los primeros 10 segundos se reproducen en streaming con la calidad más baja solo cuando usted toca esa tarjeta. El sistema operativo establece esta conexión <strong>directamente</strong> con Apple mediante su cuenta de iCloud; no pasa por nuestros servidores y sus fotos y videos nunca llegan a nosotros.</li>
 <li><strong>Anuncios</strong> — consulte la sección 5.</li>
 <li><strong>Compras</strong> — para «Desbloquear duplicadas» (una compra única), la app se conecta al <strong>servicio de compras de App Store o Google Play</strong> de su dispositivo para comprobar si hay compras pendientes y gestionar la compra y su restauración. El pago se realiza en la propia hoja de pago de la tienda y lo procesa la tienda; <strong>nunca recibimos su método de pago ni los datos de su cuenta de la tienda.</strong> La app solo anota en el dispositivo si usted lo compró (sección 3).</li>
-<li><strong>Aviso de venta (solo Android)</strong> — cuando se completa una compra en Android, la app envía una línea a nuestro servidor de notificaciones. Solo lleva <strong>el nombre de la app, el ID del producto, el precio que mostró la tienda y el número de pedido que asignó la tienda</strong> — <strong>nada que te identifique, ni tus fotos ni lo que ordenaste.</strong> El servidor (alojado en Render) reenvía esa línea a nuestro chat de Telegram para que sepamos que hubo una venta. Como en cualquier solicitud web, tu dirección IP puede quedar en los registros de acceso del proveedor de alojamiento. Si falla, no se reenvía, y tu compra sigue adelante igual. <strong>En iPhone y iPad esta solicitud nunca se envía</strong> (Apple nos avisa directamente).</li>
+<li><strong>Aviso de venta (solo Android)</strong> — cuando se completa una compra en Android, la app envía una línea a nuestro servidor de notificaciones. Solo lleva <strong>el nombre de la app, el ID del producto, el precio que mostró la tienda y el número de pedido que asignó la tienda</strong> — <strong>nada que te identifique, ni tus fotos ni lo que ordenaste.</strong> El servidor (alojado en Render) reenvía esa línea a nuestro chat de Telegram para que sepamos que hubo una venta. El registro del servidor conserva solo una línea — app, producto, el comienzo del número de pedido, el tipo de app (User-Agent) y las dos primeras partes de la dirección IP — y se elimina cuando termina el plazo de conservación de registros del proveedor de alojamiento (Render). Si falla, no se reenvía, y tu compra sigue adelante igual. <strong>En iPhone y iPad esta solicitud nunca se envía</strong> (Apple nos avisa directamente).</li>
 <li><strong>Abrir esta política · dejar una reseña</strong> — al tocar estas opciones en Ajustes se abre su navegador o la app de la tienda, lo que puede dejar el mismo tipo de registro de acceso. Mientras usted usa la app, el sistema operativo también puede mostrar una vez su propia <strong>solicitud de valoración</strong>; esa solicitud la muestra y la gestiona por completo el sistema operativo, y nunca sabemos quién ha valorado la app.</li>
 <li><strong>Contacto</strong> — la app no envía nada; <strong>solo muestra nuestra dirección de correo</strong> (sección 9).</li>
 </ul>
@@ -146,11 +152,13 @@
 
 <h2>11. Seguridad</h2>
 
-<p>Esta app no opera ningún servidor que reciba sus datos. <strong>No crear un lugar donde pueda producirse una filtración</strong> es la medida de seguridad de esta app. Todas las solicitudes que realiza la app utilizan una conexión cifrada (HTTPS). El aviso de venta de la sección 4 tampoco incluye nada que te identifique.</p>
+<p>Esta app no opera ningún servidor que reciba sus datos. <strong>No crear un lugar donde pueda producirse una filtración</strong> es la medida de seguridad de esta app. Todas las solicitudes que realiza la app utilizan una conexión cifrada (HTTPS). El aviso de venta de la sección 4 tampoco incluye nada que te identifique. Los correos de contacto solo los lee el desarrollador. No tenemos ningún servidor ni sala de servidores que guarde su información, por lo que no hay nada que requiera medidas de seguridad física independientes.</p>
 
 <h2>12. Sus derechos</h2>
 
-<p>No conservamos ninguna información sobre usted, por lo que no hay nada que podamos facilitarle, rectificar o suprimir a petición suya.</p>
+<p>De acuerdo con las leyes de privacidad aplicables, usted tiene derecho a solicitar el acceso, la rectificación, la supresión, la suspensión del tratamiento o la transmisión (portabilidad) de su información, así como a retirar su consentimiento. En el caso de un menor de 14 años, su representante legal puede ejercer estos derechos. Escriba un correo (o una carta) a contact@nemofactory.co.kr y le comunicaremos el resultado en un plazo de 10 días desde que recibamos la solicitud; si actúa en nombre de otra persona, incluya algo que acredite su autorización.</p>
+
+<p>Dicho esto, la única información sobre usted que conservamos es un correo de contacto hasta que se responde, y el aviso de venta no incluye nada que le identifique, por lo que no hay nada más que consultar, suprimir o transmitir. Puede eliminar usted mismo lo que quede en su dispositivo como se describe a continuación.</p>
 
 <ul>
 <li><strong>Historial de ordenación</strong> — el ↺ junto a «Ordenadas» en Ajustes borra todo el registro. El total acumulado de espacio liberado y el registro de duplicadas no se borran ahí; al eliminar la app se eliminan junto con todo lo indicado en la sección 3.</li>
@@ -164,7 +172,7 @@
 
 <h2>14. Contacto en materia de privacidad</h2>
 
-<p>Nemo Factory (desarrollador independiente)<br />contact@nemofactory.co.kr</p>
+<p>Nemo Factory<br />contact@nemofactory.co.kr</p>
 
 <p>Las preguntas o reclamaciones sobre privacidad se atienden con prontitud en la dirección anterior.</p>
 
@@ -182,9 +190,35 @@
 
 <h2>16. Cambios</h2>
 
-<p>Si esta política cambia, publicaremos aquí la nueva versión con su fecha de entrada en vigor.</p>
+<p>Si esta política cambia, actualizaremos la fecha de entrada en vigor en esta página. La política revisada entra en vigor el día en que se publique aquí.</p>
 
 <p>Nemo Factory</p>
+
+<h2>17. Cómo se destruye la información</h2>
+
+<p>Una vez atendido un correo de contacto, lo eliminamos del buzón y vaciamos la papelera para que no pueda recuperarse. No conservamos aparte ninguna información en virtud de ley alguna. Los valores que queden en su dispositivo se eliminan como se describe en la sección 12 o al borrar la app. Los valores que hayan tomado las empresas de publicidad se destruyen conforme a la política de cada empresa (enlaces en la sección 5).</p>
+
+<h2>18. Herramientas de recopilación automática e información de comportamiento</h2>
+
+<p>La app no usa cookies. La información de comportamiento para anuncios personalizados no la recopilamos nosotros, sino directamente las empresas de publicidad de la sección 5, a través de su código publicitario.</p>
+<ul>
+<li><strong>Quién la recopila</strong> — Unity Technologies, Liftoff Mobile, Inc., Meta Platforms, Inc. (secciones 5 y 6)</li>
+<li><strong>Elementos</strong> — identificador de publicidad, información del dispositivo y de la app, dirección IP, registros de impresiones y toques de anuncios y, en Android, parte de la lista de apps instaladas (sección 5)</li>
+<li><strong>Finalidad</strong> — mostrar anuncios, anuncios basados en intereses, medir resultados, evitar clics no válidos</li>
+<li><strong>Conservación</strong> — según la política de cada empresa (enlaces en la sección 5)</li>
+<li><strong>Cómo rechazarlo</strong> — iOS: desactive el rastreo de esta app en Ajustes de iOS &gt; Privacidad y seguridad &gt; Rastreo. Android: elimine o restablezca el ID de publicidad en Ajustes &gt; Privacidad &gt; Anuncios. EEE, Reino Unido y Suiza: rechácelo en Ajustes &gt; Privacidad de anuncios. Todas las funciones siguen disponibles y se muestran anuncios no personalizados.</li>
+</ul>
+
+<h2>19. Decisiones automatizadas</h2>
+
+<p>No tomamos decisiones automatizadas que evalúen su información personal y afecten a sus derechos u obligaciones (artículo 37-2 de la Ley de Protección de la Información Personal de Corea), y la app no usa inteligencia artificial (IA). «Duplicadas» solo calcula, en su dispositivo, qué fotos se parecen y se las agrupa; usted decide qué eliminar.</p>
+
+<h2>20. Historial de revisiones</h2>
+
+<ul>
+<li>17 de diciembre de 2026 — Se añadió qué nos llega y para qué (sección 1); cómo y con qué rapidez ejercer sus derechos, representantes legales y portabilidad (sección 12); quién lee los correos de contacto (sección 11); la redacción del contacto de privacidad, ahora Nemo Factory y el correo de contacto (sección 14); se reformuló la sección 16; y se incorporaron las nuevas secciones 17 a 20 (destrucción, herramientas de recopilación automática e información de comportamiento, decisiones automatizadas, historial de revisiones).</li>
+<li>18 de noviembre de 2026 — Entró en vigor la versión anterior.</li>
+</ul>
 
 <h2 data-gdpr="eea">Para usuarios del EEE, el Reino Unido y Suiza</h2>
 <p>Esta sección se aplica si te encuentras en el Espacio Económico Europeo, el Reino Unido o Suiza, y complementa las secciones anteriores.</p>

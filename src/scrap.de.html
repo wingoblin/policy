@@ -1,6 +1,6 @@
 <h1>Scrap — Datenschutzerklärung</h1>
 
-<p><strong>Gültig ab:</strong> 18. November 2026<br /><strong>Kontakt:</strong> contact@nemofactory.co.kr</p>
+<p><strong>Gültig ab:</strong> 17. Dezember 2026 · Vorherige Fassung gültig ab: 18. November 2026<br /><strong>Kontakt:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>In einem Satz.</strong> Scrap betreibt <strong>keinen Server, der Ihre Daten empfängt.</strong> Es gibt keine Registrierung und keine Anmeldung, und wir fragen niemals nach Ihrem Namen, Ihren Kontaktdaten oder sonstigen personenbezogenen Daten. Ihre Fotos und Videos werden <strong>ausschließlich auf diesem Gerät</strong> gelesen, und die App löscht aus Ihrer Mediathek genau diejenigen, deren Löschung Sie beschlossen haben — <strong>Ihre Fotos und Videos werden niemals irgendwohin übermittelt.</strong> Die einzigen Stellen, an denen die App mit dem Internet in Verbindung tritt, sind <strong>eine Statusdatei</strong>, <strong>Werbung</strong> und, wenn Sie etwas kaufen, <strong>das Zahlungssystem des Stores</strong> (Abschnitte 4 und 5). Unter Android geht nach einem abgeschlossenen Kauf außerdem <strong>eine einzeilige Verkaufsmeldung</strong> an unseren Benachrichtigungsserver (Abschnitt 4).</p>
 
@@ -9,6 +9,12 @@
 <p>Keine. Wir erheben weder Ihren Namen noch Ihre Kontaktdaten, E-Mail-Adresse, Ihr Geburtsdatum oder sonstige personenbezogene Daten. Die App hat keine Konten, daher gibt es überhaupt keine Registrierung oder Anmeldung.</p>
 
 <p>Wir betreiben keinen Server, der Ihre Daten empfängt. Bei uns gibt es keinen Ort, an dem sich Ihre Daten ansammeln könnten. Die einzige Ausnahme sind Käufe unter Android: Nach einem abgeschlossenen Kauf erreicht uns eine einzeilige Verkaufsmeldung, die nichts enthält, was Sie identifiziert (Abschnitt 4).</p>
+
+<p><strong>Was uns erreicht und wozu</strong> — Nur die beiden folgenden Angaben erreichen uns überhaupt, und wir verwenden sie für nichts außer dem genannten Zweck. Ändert sich ein Zweck, passen wir zuerst diese Erklärung an. Die Werte, die Werbeanbieter direkt von Ihrem Gerät auslesen (Abschnitt 5), gelangen nicht zu uns.</p>
+<ul>
+<li><strong>Kontakt-E-Mail</strong> (nur wenn Sie selbst eine senden) — Ihre E-Mail-Adresse und das, was Sie geschrieben haben. Zweck: Ihnen zu antworten und Probleme zu beheben. Aufbewahrung: wird nach der Bearbeitung gelöscht (Abschnitt 9).</li>
+<li><strong>Verkaufsmeldung</strong> (einmalig, wenn unter Android ein Kauf abgeschlossen wird) — App-Name, Produkt-ID, angezeigter Preis und Bestellnummer des Stores. Zweck: zu bestätigen, dass ein Verkauf stattgefunden hat, und Verkäufe zu zählen. Aufbewahrung: bleibt als Verkaufsnachweis in unserem Benachrichtigungs-Chat (Abschnitte 4 und 10).</li>
+</ul>
 
 <h2>2. Fotos und Zugriff auf die Mediathek</h2>
 
@@ -50,7 +56,7 @@
 <li><strong>iCloud-Fotos (iPhone und iPad)</strong> — bei Fotos und Videos, deren Originale nur in iCloud liegen, weil „iPhone-Speicher optimieren“ aktiviert ist, lädt das Fotos-Framework des Geräts eine <strong>kleine Version</strong> aus iCloud, damit die Karte ein Bild anzeigen kann. Bei Videos, die sich nur in iCloud befinden, werden die ersten 10 Sekunden nur dann in der niedrigsten Qualität gestreamt, wenn Sie auf diese Karte tippen. Diese Verbindung stellt das Betriebssystem mit Ihrem iCloud-Account <strong>direkt</strong> zu Apple her; sie läuft nicht über unsere Server, und Ihre Fotos und Videos gelangen nie zu uns.</li>
 <li><strong>Werbung</strong> — siehe Abschnitt 5.</li>
 <li><strong>Käufe</strong> — für „Duplikate freischalten“ (einen einmaligen Kauf) verbindet sich die App mit dem <strong>Kaufdienst von App Store oder Google Play</strong> auf Ihrem Gerät, um nicht abgeschlossene Käufe zu prüfen und Kauf und Wiederherstellung abzuwickeln. Die Zahlung erfolgt im Zahlungsfenster des Stores und wird vom Store abgewickelt; <strong>wir erhalten niemals Ihre Zahlungsmethode oder Ihre Store-Kontodaten.</strong> Die App vermerkt auf dem Gerät nur, ob Sie gekauft haben (Abschnitt 3).</li>
-<li><strong>Verkaufsmeldung (nur Android)</strong> — Wenn unter Android ein Kauf abgeschlossen ist, sendet die App eine Zeile an unseren Benachrichtigungsserver. Sie enthält nur <strong>den App-Namen, die Produkt-ID, den vom Store angezeigten Preis und die vom Store vergebene Bestellnummer</strong> — <strong>nichts, was Sie identifiziert, und keine Fotos oder Sortierdaten.</strong> Der Server (gehostet bei Render) leitet die Zeile an unseren Telegram-Chat weiter, damit wir von dem Verkauf erfahren. Wie bei jeder Webanfrage kann Ihre IP-Adresse in den Zugriffsprotokollen des Hosters erscheinen. Schlägt die Meldung fehl, wird sie nicht erneut gesendet; Ihr Kauf läuft davon unabhängig weiter. <strong>Auf iPhone und iPad wird diese Anfrage nie gesendet</strong> (Apple benachrichtigt uns direkt).</li>
+<li><strong>Verkaufsmeldung (nur Android)</strong> — Wenn unter Android ein Kauf abgeschlossen ist, sendet die App eine Zeile an unseren Benachrichtigungsserver. Sie enthält nur <strong>den App-Namen, die Produkt-ID, den vom Store angezeigten Preis und die vom Store vergebene Bestellnummer</strong> — <strong>nichts, was Sie identifiziert, und keine Fotos oder Sortierdaten.</strong> Der Server (gehostet bei Render) leitet die Zeile an unseren Telegram-Chat weiter, damit wir von dem Verkauf erfahren. Das Serverprotokoll behält nur eine Zeile — App, Produkt, den Anfang der Bestellnummer, den App-Typ (User-Agent) und die ersten zwei Teile der IP-Adresse — und wird gelöscht, wenn die Aufbewahrungsfrist der Protokolle beim Hoster (Render) endet. Schlägt die Meldung fehl, wird sie nicht erneut gesendet; Ihr Kauf läuft davon unabhängig weiter. <strong>Auf iPhone und iPad wird diese Anfrage nie gesendet</strong> (Apple benachrichtigt uns direkt).</li>
 <li><strong>Diese Erklärung öffnen · Bewertung schreiben</strong> — wenn Sie in den Einstellungen darauf tippen, wird Ihr Browser oder die Store-App geöffnet, wodurch dieselbe Art von Zugriffsaufzeichnung entstehen kann. Während Sie die App nutzen, kann das Betriebssystem außerdem einmalig seine eigene <strong>Bewertungsanfrage</strong> anzeigen; diese Anfrage wird vollständig vom Betriebssystem angezeigt und beantwortet, und wir erfahren nie, wer die App bewertet hat.</li>
 <li><strong>Kontakt</strong> — die App sendet nichts; sie <strong>zeigt lediglich unsere E-Mail-Adresse an</strong> (Abschnitt 9).</li>
 </ul>
@@ -146,11 +152,13 @@
 
 <h2>11. Sicherheit</h2>
 
-<p>Diese App betreibt keinen Server, der Ihre Daten empfängt. <strong>Keinen Ort zu schaffen, an dem ein Datenleck entstehen könnte,</strong> ist die Sicherheitsmaßnahme dieser App. Jede Anfrage der App nutzt eine verschlüsselte Verbindung (HTTPS). Auch die Verkaufsmeldung aus Abschnitt 4 enthält nichts, was Sie identifiziert.</p>
+<p>Diese App betreibt keinen Server, der Ihre Daten empfängt. <strong>Keinen Ort zu schaffen, an dem ein Datenleck entstehen könnte,</strong> ist die Sicherheitsmaßnahme dieser App. Jede Anfrage der App nutzt eine verschlüsselte Verbindung (HTTPS). Auch die Verkaufsmeldung aus Abschnitt 4 enthält nichts, was Sie identifiziert. Kontakt-E-Mails liest ausschließlich der Entwickler. Wir haben weder einen Server noch einen Serverraum, in dem Ihre Daten liegen, daher sind keine gesonderten physischen Schutzmaßnahmen erforderlich.</p>
 
 <h2>12. Ihre Rechte</h2>
 
-<p>Wir besitzen keine Daten über Sie, daher gibt es nichts, was wir auf Anfrage offenlegen, berichtigen oder löschen könnten.</p>
+<p>Nach den geltenden Datenschutzgesetzen haben Sie das Recht, Auskunft über Ihre Daten sowie deren Berichtigung, Löschung, Einschränkung der Verarbeitung oder Übertragung (Datenübertragbarkeit) zu verlangen und Ihre Einwilligung zu widerrufen. Für Kinder unter 14 Jahren kann der gesetzliche Vertreter diese Rechte ausüben. Schreiben Sie eine E-Mail (oder einen Brief) an contact@nemofactory.co.kr; wir teilen Ihnen das Ergebnis innerhalb von 10 Tagen nach Eingang der Anfrage mit. Wenn Sie für eine andere Person handeln, fügen Sie bitte einen Nachweis Ihrer Bevollmächtigung bei.</p>
+
+<p>Allerdings speichern wir über Sie lediglich eine Kontakt-E-Mail bis zu ihrer Beantwortung, und die Verkaufsmeldung enthält nichts, was Sie identifiziert; darüber hinaus gibt es also nichts, worüber Auskunft erteilt, was gelöscht oder übertragen werden könnte. Was auf Ihrem Gerät verbleibt, können Sie wie unten beschrieben selbst löschen.</p>
 
 <ul>
 <li><strong>Sortierverlauf</strong> — das ↺ neben „Sortiert“ in den Einstellungen leert das gesamte Protokoll. Die laufende Summe des freigegebenen Speicherplatzes und die Duplikat-Aufzeichnungen werden dort nicht geleert; durch das Löschen der App werden sie zusammen mit allem in Abschnitt 3 entfernt.</li>
@@ -164,7 +172,7 @@
 
 <h2>14. Kontakt für Datenschutzfragen</h2>
 
-<p>Nemo Factory (unabhängiger Entwickler)<br />contact@nemofactory.co.kr</p>
+<p>Nemo Factory<br />contact@nemofactory.co.kr</p>
 
 <p>Fragen oder Beschwerden zum Datenschutz werden unter der oben genannten Adresse umgehend beantwortet.</p>
 
@@ -180,9 +188,35 @@
 
 <h2>16. Änderungen</h2>
 
-<p>Wenn sich diese Erklärung ändert, veröffentlichen wir die neue Fassung hier mit ihrem Gültigkeitsdatum.</p>
+<p>Wenn sich diese Erklärung ändert, aktualisieren wir das Gültigkeitsdatum auf dieser Seite. Die geänderte Erklärung gilt ab dem Tag ihrer Veröffentlichung hier.</p>
 
 <p>Nemo Factory</p>
+
+<h2>17. Wie Daten vernichtet werden</h2>
+
+<p>Sobald eine Kontakt-E-Mail bearbeitet ist, löschen wir sie aus dem Postfach und leeren den Papierkorb, sodass sie nicht wiederhergestellt werden kann. Wir bewahren keine Daten auf, die aufgrund eines Gesetzes gesondert aufzubewahren wären. Werte auf Ihrem Gerät werden wie in Abschnitt 12 beschrieben oder durch Löschen der App entfernt. Werte, die Werbeanbieter erhoben haben, werden nach der jeweiligen Richtlinie des Anbieters vernichtet (Links in Abschnitt 5).</p>
+
+<h2>18. Automatische Erfassungsinstrumente und Verhaltensdaten</h2>
+
+<p>Die App verwendet keine Cookies. Verhaltensdaten für personalisierte Werbung erheben nicht wir, sondern unmittelbar die Werbeanbieter aus Abschnitt 5 über ihren Werbecode.</p>
+<ul>
+<li><strong>Wer erhebt</strong> — Unity Technologies, Liftoff Mobile, Inc., Meta Platforms, Inc. (Abschnitte 5 und 6)</li>
+<li><strong>Angaben</strong> — Werbe-ID, Geräte- und App-Informationen, IP-Adresse, Anzeigen- und Klickaufzeichnungen und unter Android ein Teil der Liste installierter Apps (Abschnitt 5)</li>
+<li><strong>Zweck</strong> — Auslieferung von Anzeigen, interessenbezogene Werbung, Erfolgsmessung, Verhinderung ungültiger Klicks</li>
+<li><strong>Aufbewahrung</strong> — nach der jeweiligen Richtlinie des Anbieters (Links in Abschnitt 5)</li>
+<li><strong>So lehnen Sie ab</strong> — iOS: Tracking für diese App unter „Einstellungen &gt; Datenschutz &amp; Sicherheit &gt; Tracking“ ausschalten. Android: Werbe-ID unter „Einstellungen &gt; Datenschutz &gt; Werbung“ löschen oder zurücksetzen. EWR, Vereinigtes Königreich und Schweiz: unter „Einstellungen &gt; Werbe-Datenschutz“ ablehnen. Alle Funktionen bleiben nutzbar, und es werden nicht personalisierte Anzeigen eingeblendet.</li>
+</ul>
+
+<h2>19. Automatisierte Entscheidungen</h2>
+
+<p>Wir treffen keine automatisierten Entscheidungen, die Ihre personenbezogenen Daten bewerten und sich auf Ihre Rechte oder Pflichten auswirken (Artikel 37-2 des koreanischen Gesetzes zum Schutz personenbezogener Daten), und die App verwendet keine künstliche Intelligenz (KI). „Duplikate“ berechnet lediglich auf Ihrem Gerät, welche Fotos einander ähneln, und gruppiert sie für Sie; was gelöscht wird, entscheiden Sie.</p>
+
+<h2>20. Änderungshistorie</h2>
+
+<ul>
+<li>17. Dezember 2026 — ergänzt: was uns erreicht und wozu (Abschnitt 1); wie und wie schnell Sie Ihre Rechte ausüben, gesetzliche Vertreter und Datenübertragbarkeit (Abschnitt 12); wer Kontakt-E-Mails liest (Abschnitt 11); die Formulierung des Datenschutzkontakts, jetzt Nemo Factory und die Kontakt-E-Mail (Abschnitt 14); Abschnitt 16 umformuliert; neue Abschnitte 17–20 (Vernichtung, automatische Erfassungsinstrumente und Verhaltensdaten, automatisierte Entscheidungen, Änderungshistorie).</li>
+<li>18. November 2026 — Vorherige Fassung in Kraft getreten.</li>
+</ul>
 
 <h2 data-gdpr="eea">Für Nutzer im EWR, im Vereinigten Königreich und in der Schweiz</h2>
 <p>Dieser Abschnitt gilt, wenn Sie sich im Europäischen Wirtschaftsraum, im Vereinigten Königreich oder in der Schweiz befinden. Er ergänzt die obigen Abschnitte.</p>
