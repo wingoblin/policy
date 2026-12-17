@@ -1,8 +1,18 @@
 <h1>UNCLUE Privacy Policy</h1>
 
-<p><strong>Effective:</strong> November 18, 2026 (revised)<br /><strong>Previous version effective:</strong> October 29, 2026<br /><strong>Contact:</strong> contact@nemofactory.co.kr</p>
+<p><strong>Effective:</strong> December 17, 2026<br /><strong>Contact:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>In one line</strong><br />UNCLUE has no sign-up and no login, and does not ask for personal information such as your name or contact details. Your game progress is saved only on your device. However, the free version shows <strong>ads</strong>, and ad networks may read your device's <strong>advertising identifier</strong> (section 4). If you subscribe (UNCLUE PASS), no ads are shown, and payment is handled by the App Store or Google Play (section 5).</p>
+
+<h2>At a glance</h2>
+<table>
+<tr><th>Data</th><th>Purpose</th><th>When and how</th><th>Kept</th></tr>
+<tr><td>Support email (your email address and what you write, plus the app version and device type in the subject)</td><td>Replying to you</td><td>Only when you send us an email (section 1)</td><td>Deleted once we have replied (section 8)</td></tr>
+<tr><td>Advertising identifier, device information, approximate region guessed from IP, ads viewed or tapped (on Android, also installed-app information)</td><td>Showing ads, measuring them, preventing ad fraud</td><td>Read directly from the device of users without a subscription by the ad networks (section 4)</td><td>Under each ad network's policy</td></tr>
+<tr><td>Sales notice: product ID, price, store purchase identifier; in the server log, the start of the purchase identifier, the app's user agent and the first two parts of the IP address</td><td>Sales notice, removing duplicate notices, spotting abusive requests</td><td>Automatically when a subscription is bought, renewed, cancelled or refunded (section 5)</td><td>Deleted automatically when the server log retention period ends</td></tr>
+<tr><td>IP address and access time (server logs)</td><td>Version check, delivering app updates</td><td>Automatically when the app starts (section 3)</td><td>Under each provider's policy</td></tr>
+</table>
+<p>We process support emails to answer your request, and sales notices and access logs because they are needed to provide the service and the subscription you asked for (Korean Personal Information Protection Act, Article 15(1)(4)). The advertising identifier is used for personalized ads only if you allow tracking (iPhone) or accept personalized ads (Europe). We do not process sensitive data or unique identifiers such as national ID numbers.</p>
 
 <h2>1. Personal information we collect</h2>
 <p><strong>We do not collect personal information such as your name, contact details, email or photos.</strong> There are no accounts, so there is no sign-up or login.</p>
@@ -22,10 +32,11 @@
 
 <h2>3. Every request the app sends out</h2>
 <ul>
-<li><strong>Version check:</strong> When the app starts, it reads one small file that says whether the current version may still be used (hosted by Netlify). It only reads; none of your values are sent.</li>
+<li><strong>Version check:</strong> When the app starts, it reads one small file that says whether the current version may still be used, along with the ad settings (ad slots, and a value used to switch ads off in an emergency) (hosted by Netlify). Right before showing an ad, the app also briefly checks the same address to see whether the internet is reachable. It only reads; none of your values are sent.</li>
 <li><strong>App update check (Expo):</strong> When the app starts, it asks Expo's update server whether a new screen update is available. No personal information is sent; the server log may record your IP address.</li>
 <li><strong>Ads (versions with ads):</strong> The app communicates with ad networks to load and show ads. See section 4 for details.</li>
 <li><strong>Subscription payments:</strong> When you buy or restore a subscription, the app communicates with the App Store or Google Play. See section 5 for details.</li>
+<li><strong>Sales notice (Android only):</strong> When a subscription payment completes on Android, the app sends one line to our server. See section 5 for details.</li>
 </ul>
 <p>Otherwise the app does not connect to the internet. Your game progress and endings never leave your device.</p>
 
@@ -46,10 +57,10 @@
 
 <h2>5. Subscription (UNCLUE PASS)</h2>
 <ul>
-<li><strong>What it is:</strong> a monthly or yearly auto-renewing subscription. While subscribed, you can open every case and no ads are shown. It renews automatically at the end of each period, and you can cancel at any time in the subscription settings of the App Store or Google Play, up to 24 hours before the next payment.</li>
+<li><strong>What it is:</strong> a weekly, monthly or yearly auto-renewing subscription. While subscribed, no ads are shown at all (hints included), and you can enjoy every case without the free version's daily case limit. It renews automatically at the end of each period, and you can cancel at any time in the subscription settings of the App Store or Google Play, up to 24 hours before the next payment.</li>
 <li><strong>Payment processing:</strong> Payments are handled by the App Store (Apple) or Google Play (Google). Payment information such as card numbers or addresses never reaches us.</li>
 <li><strong>Purchase check:</strong> The app checks whether you are subscribed using the purchase history returned by the store. On Android, it also verifies on the device, by its signature, that this history was genuinely issued by Google.</li>
-<li><strong>Sales notifications:</strong> To keep track of sales, on iPhone Apple sends purchase, renewal and refund notifications to our server, and on Android the app sends one line to our server (hosted by Render) at the moment a payment goes through. These contain only the product name, amount, store order number and device type, and no personal information such as your name, contact details or account. The notifications are used only by the operator to check sales.</li>
+<li><strong>Sales notifications:</strong> To keep track of sales, our server (gwansang-server.onrender.com, hosted by Render) receives notifications. On iPhone, Apple sends purchase, renewal, cancellation and refund notifications to the server. On Android, at the moment a payment completes, the app sends one request containing the app name, platform, purchase type, product ID, price and store purchase identifier (purchase token); renewals, cancellations and refunds are reported by Google Play through Google Cloud, and the server asks Google Play for that subscription's product and price. None of these contain your name, contact details, account or device identifiers. The server forwards only the app name, product and price as one line to the developer's messenger (Telegram); the purchase identifier is not sent to the messenger. The purchase identifier is held briefly in the server's memory to avoid duplicate notices and is not stored in any database. However, to spot abusive requests, requests sent by the Android app leave one line in the server's access log with the first 24 characters of the purchase identifier, the app's user agent and the first two parts of the IP address (e.g. 1.2.x.x); it is deleted automatically when Render's log retention period ends. The notifications are used only by the operator to check sales.</li>
 </ul>
 
 <h2>6. What is stored only on your device</h2>
@@ -57,43 +68,68 @@
 <li><strong>Game progress</strong> — progress for each case (the in-game phone clock, whether you unlocked it, your messages with the client, the questions you answered correctly and the ending), the time taken and the number of hints you viewed.</li>
 <li><strong>Settings</strong> — the name you entered for the game to call you, the language you chose, and whether background music and sound effects are on.</li>
 <li><strong>Subscription status</strong> — whether you are subscribed. It is used only to decide whether to show ads and whether to open cases.</li>
-<li><strong>Ad-related records</strong> (versions with ads) — markers such as how many rewarded ads you have watched, whether a full-screen ad has already been shown, and whether you agreed to personalized ads in Europe.</li>
+<li><strong>Daily case record</strong> — how many cases you played today in the free version and which cases you have already cleared. It is used only to count the daily limit.</li>
+<li><strong>Starter and rating-request markers</strong> — whether you finished the starter case and whether we have already asked you to rate the app, so we do not ask again.</li>
+<li><strong>Ad-related records</strong> (versions with ads) — markers such as how many rewarded ads you have watched, whether a full-screen ad has already been shown, a record of ad taps kept to prevent ad fraud, a copy of the downloaded ad settings, and whether you agreed to personalized ads in Europe.</li>
 </ul>
 <p>All of the above stays on your device and is never sent to us. <strong>It is deleted when you delete the app.</strong> It contains nothing that identifies you.</p>
 
-<h2>7. Sharing, outsourcing, overseas transfer and sale</h2>
-<p>We do not share or sell your information with third parties. However, as described above, the companies below communicate <strong>directly</strong> with your device while you use the app. Their servers may be located outside Korea (mainly in the United States).</p>
+<h2>7. Sharing, processors, overseas transfer and sale</h2>
+<p>We do not share or sell your information with third parties. Payments are handled directly by Apple and Google under their own policies. However, the values that ad networks read while communicating <strong>directly</strong> with your device (section 4) are sent to those companies' servers abroad.</p>
 <table>
-<tr><th>Company</th><th>Role</th><th>Data exchanged</th></tr>
-<tr><td>Unity Technologies (LevelPlay) and connected ad networks</td><td>Ad mediation and display</td><td>Advertising identifier, IP address (approximate location), device information, records of ads viewed or tapped, ad request results and load times, times the app was opened and ads were shown</td></tr>
-<tr><td>Apple · Google</td><td>Subscription payments, sales notifications</td><td>Store purchase history (payment information is held only by the store)</td></tr>
-<tr><td>Render</td><td>Server that receives sales notifications (Android)</td><td>Product name, amount, order number, device type</td></tr>
-<tr><td>Expo · Netlify</td><td>App update and version checks</td><td>The request itself (your IP address may be recorded in server logs)</td></tr>
+<tr><th>Recipient</th><th>Data</th><th>Purpose</th></tr>
+<tr><td>Unity Technologies (LevelPlay, Unity Ads)</td><td>Advertising identifier, IP address (approximate location), device information, records of ads viewed or tapped, ad request results and load times, times the app was opened and ads were shown</td><td>Ad mediation, display and measurement</td></tr>
+<tr><td>Liftoff Mobile, Inc. (Liftoff Monetize)</td><td>Advertising identifier, device information, approximate location, ad interactions</td><td>Ad display and measurement</td></tr>
+<tr><td>Meta Platforms, Inc. (Meta Audience Network)</td><td>Advertising identifier, device information, approximate location, ad interactions</td><td>Ad display and measurement</td></tr>
 </table>
+<p>If you do not want this, turn off tracking or delete your advertising ID to stop the advertising identifier from being shared (section 12).</p>
+<p><strong>Processors</strong> — The app runs on the servers of the companies below. We do not hand them any user data ourselves, but when the app connects, your IP address and access time are recorded in their logs, and the sales notice server receives the values in section 5, so we list them as processors. They do not use these values outside running the service and protect them under their own terms and policies.</p>
+<table>
+<tr><th>Processor (country)</th><th>Task</th><th>Data</th><th>Period</th></tr>
+<tr><td>Netlify, Inc. (USA)</td><td>Delivering the version check and ad settings file</td><td>IP address, access time</td><td>Provider's log retention period</td></tr>
+<tr><td>650 Industries, Inc. (Expo, USA)</td><td>Delivering app updates</td><td>IP address, access time, app version, device type</td><td>Provider's log retention period</td></tr>
+<tr><td>Render Services, Inc. (USA)</td><td>Running the sales notice server</td><td>The sales notice values and server log in section 5</td><td>Provider's log retention period</td></tr>
+<tr><td>Google LLC (Google Cloud, USA)</td><td>Relaying Android subscription renewal, cancellation and refund notices</td><td>Purchase identifier, product ID, notice type</td><td>Provider's log retention period</td></tr>
+</table>
+<p><strong>Overseas transfer</strong> — The companies above and the ad networks have servers outside Korea, including in the USA. While you use the app, the data listed is sent over the internet (encrypted HTTPS) as needed, and kept for the periods shown above. These transfers rely on Article 28-8(1)(3) of the Korean Personal Information Protection Act (outsourcing and storage needed to perform the service, disclosed in this policy); the advertising identifier is used for personalized ads only with your tracking permission or consent. If you do not want this, turn off tracking or delete your advertising ID; if you subscribe, nothing is sent to ad networks; and when you are not using the app, nothing is sent. Each company's contact details are in its privacy policy.</p>
 
 <h2>8. Retention and deletion</h2>
-<p>The only things we keep are sales notifications (product name, amount and order number) and emails you send us. Sales notifications are kept for as long as needed for settlement and refund checks, and emails we receive are kept only as long as needed to reply, then deleted. Values on your device are deleted together with the app. Data held by ad networks is subject to those companies' policies.</p>
+<p>We keep no user data in any database. The purchase identifier in sales notices is used only briefly in server memory, the server access log is deleted when Render's log retention period ends, and the one line sent to the developer's messenger (app name, product, price) contains nothing that identifies you. Emails we receive are kept only as long as needed to reply, then deleted. Values on your device are deleted together with the app. Data held by ad networks is subject to those companies' policies.</p>
+<p><strong>How we destroy data</strong> — Data is deleted without delay once its purpose is fulfilled. Support emails are deleted from the mailbox once we have replied, and the trash is emptied so they cannot be recovered. The sales notice server log is deleted automatically when Render's log retention period ends, and purchase identifiers held in server memory disappear when the server restarts. Data on your device is deleted when you delete the app. We keep no personal information on paper, and none is kept separately under other laws; purchase records are kept by Apple and Google under the applicable laws and their own policies.</p>
 
-<h2>9. Children under 14</h2>
-<p>UNCLUE is a game with adult stories such as investigating infidelity and is not directed at children. We do not knowingly collect personal information from children.</p>
+<h2>9. Security measures</h2>
+<ul>
+<li><strong>Administrative</strong> — Only the privacy officer can handle personal information, and we collect only what the app needs to work.</li>
+<li><strong>Technical</strong> — Every request the app sends travels over encrypted HTTPS. Our servers have no database of users' personal information. The sales notice endpoint rejects requests without its key and limits the number of requests per IP; Apple and Google notices are accepted only at a secret server address; and the log keeps only the start of the purchase identifier and the first two parts of the IP address. On Android, purchases are also verified on the device by Google's signature.</li>
+<li><strong>Physical</strong> — We have no server room or paper records of our own; servers run in the facilities of the processors in section 7.</li>
+</ul>
 
-<h2>10. Music</h2>
+<h2>10. Children under 14</h2>
+<p>UNCLUE is a game with adult stories such as investigating infidelity and is not directed at children. We do not knowingly collect personal information from children. The legal guardian of a child under 14 may exercise the rights in section 12 on the child's behalf.</p>
+
+<h2>11. Music</h2>
 <p>The background music was composed and synthesized by us. No one else's recordings or samples were used.</p>
 
-<h2>11. Your rights</h2>
-<p>You may request access, correction, deletion or suspension of processing of your personal information under applicable privacy laws. The only data we hold are sales notifications and emails, and we will check and handle your request. You can delete the values on your device at any time by deleting the app, and you can turn off or delete the advertising identifier as described in sections 2 and 4.</p>
+<h2>12. Your rights</h2>
+<p>You may request access, correction, deletion or suspension of processing of your personal information under applicable privacy laws. The only data we hold are sales notices briefly kept in server logs and emails, and we will check and handle your request. You can delete the values on your device at any time by deleting the app.</p>
+<p><strong>How to exercise your rights</strong> — Email us at the address in section 14. A legal guardian or someone you authorize may also ask on your behalf by attaching a letter of authorization. We act within 10 days of receiving the request and tell you the result by email; if we refuse or delay, we explain why and how to object.</p>
+<p><strong>Opting out of the advertising identifier</strong> — iPhone: Settings → Privacy &amp; Security → Tracking, then turn off this app (or "Allow Apps to Request to Track"). You can also turn off Personalized Ads under Settings → Privacy &amp; Security → Apple Advertising. Android: Settings → Privacy (or Google) → Ads → Delete advertising ID. In the EEA, the UK and Switzerland you can also change this under "Ad privacy" in the app's Settings tab. Subscribers' apps do not connect to ad networks.</p>
+<p><strong>Data portability</strong> — We keep no user data, so there is nothing to transfer elsewhere.</p>
+<p><strong>Automated decisions</strong> — We make no decisions affecting you by fully automated means (Article 37-2 of the Korean Personal Information Protection Act). Which ad an ad network shows follows that network's policy.</p>
 
-<h2>12. Changes to this policy</h2>
+<h2>13. Changes to this policy</h2>
 <p>If this policy changes, we will update the effective date on this page. The revised policy takes effect on the day it is posted here.</p>
+<p>Previous effective dates: November 18, 2026; October 29, 2026. Earlier versions can be seen in the history of the public repository that hosts this policy (github.com/wingoblin/policy).</p>
 
-<h2>13. Privacy officer and contact</h2>
+<h2>14. Privacy officer and contact</h2>
 <ul>
 <li><strong>Developer:</strong> Nemo Factory</li>
-<li><strong>Privacy officer:</strong> the app's developer</li>
+<li><strong>Privacy officer:</strong> Nemo Factory</li>
+<li><strong>Access requests and complaints:</strong> <a href="mailto:contact@nemofactory.co.kr">contact@nemofactory.co.kr</a></li>
 <li><strong>Contact:</strong> <a href="mailto:contact@nemofactory.co.kr">contact@nemofactory.co.kr</a></li>
 </ul>
 
-<h2>14. Remedies</h2>
+<h2>15. Remedies</h2>
 <p>If you need advice or wish to report a privacy violation, you may contact the following Korean authorities.</p>
 <ul>
 <li>Personal Information Infringement Report Center (KISA) — <a href="https://privacy.kisa.or.kr">privacy.kisa.or.kr</a> / 118</li>

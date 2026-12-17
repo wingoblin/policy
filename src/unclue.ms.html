@@ -1,8 +1,18 @@
 <h1>Dasar Privasi UNCLUE</h1>
 
-<p><strong>Berkuat kuasa:</strong> 18 November 2026 (disemak semula)<br /><strong>Tarikh berkuat kuasa dasar sebelumnya:</strong> 29 Oktober 2026<br /><strong>Hubungi:</strong> contact@nemofactory.co.kr</p>
+<p><strong>Berkuat kuasa:</strong> 17 Disember 2026<br /><strong>Hubungi:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>Secara ringkas</strong><br />UNCLUE tiada pendaftaran dan tiada log masuk, dan tidak meminta maklumat peribadi seperti nama atau butiran hubungan anda. Kemajuan permainan disimpan pada peranti anda sahaja. Namun, apabila anda bermain secara percuma, <strong>iklan</strong> akan dipaparkan, dan rangkaian iklan boleh membaca <strong>ID iklan</strong> peranti anda (bahagian 4). Jika anda melanggan (UNCLUE PASS), iklan tidak dipaparkan, dan pembayaran diuruskan oleh App Store dan Google Play (bahagian 5).</p>
+
+<h2>Sekilas pandang</h2>
+<table>
+<tr><th>Data</th><th>Tujuan</th><th>Bila dan bagaimana</th><th>Disimpan</th></tr>
+<tr><td>E-mel pertanyaan (alamat e-mel anda dan apa yang anda tulis, serta versi apl dan jenis peranti dalam subjek)</td><td>Membalas anda</td><td>Hanya apabila anda menghantar e-mel kepada kami (bahagian 1)</td><td>Dipadam setelah kami membalas (bahagian 8)</td></tr>
+<tr><td>ID iklan, maklumat peranti, kawasan anggaran yang diteka daripada IP, iklan yang dilihat atau diketik (pada Android, juga maklumat aplikasi yang dipasang)</td><td>Memaparkan iklan, mengukurnya, mencegah penipuan iklan</td><td>Dibaca terus oleh rangkaian iklan daripada peranti pengguna yang tidak melanggan (bahagian 4)</td><td>Mengikut dasar setiap rangkaian iklan</td></tr>
+<tr><td>Pemberitahuan jualan: ID produk, harga, pengecam pembelian kedai; dalam log pelayan, bahagian awal pengecam pembelian, user agent apl dan dua bahagian pertama alamat IP</td><td>Pemberitahuan jualan, membuang pemberitahuan berganda, mengesan permintaan penyalahgunaan</td><td>Secara automatik apabila langganan dibeli, diperbaharui, dibatalkan atau dibayar balik (bahagian 5)</td><td>Dipadam secara automatik apabila tempoh simpanan log pelayan tamat</td></tr>
+<tr><td>Alamat IP dan masa akses (log pelayan)</td><td>Semakan versi, penghantaran kemas kini apl</td><td>Secara automatik apabila apl dibuka (bahagian 3)</td><td>Mengikut dasar setiap penyedia</td></tr>
+</table>
+<p>Kami memproses e-mel pertanyaan untuk menjawab permintaan anda, serta pemberitahuan jualan dan log akses kerana ia diperlukan untuk menyediakan perkhidmatan dan langganan yang anda minta (Akta Perlindungan Maklumat Peribadi Korea, Perkara 15(1)(4)). ID iklan hanya digunakan untuk iklan diperibadikan jika anda membenarkan penjejakan (iPhone) atau menerima iklan diperibadikan (Eropah). Kami tidak memproses data sensitif atau pengecam unik seperti nombor kad pengenalan.</p>
 
 <h2>1. Maklumat peribadi yang kami kumpul</h2>
 <p><strong>Kami tidak pernah mengumpul maklumat peribadi seperti nama, butiran hubungan, e-mel atau foto.</strong> Tiada fungsi akaun, jadi tiada pendaftaran atau log masuk.</p>
@@ -22,10 +32,11 @@
 
 <h2>3. Semua permintaan yang dihantar oleh apl</h2>
 <ul>
-<li><strong>Semakan versi:</strong> apabila dibuka, apl membaca satu fail kecil yang menyatakan sama ada versi semasa masih boleh digunakan (pengehosan: Netlify). Ia hanya dibaca dan tidak membawa sebarang data anda.</li>
+<li><strong>Semakan versi:</strong> apabila dibuka, apl membaca satu fail kecil yang menyatakan sama ada versi semasa masih boleh digunakan, bersama tetapan iklan (slot iklan dan nilai untuk mematikan iklan dalam keadaan kecemasan) (pengehosan: Netlify). Sebelum memaparkan iklan, apl juga menyemak seketika alamat yang sama untuk mengetahui sama ada internet boleh dicapai. Ia hanya dibaca dan tidak membawa sebarang data anda.</li>
 <li><strong>Semakan kemas kini apl (Expo):</strong> apabila dibuka, apl bertanya kepada pelayan kemas kini Expo sama ada terdapat kemas kini skrin baharu. Tiada maklumat peribadi disertakan; alamat IP anda mungkin tercatat dalam log pelayan tersebut.</li>
 <li><strong>Iklan (versi yang mempunyai iklan):</strong> apl berhubung dengan rangkaian iklan untuk memuatkan dan memaparkan iklan. Butirannya ada dalam bahagian 4.</li>
 <li><strong>Pembayaran langganan:</strong> apabila anda membeli atau memulihkan langganan, apl berhubung dengan App Store dan Google Play. Butirannya ada dalam bahagian 5.</li>
+<li><strong>Pemberitahuan jualan (Android sahaja):</strong> apabila pembayaran langganan selesai pada Android, apl menghantar satu baris ke pelayan kami. Butirannya ada dalam bahagian 5.</li>
 </ul>
 <p>Selain itu, apl tidak bersambung ke internet. Kemajuan dan pengakhiran permainan anda tidak pernah keluar dari peranti.</p>
 
@@ -46,10 +57,10 @@
 
 <h2>5. Langganan (UNCLUE PASS)</h2>
 <ul>
-<li><strong>Apakah ia:</strong> langganan bulanan dan tahunan yang diperbaharui secara automatik. Sepanjang tempoh langganan, semua kes boleh dibuka dan iklan tidak dipaparkan. Langganan diperbaharui secara automatik apabila tempohnya tamat, dan anda boleh membatalkannya bila-bila masa dalam pengurusan langganan App Store atau Google Play selewat-lewatnya 24 jam sebelum pembayaran seterusnya.</li>
+<li><strong>Apakah ia:</strong> langganan mingguan, bulanan atau tahunan yang diperbaharui secara automatik. Sepanjang tempoh langganan, iklan langsung tidak dipaparkan (termasuk pada petunjuk), dan anda boleh menikmati semua kes tanpa had kes harian versi percuma. Langganan diperbaharui secara automatik apabila tempohnya tamat, dan anda boleh membatalkannya bila-bila masa dalam pengurusan langganan App Store atau Google Play selewat-lewatnya 24 jam sebelum pembayaran seterusnya.</li>
 <li><strong>Pemprosesan pembayaran:</strong> pembayaran diuruskan oleh App Store (Apple) dan Google Play (Google). Maklumat pembayaran seperti nombor kad atau alamat tidak sampai kepada kami.</li>
 <li><strong>Semakan pembelian:</strong> apl menyemak sama ada anda sedang melanggan berdasarkan rekod pembelian yang dikembalikan oleh kedai. Pada Android, apl juga menyemak tandatangannya sekali lagi di dalam peranti untuk memastikan rekod itu benar-benar dikeluarkan oleh Google.</li>
-<li><strong>Pemberitahuan jualan:</strong> untuk mengetahui keadaan jualan, pada iPhone Apple menghantar pemberitahuan pembelian, pembaharuan dan bayaran balik ke pelayan kami, manakala pada Android apl menghantar satu baris ke pelayan kami (pengehosan: Render) sebaik sahaja pembayaran berjaya. Kandungannya hanyalah nama produk, jumlah, nombor pesanan kedai dan jenis peranti; ia tidak mengandungi maklumat peribadi seperti nama, butiran hubungan atau akaun. Pemberitahuan ini hanya digunakan oleh pengendali untuk menyemak jualan.</li>
+<li><strong>Pemberitahuan jualan:</strong> untuk mengetahui keadaan jualan, pelayan kami (gwansang-server.onrender.com, pengehosan: Render) menerima pemberitahuan. Pada iPhone, Apple menghantar pemberitahuan pembelian, pembaharuan, pembatalan dan bayaran balik ke pelayan. Pada Android, sebaik sahaja pembayaran selesai, apl menghantar satu permintaan yang mengandungi nama apl, platform, jenis pembelian, ID produk, harga dan pengecam pembelian kedai (token pembelian); pembaharuan, pembatalan dan bayaran balik dilaporkan oleh Google Play melalui Google Cloud, dan pelayan bertanya kepada Google Play tentang produk dan harga langganan itu. Tiada satu pun daripadanya mengandungi nama, butiran hubungan, akaun atau pengecam peranti anda. Pelayan hanya memajukan nama apl, produk dan harga sebagai satu baris kepada pemesej pembangun (Telegram); pengecam pembelian tidak dihantar kepada pemesej. Pengecam pembelian disimpan seketika dalam memori pelayan untuk mengelakkan pemberitahuan berganda dan tidak disimpan dalam mana-mana pangkalan data. Walau bagaimanapun, untuk mengesan permintaan penyalahgunaan, permintaan yang dihantar oleh apl Android meninggalkan satu baris dalam log akses pelayan dengan 24 aksara pertama pengecam pembelian, user agent apl dan dua bahagian pertama alamat IP (cth. 1.2.x.x); baris itu dipadam secara automatik apabila tempoh simpanan log Render tamat. Pemberitahuan ini hanya digunakan oleh pengendali untuk menyemak jualan.</li>
 </ul>
 
 <h2>6. Apa yang disimpan pada peranti anda sahaja</h2>
@@ -57,43 +68,68 @@
 <li><strong>Kemajuan permainan</strong> — kemajuan setiap kes (jam telefon, sama ada kuncinya telah dibuka, perbualan anda dengan klien, soalan yang anda jawab dengan betul dan pengakhirannya), serta masa yang diambil dan bilangan petunjuk yang dilihat.</li>
 <li><strong>Tetapan</strong> — nama yang anda taip sebagai nama panggilan anda dalam permainan, bahasa yang anda pilih, dan sama ada muzik latar dan kesan bunyi dihidupkan.</li>
 <li><strong>Status langganan</strong> — sama ada anda sedang melanggan. Ia hanya digunakan untuk menentukan sama ada iklan dipaparkan dan sama ada kes dibuka.</li>
-<li><strong>Rekod berkaitan iklan</strong> (versi yang mempunyai iklan) — penanda seperti berapa banyak iklan berganjaran yang telah anda tonton dan sama ada iklan skrin penuh telah dipaparkan, serta pilihan anda tentang iklan diperibadikan di Eropah.</li>
+<li><strong>Rekod kes harian</strong> — berapa banyak kes yang anda mainkan hari ini dalam versi percuma dan kes mana yang sudah anda selesaikan. Ia hanya digunakan untuk mengira had harian.</li>
+<li><strong>Penanda kes permulaan dan permintaan penilaian</strong> — sama ada anda sudah menamatkan kes permulaan dan sama ada kami sudah meminta anda menilai apl, supaya kami tidak meminta lagi.</li>
+<li><strong>Rekod berkaitan iklan</strong> (versi yang mempunyai iklan) — penanda seperti berapa banyak iklan berganjaran yang telah anda tonton, sama ada iklan skrin penuh telah dipaparkan, rekod ketikan iklan yang disimpan untuk mencegah penipuan iklan, salinan tetapan iklan yang dimuat turun, serta pilihan anda tentang iklan diperibadikan di Eropah.</li>
 </ul>
 <p>Semua perkara di atas hanya berada dalam peranti dan tidak dihantar kepada kami. <strong>Semuanya dipadam bersama apabila anda memadam apl.</strong> Tiada satu pun yang boleh mengenal pasti anda.</p>
 
-<h2>7. Pemberian kepada pihak ketiga, penyumberan luar pemprosesan, pemindahan ke luar negara, penjualan</h2>
-<p>Kami tidak memberikan atau menjual maklumat anda kepada pihak ketiga. Namun, seperti yang dinyatakan di atas, semasa anda menggunakan apl, syarikat-syarikat berikut berhubung <strong>terus</strong> dengan peranti anda. Pelayan syarikat-syarikat ini mungkin berada di luar Korea Selatan (terutamanya di Amerika Syarikat).</p>
+<h2>7. Pemberian kepada pihak ketiga, pemproses, pemindahan ke luar negara, penjualan</h2>
+<p>Kami tidak memberikan atau menjual maklumat anda kepada pihak ketiga. Pembayaran diuruskan terus oleh Apple dan Google mengikut dasar masing-masing. Namun, nilai yang dibaca oleh rangkaian iklan semasa berhubung <strong>terus</strong> dengan peranti anda (bahagian 4) dihantar ke pelayan syarikat-syarikat itu di luar negara.</p>
 <table>
-<tr><th>Syarikat</th><th>Peranan</th><th>Nilai yang berpindah</th></tr>
-<tr><td>Unity Technologies (LevelPlay) dan rangkaian iklan yang berkaitan</td><td>Pengantaraan dan paparan iklan</td><td>ID iklan, alamat IP (lokasi anggaran), maklumat peranti, rekod iklan yang dilihat dan diketik, keputusan dan masa muat permintaan iklan, masa aplikasi dibuka dan iklan dipaparkan</td></tr>
-<tr><td>Apple · Google</td><td>Pembayaran langganan, pemberitahuan jualan</td><td>Rekod pembelian kedai (maklumat pembayaran hanya dipegang oleh kedai)</td></tr>
-<tr><td>Render</td><td>Pelayan yang menerima pemberitahuan jualan (Android)</td><td>Nama produk, jumlah, nombor pesanan, jenis peranti</td></tr>
-<tr><td>Expo · Netlify</td><td>Semakan kemas kini apl dan versi</td><td>Permintaan itu sendiri (alamat IP mungkin tercatat dalam log pelayan)</td></tr>
+<tr><th>Penerima</th><th>Data</th><th>Tujuan</th></tr>
+<tr><td>Unity Technologies (LevelPlay, Unity Ads)</td><td>ID iklan, alamat IP (lokasi anggaran), maklumat peranti, rekod iklan yang dilihat dan diketik, keputusan dan masa muat permintaan iklan, masa apl dibuka dan iklan dipaparkan</td><td>Pengantaraan, paparan dan pengukuran iklan</td></tr>
+<tr><td>Liftoff Mobile, Inc. (Liftoff Monetize)</td><td>ID iklan, maklumat peranti, lokasi anggaran, interaksi dengan iklan</td><td>Paparan dan pengukuran iklan</td></tr>
+<tr><td>Meta Platforms, Inc. (Meta Audience Network)</td><td>ID iklan, maklumat peranti, lokasi anggaran, interaksi dengan iklan</td><td>Paparan dan pengukuran iklan</td></tr>
 </table>
+<p>Jika anda tidak mahu begini, matikan penjejakan atau padam ID iklan anda supaya ID iklan tidak dikongsi (bahagian 12).</p>
+<p><strong>Pemproses</strong> — Apl berjalan pada pelayan syarikat-syarikat berikut. Kami sendiri tidak menyerahkan sebarang data pengguna kepada mereka, tetapi apabila apl berhubung, alamat IP dan masa akses anda dicatat dalam log mereka, dan pelayan pemberitahuan jualan menerima nilai dalam bahagian 5, jadi kami menyenaraikan mereka sebagai pemproses. Mereka tidak menggunakan nilai ini di luar operasi perkhidmatan dan melindunginya mengikut terma dan dasar masing-masing.</p>
+<table>
+<tr><th>Pemproses (negara)</th><th>Tugas</th><th>Data</th><th>Tempoh</th></tr>
+<tr><td>Netlify, Inc. (AS)</td><td>Menyampaikan fail semakan versi dan tetapan iklan</td><td>Alamat IP, masa akses</td><td>Tempoh simpanan log penyedia</td></tr>
+<tr><td>650 Industries, Inc. (Expo, AS)</td><td>Menyampaikan kemas kini apl</td><td>Alamat IP, masa akses, versi apl, jenis peranti</td><td>Tempoh simpanan log penyedia</td></tr>
+<tr><td>Render Services, Inc. (AS)</td><td>Mengendalikan pelayan pemberitahuan jualan</td><td>Nilai pemberitahuan jualan dan log pelayan dalam bahagian 5</td><td>Tempoh simpanan log penyedia</td></tr>
+<tr><td>Google LLC (Google Cloud, AS)</td><td>Menyampaikan pemberitahuan pembaharuan, pembatalan dan bayaran balik langganan Android</td><td>Pengecam pembelian, ID produk, jenis pemberitahuan</td><td>Tempoh simpanan log penyedia</td></tr>
+</table>
+<p><strong>Pemindahan ke luar negara</strong> — Syarikat-syarikat di atas dan rangkaian iklan mempunyai pelayan di luar Korea Selatan, termasuk di Amerika Syarikat. Semasa anda menggunakan apl, data yang disenaraikan dihantar melalui internet (HTTPS disulitkan) mengikut keperluan, dan disimpan selama tempoh yang ditunjukkan di atas. Pemindahan ini berdasarkan Perkara 28-8(1)(3) Akta Perlindungan Maklumat Peribadi Korea (penyumberan luar dan penyimpanan yang diperlukan untuk melaksanakan perkhidmatan, dimaklumkan dalam dasar ini); ID iklan hanya digunakan untuk iklan diperibadikan dengan kebenaran penjejakan atau persetujuan anda. Jika anda tidak mahu begini, matikan penjejakan atau padam ID iklan anda; jika anda melanggan, tiada apa-apa dihantar kepada rangkaian iklan; dan apabila anda tidak menggunakan apl, tiada apa-apa dihantar. Butiran hubungan setiap syarikat ada dalam dasar privasinya.</p>
 
 <h2>8. Tempoh penyimpanan dan pemadaman</h2>
-<p>Yang kami simpan hanyalah pemberitahuan jualan (nama produk, jumlah, nombor pesanan) dan e-mel pertanyaan. Pemberitahuan jualan disimpan selama diperlukan untuk penyelesaian akaun dan semakan bayaran balik, manakala e-mel pertanyaan hanya disimpan selama diperlukan untuk membalas, kemudian dipadam. Nilai pada peranti dipadam bersama apabila apl dipadam. Nilai yang dipegang oleh rangkaian iklan tertakluk pada dasar syarikat masing-masing.</p>
+<p>Kami tidak menyimpan data pengguna dalam mana-mana pangkalan data. Pengecam pembelian dalam pemberitahuan jualan hanya digunakan seketika dalam memori pelayan, log akses pelayan dipadam apabila tempoh simpanan log Render tamat, dan satu baris yang dihantar kepada pemesej pembangun (nama apl, produk, harga) tidak mengandungi apa-apa yang mengenal pasti anda. E-mel yang kami terima hanya disimpan selama diperlukan untuk membalas, kemudian dipadam. Nilai pada peranti dipadam bersama apabila apl dipadam. Nilai yang dipegang oleh rangkaian iklan tertakluk pada dasar syarikat masing-masing.</p>
+<p><strong>Cara kami memusnahkan data</strong> — Data dipadam tanpa lengah sebaik sahaja tujuannya selesai. E-mel pertanyaan dipadam daripada peti mel selepas kami membalas, dan tong sampah dikosongkan supaya tidak boleh dipulihkan. Log pelayan pemberitahuan jualan dipadam secara automatik apabila tempoh simpanan log Render tamat, dan pengecam pembelian dalam memori pelayan hilang apabila pelayan dimulakan semula. Data pada peranti anda dipadam apabila anda memadam apl. Kami tidak menyimpan maklumat peribadi di atas kertas, dan tiada yang disimpan secara berasingan di bawah undang-undang lain; rekod pembelian disimpan oleh Apple dan Google di bawah undang-undang yang terpakai dan dasar mereka sendiri.</p>
 
-<h2>9. Kanak-kanak bawah 14 tahun</h2>
-<p>UNCLUE ialah permainan yang mengandungi cerita dewasa seperti penyiasatan curang dan tidak ditujukan kepada kanak-kanak. Kami tidak dengan sengaja mengumpul maklumat peribadi kanak-kanak.</p>
+<h2>9. Langkah keselamatan</h2>
+<ul>
+<li><strong>Pentadbiran</strong> — Hanya pegawai privasi boleh mengendalikan maklumat peribadi, dan kami hanya mengumpul apa yang diperlukan supaya apl berfungsi.</li>
+<li><strong>Teknikal</strong> — Setiap permintaan yang dihantar oleh apl melalui HTTPS yang disulitkan. Pelayan kami tidak mempunyai pangkalan data maklumat peribadi pengguna. Titik akhir pemberitahuan jualan menolak permintaan tanpa kuncinya dan mengehadkan bilangan permintaan bagi setiap IP; pemberitahuan Apple dan Google hanya diterima pada alamat pelayan yang dirahsiakan; dan log hanya menyimpan bahagian awal pengecam pembelian serta dua bahagian pertama alamat IP. Pada Android, pembelian juga disahkan pada peranti dengan tandatangan Google.</li>
+<li><strong>Fizikal</strong> — Kami tidak mempunyai bilik pelayan atau rekod kertas sendiri; pelayan berjalan di kemudahan pemproses dalam bahagian 7.</li>
+</ul>
 
-<h2>10. Sumber muzik</h2>
+<h2>10. Kanak-kanak bawah 14 tahun</h2>
+<p>UNCLUE ialah permainan yang mengandungi cerita dewasa seperti penyiasatan curang dan tidak ditujukan kepada kanak-kanak. Kami tidak dengan sengaja mengumpul maklumat peribadi kanak-kanak. Penjaga sah kanak-kanak bawah 14 tahun boleh menggunakan hak dalam bahagian 12 bagi pihak kanak-kanak itu.</p>
+
+<h2>11. Sumber muzik</h2>
 <p>Muzik latar digubah dan disintesis sendiri oleh kami. Tiada rakaman atau sampel milik orang lain digunakan.</p>
 
-<h2>11. Hak anda</h2>
-<p>Di bawah undang-undang perlindungan maklumat peribadi, anda boleh meminta akses, pembetulan, pemadaman atau penghentian pemprosesan maklumat peribadi anda. Yang kami pegang hanyalah pemberitahuan jualan dan e-mel pertanyaan; jika anda memintanya, kami akan menyemak dan mengambil tindakan. Nilai pada peranti boleh anda padam sendiri bila-bila masa dengan memadam apl, dan ID iklan boleh anda matikan atau padam dengan cara yang diterangkan dalam bahagian 2 dan 4.</p>
+<h2>12. Hak anda</h2>
+<p>Di bawah undang-undang perlindungan maklumat peribadi, anda boleh meminta akses, pembetulan, pemadaman atau penghentian pemprosesan maklumat peribadi anda. Yang kami pegang hanyalah pemberitahuan jualan yang disimpan seketika dalam log pelayan dan e-mel pertanyaan; kami akan menyemak dan mengendalikan permintaan anda. Nilai pada peranti boleh anda padam sendiri bila-bila masa dengan memadam apl.</p>
+<p><strong>Cara menggunakan hak anda</strong> — E-mel kami di alamat dalam bahagian 14. Penjaga sah atau orang yang anda beri kuasa juga boleh membuat permintaan bagi pihak anda dengan melampirkan surat kuasa. Kami bertindak dalam tempoh 10 hari selepas menerima permintaan dan memaklumkan keputusan melalui e-mel; jika kami menolak atau menangguhkan, kami menjelaskan sebabnya dan cara membantah.</p>
+<p><strong>Menyahaktifkan ID iklan</strong> — iPhone: Seting → Privasi &amp; Keselamatan → Penjejakan, kemudian matikan apl ini (atau “Allow Apps to Request to Track”). Anda juga boleh mematikan Iklan Diperibadikan di bawah Seting → Privasi &amp; Keselamatan → Apple Advertising. Android: Tetapan → Privasi (atau Google) → Iklan → Padam ID iklan. Di EEA, UK dan Switzerland, anda juga boleh menukarnya di “Privasi iklan” dalam tab Tetapan apl. Apl pelanggan tidak berhubung dengan rangkaian iklan.</p>
+<p><strong>Kebolehpindahan data</strong> — Kami tidak menyimpan data pengguna, jadi tiada apa-apa untuk dipindahkan ke tempat lain.</p>
+<p><strong>Keputusan automatik</strong> — Kami tidak membuat keputusan yang menjejaskan anda dengan cara automatik sepenuhnya (Perkara 37-2 Akta Perlindungan Maklumat Peribadi Korea). Iklan yang dipaparkan oleh sesuatu rangkaian iklan mengikut dasar rangkaian itu.</p>
 
-<h2>12. Perubahan pada dasar ini</h2>
+<h2>13. Perubahan pada dasar ini</h2>
 <p>Jika dasar ini berubah, kami akan memaklumkannya dengan mengemas kini tarikh berkuat kuasa pada halaman ini. Dasar yang diubah berkuat kuasa mulai hari ia disiarkan pada halaman ini.</p>
+<p>Tarikh berkuat kuasa sebelumnya: 18 November 2026; 29 Oktober 2026. Versi terdahulu boleh dilihat dalam sejarah repositori awam yang menyimpan dasar ini (github.com/wingoblin/policy).</p>
 
-<h2>13. Pegawai privasi dan hubungan</h2>
+<h2>14. Pegawai privasi dan hubungan</h2>
 <ul>
 <li><strong>Pembangun:</strong> Nemo Factory</li>
-<li><strong>Pegawai privasi:</strong> pembangun apl sendiri</li>
+<li><strong>Pegawai privasi:</strong> Nemo Factory</li>
+<li><strong>Permintaan akses dan aduan:</strong> <a href="mailto:contact@nemofactory.co.kr">contact@nemofactory.co.kr</a></li>
 <li><strong>Hubungi:</strong> <a href="mailto:contact@nemofactory.co.kr">contact@nemofactory.co.kr</a></li>
 </ul>
 
-<h2>14. Remedi</h2>
+<h2>15. Remedi</h2>
 <p>Jika anda memerlukan nasihat atau ingin melaporkan pelanggaran privasi, anda boleh menghubungi pihak berkuasa Korea berikut.</p>
 <ul>
 <li>Pusat Laporan Pelanggaran Maklumat Peribadi (KISA) — <a href="https://privacy.kisa.or.kr">privacy.kisa.or.kr</a> / 118</li>

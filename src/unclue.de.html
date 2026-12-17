@@ -1,8 +1,18 @@
 <h1>UNCLUE — Datenschutzerklärung</h1>
 
-<p><strong>Gültig ab:</strong> 18. November 2026 (überarbeitet)<br /><strong>Vorherige Fassung gültig ab:</strong> 29. Oktober 2026<br /><strong>Kontakt:</strong> contact@nemofactory.co.kr</p>
+<p><strong>Gültig ab:</strong> 17. Dezember 2026<br /><strong>Kontakt:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>In einem Satz</strong><br />UNCLUE hat weder Registrierung noch Anmeldung und nimmt keine personenbezogenen Daten wie Ihren Namen oder Ihre Kontaktdaten entgegen. Ihr Spielfortschritt wird nur auf Ihrem Gerät gespeichert. In der kostenlosen Version wird jedoch <strong>Werbung</strong> angezeigt, und Werbenetzwerke können die <strong>Werbe-ID</strong> Ihres Geräts auslesen (Abschnitt 4). Wenn Sie ein Abo (UNCLUE PASS) abschließen, wird keine Werbung angezeigt; die Zahlung wickeln der App Store bzw. Google Play ab (Abschnitt 5).</p>
+
+<h2>Auf einen Blick</h2>
+<table>
+<tr><th>Daten</th><th>Zweck</th><th>Wann und wie</th><th>Aufbewahrung</th></tr>
+<tr><td>Kontakt-E-Mail (Ihre E-Mail-Adresse und Ihr Text sowie App-Version und Gerätetyp im Betreff)</td><td>Antwort an Sie</td><td>Nur, wenn Sie uns eine E-Mail senden (Abschnitt 1)</td><td>Gelöscht, sobald wir geantwortet haben (Abschnitt 8)</td></tr>
+<tr><td>Werbe-ID, Geräteinformationen, anhand der IP geschätzte ungefähre Region, gesehene oder angetippte Anzeigen (unter Android auch Angaben zu installierten Apps)</td><td>Werbung anzeigen, messen, Werbebetrug verhindern</td><td>Von den Werbenetzwerken direkt vom Gerät von Nutzern ohne Abo ausgelesen (Abschnitt 4)</td><td>Nach der Richtlinie des jeweiligen Werbenetzwerks</td></tr>
+<tr><td>Verkaufsmeldung: Produkt-ID, Preis, Kaufkennung des Stores; im Serverprotokoll der Anfang der Kaufkennung, der User-Agent der App und die ersten zwei Teile der IP-Adresse</td><td>Verkaufsmeldung, Entfernen doppelter Meldungen, Erkennen missbräuchlicher Anfragen</td><td>Automatisch beim Kauf, bei der Verlängerung, Kündigung oder Erstattung eines Abos (Abschnitt 5)</td><td>Automatisch gelöscht, wenn die Aufbewahrungsdauer des Serverprotokolls endet</td></tr>
+<tr><td>IP-Adresse und Zugriffszeit (Serverprotokolle)</td><td>Versionsprüfung, Bereitstellung von App-Updates</td><td>Automatisch beim Start der App (Abschnitt 3)</td><td>Nach der Richtlinie des jeweiligen Anbieters</td></tr>
+</table>
+<p>Wir verarbeiten Kontakt-E-Mails, um Ihr Anliegen zu beantworten, sowie Verkaufsmeldungen und Zugriffsprotokolle, weil sie zur Bereitstellung des Dienstes und des von Ihnen gewünschten Abos nötig sind (koreanisches Gesetz zum Schutz personenbezogener Daten, Article 15(1)(4)). Die Werbe-ID wird nur dann für personalisierte Werbung verwendet, wenn Sie Tracking erlauben (iPhone) oder personalisierter Werbung zustimmen (Europa). Wir verarbeiten weder sensible Daten noch eindeutige Kennungen wie Ausweisnummern.</p>
 
 <h2>1. Erhobene personenbezogene Daten</h2>
 <p><strong>Wir erheben keine personenbezogenen Daten wie Namen, Kontaktdaten, E-Mail-Adresse oder Fotos.</strong> Die App hat keine Konten, daher gibt es keine Registrierung und keine Anmeldung.</p>
@@ -22,10 +32,11 @@
 
 <h2>3. Alle Anfragen, die die App nach außen sendet</h2>
 <ul>
-<li><strong>Versionsprüfung:</strong> Beim Start liest die App eine kleine Datei, in der steht, ob die aktuelle Version weiter genutzt werden darf (gehostet bei Netlify). Sie wird nur gelesen; es werden keine Ihrer Werte mitgesendet.</li>
+<li><strong>Versionsprüfung:</strong> Beim Start liest die App eine kleine Datei, in der steht, ob die aktuelle Version weiter genutzt werden darf, sowie die Werbeeinstellungen (Werbeplätze und ein Wert, mit dem Werbung im Notfall abgeschaltet werden kann) (gehostet bei Netlify). Kurz bevor eine Anzeige gezeigt wird, prüft die App außerdem über dieselbe Adresse knapp, ob das Internet erreichbar ist. Sie wird nur gelesen; es werden keine Ihrer Werte mitgesendet.</li>
 <li><strong>Prüfung auf App-Updates (Expo):</strong> Beim Start fragt die App beim Update-Server von Expo nach, ob ein neues Bildschirm-Update vorliegt. Es werden keine personenbezogenen Daten mitgesendet; in den Protokollen dieses Servers kann Ihre IP-Adresse verbleiben.</li>
 <li><strong>Werbung (Versionen mit Werbung):</strong> Um Anzeigen zu laden und anzuzeigen, kommuniziert die App mit Werbenetzwerken. Einzelheiten stehen in Abschnitt 4.</li>
 <li><strong>Abo-Zahlung:</strong> Wenn Sie ein Abo kaufen oder wiederherstellen, kommuniziert die App mit dem App Store bzw. Google Play. Einzelheiten stehen in Abschnitt 5.</li>
+<li><strong>Verkaufsmeldung (nur Android):</strong> Wenn unter Android eine Abo-Zahlung abgeschlossen ist, sendet die App eine Zeile an unseren Server. Näheres siehe Abschnitt 5.</li>
 </ul>
 <p>Darüber hinaus stellt die App keine Internetverbindung her. Ihr Spielfortschritt und die Enden verlassen Ihr Gerät nie.</p>
 
@@ -46,10 +57,10 @@
 
 <h2>5. Abo (UNCLUE PASS)</h2>
 <ul>
-<li><strong>Was es ist:</strong> ein monatliches oder jährliches, sich automatisch verlängerndes Abo. Während des Abos können Sie alle Fälle öffnen, und es wird keine Werbung angezeigt. Am Ende jedes Zeitraums verlängert es sich automatisch; Sie können es bis 24 Stunden vor der nächsten Zahlung jederzeit in der Abo-Verwaltung des App Store bzw. von Google Play kündigen.</li>
+<li><strong>Was es ist:</strong> ein wöchentliches, monatliches oder jährliches, sich automatisch verlängerndes Abo. Während des Abos wird gar keine Werbung angezeigt (auch bei Hinweisen nicht), und Sie können alle Fälle ohne die tägliche Fallgrenze der kostenlosen Version genießen. Am Ende jedes Zeitraums verlängert es sich automatisch; Sie können es bis 24 Stunden vor der nächsten Zahlung jederzeit in der Abo-Verwaltung des App Store bzw. von Google Play kündigen.</li>
 <li><strong>Zahlungsabwicklung:</strong> Die Zahlungen wickeln der App Store (Apple) bzw. Google Play (Google) ab. Zahlungsdaten wie Kartennummer oder Adresse erreichen uns nicht.</li>
 <li><strong>Kaufprüfung:</strong> Die App prüft anhand der vom Store zurückgegebenen Kaufhistorie, ob Sie ein aktives Abo haben. Unter Android prüft sie zusätzlich auf dem Gerät anhand der Signatur, ob diese Historie tatsächlich von Google ausgestellt wurde.</li>
-<li><strong>Verkaufsmeldungen:</strong> Um den Überblick über die Verkäufe zu behalten, sendet Apple unter iOS Meldungen zu Kauf, Verlängerung und Erstattung an unseren Server, und unter Android sendet die App im Moment einer abgeschlossenen Zahlung eine Zeile an unseren Server (gehostet bei Render). Darin stehen nur Produktname, Betrag, Store-Bestellnummer und Gerätetyp, aber keine personenbezogenen Daten wie Name, Kontaktdaten oder Konto. Die Meldungen nutzt der Betreiber ausschließlich, um die Verkäufe zu prüfen.</li>
+<li><strong>Verkaufsmeldungen:</strong> Um den Überblick über die Verkäufe zu behalten, empfängt unser Server (gwansang-server.onrender.com, gehostet bei Render) Meldungen. Auf dem iPhone sendet Apple Kauf-, Verlängerungs-, Kündigungs- und Erstattungsmeldungen an den Server. Unter Android sendet die App in dem Moment, in dem eine Zahlung abgeschlossen ist, eine Anfrage mit App-Name, Plattform, Kaufart, Produkt-ID, Preis und der Kaufkennung des Stores (Purchase Token); Verlängerungen, Kündigungen und Erstattungen meldet Google Play über Google Cloud, und der Server fragt bei Google Play Produkt und Preis dieses Abos ab. Nichts davon enthält Ihren Namen, Ihre Kontaktdaten, Ihr Konto oder Gerätekennungen. Der Server leitet nur App-Name, Produkt und Preis als eine Zeile an den Messenger des Entwicklers (Telegram) weiter; die Kaufkennung wird nicht an den Messenger gesendet. Die Kaufkennung liegt nur kurz im Arbeitsspeicher des Servers, um doppelte Meldungen zu vermeiden, und wird in keiner Datenbank gespeichert. Um missbräuchliche Anfragen zu erkennen, hinterlassen Anfragen der Android-App jedoch eine Zeile im Zugriffsprotokoll des Servers mit den ersten 24 Zeichen der Kaufkennung, dem User-Agent der App und den ersten zwei Teilen der IP-Adresse (z. B. 1.2.x.x); sie wird automatisch gelöscht, wenn die Aufbewahrungsdauer der Protokolle bei Render endet. Die Meldungen werden nur vom Betreiber genutzt, um die Verkäufe zu prüfen.</li>
 </ul>
 
 <h2>6. Nur auf Ihrem Gerät gespeichert</h2>
@@ -57,43 +68,68 @@
 <li><strong>Spielfortschritt</strong> — der Fortschritt in jedem Fall (die Uhr des Telefons im Spiel, ob Sie es entsperrt haben, Ihre Nachrichten mit dem Auftraggeber, die richtig beantworteten Fragen und das Ende), die benötigte Zeit und die Zahl der angesehenen Hinweise.</li>
 <li><strong>Einstellungen</strong> — der Name, den Sie eingegeben haben und mit dem das Spiel Sie anspricht, die gewählte Sprache und ob Hintergrundmusik und Soundeffekte eingeschaltet sind.</li>
 <li><strong>Abo-Status</strong> — ob Sie ein aktives Abo haben. Er wird nur verwendet, um zu entscheiden, ob Werbung angezeigt wird und ob Fälle geöffnet werden.</li>
-<li><strong>Werbebezogene Aufzeichnungen</strong> (Versionen mit Werbung) — Markierungen wie die Zahl der angesehenen Anzeigen mit Belohnung oder ob bereits eine Vollbildanzeige gezeigt wurde, sowie Ihre Entscheidung zu personalisierter Werbung in Europa.</li>
+<li><strong>Tägliche Fallübersicht</strong> — wie viele Fälle Sie heute in der kostenlosen Version gespielt haben und welche Fälle Sie bereits gelöst haben. Sie wird nur verwendet, um die Tagesgrenze zu zählen.</li>
+<li><strong>Markierungen zu Starterfall und Bewertungsanfrage</strong> — ob Sie den Starterfall abgeschlossen haben und ob wir Sie bereits um eine Bewertung der App gebeten haben, damit wir nicht erneut fragen.</li>
+<li><strong>Werbebezogene Aufzeichnungen</strong> (Versionen mit Werbung) — Markierungen wie die Zahl der angesehenen Anzeigen mit Belohnung, ob bereits eine Vollbildanzeige gezeigt wurde, eine Aufzeichnung angetippter Anzeigen zur Verhinderung von Werbebetrug, eine Kopie der heruntergeladenen Werbeeinstellungen sowie Ihre Entscheidung zu personalisierter Werbung in Europa.</li>
 </ul>
 <p>All dies liegt ausschließlich auf Ihrem Gerät und wird nicht an uns übermittelt. <strong>Wenn Sie die App löschen, wird alles mitgelöscht.</strong> Es enthält keinen Wert, der Sie identifizieren könnte.</p>
 
 <h2>7. Weitergabe an Dritte, Auftragsverarbeitung, Übermittlung ins Ausland und Verkauf</h2>
-<p>Wir geben Ihre Daten nicht an Dritte weiter und verkaufen sie nicht. Wie oben beschrieben, kommunizieren jedoch die folgenden Unternehmen während der Nutzung der App <strong>direkt</strong> mit Ihrem Gerät. Ihre Server können sich außerhalb Koreas befinden (hauptsächlich in den Vereinigten Staaten).</p>
+<p>Wir geben Ihre Daten nicht an Dritte weiter und verkaufen sie nicht. Zahlungen wickeln Apple und Google direkt nach ihren eigenen Richtlinien ab. Die Werte, die Werbenetzwerke bei der <strong>direkten</strong> Kommunikation mit Ihrem Gerät auslesen (Abschnitt 4), werden jedoch an die Server dieser Unternehmen im Ausland gesendet.</p>
 <table>
-<tr><th>Unternehmen</th><th>Aufgabe</th><th>Ausgetauschte Werte</th></tr>
-<tr><td>Unity Technologies (LevelPlay) und angebundene Werbenetzwerke</td><td>Vermittlung und Anzeige von Werbung</td><td>Werbe-ID, IP-Adresse (ungefährer Standort), Geräteinformationen, Aufzeichnungen über gesehene oder angetippte Anzeigen, Ergebnisse und Ladezeiten von Anzeigenanfragen, Zeitpunkte des App-Starts und der Anzeigenausspielung</td></tr>
-<tr><td>Apple · Google</td><td>Abo-Zahlung, Verkaufsmeldungen</td><td>Kaufhistorie des Stores (Zahlungsdaten liegen nur beim Store)</td></tr>
-<tr><td>Render</td><td>Server, der Verkaufsmeldungen empfängt (Android)</td><td>Produktname, Betrag, Bestellnummer, Gerätetyp</td></tr>
-<tr><td>Expo · Netlify</td><td>App-Update- und Versionsprüfung</td><td>Die Anfrage selbst (die IP-Adresse kann in Serverprotokollen verbleiben)</td></tr>
+<tr><th>Empfänger</th><th>Daten</th><th>Zweck</th></tr>
+<tr><td>Unity Technologies (LevelPlay, Unity Ads)</td><td>Werbe-ID, IP-Adresse (ungefährer Standort), Geräteinformationen, Aufzeichnungen über gesehene oder angetippte Anzeigen, Ergebnisse und Ladezeiten von Anzeigenanfragen, Zeitpunkte des App-Starts und der Anzeigenausspielung</td><td>Vermittlung, Anzeige und Messung von Werbung</td></tr>
+<tr><td>Liftoff Mobile, Inc. (Liftoff Monetize)</td><td>Werbe-ID, Geräteinformationen, ungefährer Standort, Interaktionen mit Anzeigen</td><td>Anzeige und Messung von Werbung</td></tr>
+<tr><td>Meta Platforms, Inc. (Meta Audience Network)</td><td>Werbe-ID, Geräteinformationen, ungefährer Standort, Interaktionen mit Anzeigen</td><td>Anzeige und Messung von Werbung</td></tr>
 </table>
+<p>Wenn Sie das nicht möchten, schalten Sie das Tracking aus oder löschen Sie Ihre Werbe-ID, dann wird die Werbe-ID nicht mehr weitergegeben (Abschnitt 12).</p>
+<p><strong>Auftragsverarbeiter</strong> — Die App läuft auf den Servern der folgenden Unternehmen. Wir übergeben ihnen selbst keine Nutzerdaten, aber wenn die App eine Verbindung herstellt, werden Ihre IP-Adresse und die Zugriffszeit in deren Protokollen festgehalten, und der Server für Verkaufsmeldungen erhält die Werte aus Abschnitt 5; deshalb führen wir sie als Auftragsverarbeiter auf. Sie verwenden diese Werte nur für den Betrieb des Dienstes und schützen sie nach ihren eigenen Bedingungen und Richtlinien.</p>
+<table>
+<tr><th>Auftragsverarbeiter (Land)</th><th>Aufgabe</th><th>Daten</th><th>Dauer</th></tr>
+<tr><td>Netlify, Inc. (USA)</td><td>Bereitstellung der Datei für Versionsprüfung und Werbeeinstellungen</td><td>IP-Adresse, Zugriffszeit</td><td>Aufbewahrungsdauer der Protokolle des Anbieters</td></tr>
+<tr><td>650 Industries, Inc. (Expo, USA)</td><td>Bereitstellung von App-Updates</td><td>IP-Adresse, Zugriffszeit, App-Version, Gerätetyp</td><td>Aufbewahrungsdauer der Protokolle des Anbieters</td></tr>
+<tr><td>Render Services, Inc. (USA)</td><td>Betrieb des Servers für Verkaufsmeldungen</td><td>Die Werte der Verkaufsmeldungen und das Serverprotokoll aus Abschnitt 5</td><td>Aufbewahrungsdauer der Protokolle des Anbieters</td></tr>
+<tr><td>Google LLC (Google Cloud, USA)</td><td>Weiterleitung der Android-Meldungen zu Verlängerung, Kündigung und Erstattung von Abos</td><td>Kaufkennung, Produkt-ID, Meldungsart</td><td>Aufbewahrungsdauer der Protokolle des Anbieters</td></tr>
+</table>
+<p><strong>Übermittlung ins Ausland</strong> — Die oben genannten Unternehmen und die Werbenetzwerke haben Server außerhalb Koreas, unter anderem in den USA. Während Sie die App nutzen, werden die aufgeführten Daten bei Bedarf über das Internet (verschlüsseltes HTTPS) gesendet und für die oben genannten Zeiträume aufbewahrt. Diese Übermittlungen stützen sich auf Article 28-8(1)(3) des koreanischen Gesetzes zum Schutz personenbezogener Daten (für die Erbringung des Dienstes nötige Auftragsverarbeitung und Speicherung, in dieser Erklärung offengelegt); die Werbe-ID wird nur mit Ihrer Tracking-Erlaubnis oder Einwilligung für personalisierte Werbung verwendet. Wenn Sie das nicht möchten, schalten Sie das Tracking aus oder löschen Sie Ihre Werbe-ID; mit einem Abo wird nichts an Werbenetzwerke gesendet, und wenn Sie die App nicht nutzen, wird nichts gesendet. Die Kontaktdaten der einzelnen Unternehmen finden Sie in deren Datenschutzerklärungen.</p>
 
 <h2>8. Speicherdauer und Löschung</h2>
-<p>Wir bewahren nur Verkaufsmeldungen (Produktname, Betrag und Bestellnummer) und Kontakt-E-Mails auf. Verkaufsmeldungen bewahren wir so lange auf, wie es für Abrechnung und Erstattungsprüfung nötig ist; E-Mails, die uns über „Kontakt“ erreichen, bewahren wir nur so lange auf, wie es für die Antwort nötig ist, und löschen sie dann. Die Werte auf Ihrem Gerät werden zusammen mit der App gelöscht. Für die Daten der Werbenetzwerke gelten die Richtlinien des jeweiligen Unternehmens.</p>
+<p>Wir speichern keine Nutzerdaten in einer Datenbank. Die Kaufkennung aus Verkaufsmeldungen wird nur kurz im Arbeitsspeicher des Servers verwendet, das Zugriffsprotokoll des Servers wird gelöscht, wenn die Aufbewahrungsdauer der Protokolle bei Render endet, und die eine Zeile, die an den Messenger des Entwicklers gesendet wird (App-Name, Produkt, Preis), enthält nichts, was Sie identifiziert. E-Mails, die uns über „Kontakt“ erreichen, bewahren wir nur so lange auf, wie es für die Antwort nötig ist, und löschen sie dann. Die Werte auf Ihrem Gerät werden zusammen mit der App gelöscht. Für die Daten der Werbenetzwerke gelten die Richtlinien des jeweiligen Unternehmens.</p>
+<p><strong>So vernichten wir Daten</strong> — Daten werden gelöscht, sobald ihr Zweck erfüllt ist. Kontakt-E-Mails werden nach unserer Antwort aus dem Postfach gelöscht, und der Papierkorb wird geleert, sodass sie nicht wiederhergestellt werden können. Das Serverprotokoll für Verkaufsmeldungen wird automatisch gelöscht, wenn die Aufbewahrungsdauer der Protokolle bei Render endet, und Kaufkennungen im Arbeitsspeicher des Servers verschwinden beim Neustart des Servers. Daten auf Ihrem Gerät werden gelöscht, wenn Sie die App löschen. Wir bewahren keine personenbezogenen Daten auf Papier auf, und nach anderen Gesetzen wird nichts gesondert aufbewahrt; Kaufbelege bewahren Apple und Google nach den geltenden Gesetzen und ihren eigenen Richtlinien auf.</p>
 
-<h2>9. Kinder unter 14 Jahren</h2>
-<p>UNCLUE ist ein Spiel mit Geschichten für Erwachsene, etwa Ermittlungen wegen Untreue, und richtet sich nicht an Kinder. Wir erheben nicht wissentlich personenbezogene Daten von Kindern.</p>
+<h2>9. Sicherheitsmaßnahmen</h2>
+<ul>
+<li><strong>Organisatorisch</strong> — Nur der Datenschutzverantwortliche darf personenbezogene Daten bearbeiten, und wir erheben nur, was die App zum Funktionieren braucht.</li>
+<li><strong>Technisch</strong> — Jede Anfrage der App läuft über verschlüsseltes HTTPS. Unsere Server haben keine Datenbank mit personenbezogenen Daten von Nutzern. Der Endpunkt für Verkaufsmeldungen weist Anfragen ohne seinen Schlüssel zurück und begrenzt die Zahl der Anfragen pro IP; Meldungen von Apple und Google werden nur an einer geheimen Serveradresse angenommen; und das Protokoll behält nur den Anfang der Kaufkennung und die ersten zwei Teile der IP-Adresse. Unter Android werden Käufe zusätzlich auf dem Gerät anhand der Signatur von Google geprüft.</li>
+<li><strong>Physisch</strong> — Wir haben keinen eigenen Serverraum und keine Papierunterlagen; die Server laufen in den Einrichtungen der Auftragsverarbeiter aus Abschnitt 7.</li>
+</ul>
 
-<h2>10. Herkunft der Musik</h2>
+<h2>10. Kinder unter 14 Jahren</h2>
+<p>UNCLUE ist ein Spiel mit Geschichten für Erwachsene, etwa Ermittlungen wegen Untreue, und richtet sich nicht an Kinder. Wir erheben nicht wissentlich personenbezogene Daten von Kindern. Der gesetzliche Vertreter eines Kindes unter 14 Jahren kann die Rechte aus Abschnitt 12 im Namen des Kindes ausüben.</p>
+
+<h2>11. Herkunft der Musik</h2>
 <p>Die Hintergrundmusik haben wir selbst komponiert und synthetisiert. Aufnahmen oder Samples anderer wurden nicht verwendet.</p>
 
-<h2>11. Ihre Rechte</h2>
-<p>Nach den geltenden Datenschutzgesetzen können Sie Auskunft, Berichtigung, Löschung oder die Einschränkung der Verarbeitung Ihrer personenbezogenen Daten verlangen. Wir besitzen nur Verkaufsmeldungen und Kontakt-E-Mails; auf Anfrage prüfen wir dies und bearbeiten Ihr Anliegen. Die Werte auf Ihrem Gerät können Sie jederzeit selbst löschen, indem Sie die App löschen, und die Werbe-ID können Sie wie in den Abschnitten 2 und 4 beschrieben ausschalten oder löschen.</p>
+<h2>12. Ihre Rechte</h2>
+<p>Nach den geltenden Datenschutzgesetzen können Sie Auskunft, Berichtigung, Löschung oder die Einschränkung der Verarbeitung Ihrer personenbezogenen Daten verlangen. Wir besitzen nur Verkaufsmeldungen, die kurz in Serverprotokollen verbleiben, und Kontakt-E-Mails; auf Anfrage prüfen wir dies und bearbeiten Ihr Anliegen. Die Werte auf Ihrem Gerät können Sie jederzeit selbst löschen, indem Sie die App löschen.</p>
+<p><strong>So üben Sie Ihre Rechte aus</strong> — Schreiben Sie uns an die Adresse in Abschnitt 14. Ein gesetzlicher Vertreter oder eine von Ihnen bevollmächtigte Person kann die Anfrage auch in Ihrem Namen stellen, wenn eine Vollmacht beigefügt ist. Wir handeln innerhalb von 10 Tagen nach Eingang der Anfrage und teilen Ihnen das Ergebnis per E-Mail mit; wenn wir ablehnen oder uns verzögern, erklären wir den Grund und wie Sie widersprechen können.</p>
+<p><strong>Widerspruch gegen die Werbe-ID</strong> — iPhone: Einstellungen → Datenschutz &amp; Sicherheit → Tracking, dort diese App ausschalten (oder „Apps erlauben, Tracking anzufordern“). Personalisierte Werbung können Sie auch unter Einstellungen → Datenschutz &amp; Sicherheit → Apple-Werbung ausschalten. Android: Einstellungen → Datenschutz (oder Google) → Werbung → Werbe-ID löschen. Im EWR, im Vereinigten Königreich und in der Schweiz können Sie dies auch unter „Werbe-Datenschutz“ im Tab „Einstellungen“ der App ändern. Die App von Abonnenten verbindet sich nicht mit Werbenetzwerken.</p>
+<p><strong>Datenübertragbarkeit</strong> — Wir speichern keine Nutzerdaten, daher gibt es nichts, was anderswohin übertragen werden könnte.</p>
+<p><strong>Automatisierte Entscheidungen</strong> — Wir treffen keine Sie betreffenden Entscheidungen auf vollautomatisierte Weise (Article 37-2 des koreanischen Gesetzes zum Schutz personenbezogener Daten). Welche Anzeige ein Werbenetzwerk zeigt, richtet sich nach der Richtlinie dieses Netzwerks.</p>
 
-<h2>12. Änderungen dieser Erklärung</h2>
+<h2>13. Änderungen dieser Erklärung</h2>
 <p>Ändert sich diese Erklärung, aktualisieren wir das Datum des Inkrafttretens auf dieser Seite. Die geänderte Erklärung gilt ab dem Tag, an dem sie auf dieser Seite veröffentlicht wird.</p>
+<p>Frühere Geltungsdaten: 18. November 2026; 29. Oktober 2026. Frühere Fassungen finden Sie im Verlauf des öffentlichen Repositorys, in dem diese Erklärung veröffentlicht ist (github.com/wingoblin/policy).</p>
 
-<h2>13. Datenschutzverantwortlicher und Kontakt</h2>
+<h2>14. Datenschutzverantwortlicher und Kontakt</h2>
 <ul>
 <li><strong>Entwickler:</strong> Nemo Factory</li>
-<li><strong>Datenschutzverantwortlicher:</strong> der Entwickler der App selbst</li>
+<li><strong>Datenschutzverantwortlicher:</strong> Nemo Factory</li>
+<li><strong>Auskunftsanfragen und Beschwerden:</strong> <a href="mailto:contact@nemofactory.co.kr">contact@nemofactory.co.kr</a></li>
 <li><strong>Kontakt:</strong> <a href="mailto:contact@nemofactory.co.kr">contact@nemofactory.co.kr</a></li>
 </ul>
 
-<h2>14. Rechtsbehelfe</h2>
+<h2>15. Rechtsbehelfe</h2>
 <p>Wenn Sie Beratung benötigen oder eine Datenschutzverletzung melden möchten, können Sie sich an die folgenden koreanischen Behörden wenden.</p>
 <ul>
 <li>Meldezentrum für Datenschutzverletzungen (KISA) — <a href="https://privacy.kisa.or.kr">privacy.kisa.or.kr</a> / 118</li>
