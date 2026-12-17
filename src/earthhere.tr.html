@@ -1,14 +1,25 @@
 <h1>Earth Here — Gizlilik Politikası</h1>
 
-<p><strong>Yürürlük tarihi:</strong> 28 Eylül 2026<br /><strong>İletişim:</strong> contact@nemofactory.co.kr</p>
+<p><strong>Yürürlük tarihi:</strong> 17 Aralık 2026<br /><strong>İletişim:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>Tek satırda.</strong> Earth Here’da üyelik ve giriş yoktur; adın ya da iletişim bilgilerin gibi kişisel bilgiler asla istenmez. <strong>Verilerini saklayan bir sunucu yoktur.</strong> Gönderdiğin sinyallerin kaydı ve yazdığın mesajlar tamamen cihazında kalır. Uygulama dışarıya yalnızca iki istek gönderir: <strong>uygulama durum dosyası</strong> ve Android’de bir satın alma tamamlandığı anda <strong>tek satırlık bir satın alma bildirimi</strong> (bölüm 7). Uygulamanın iletişim kurduğu diğer tek yer, satın alma yaptığında <strong>Apple ve Google mağazalarıdır</strong> (bölüm 9).</p>
+
+<h2>Bir bakışta</h2>
+<table>
+<tr><th>Veri</th><th>Amaç</th><th>Ne zaman ve nasıl</th><th>Saklama</th></tr>
+<tr><td>Destek e-postası (e-posta adresin ve yazdıkların; konu satırında önceden doldurulan uygulama adı, sürüm ve cihaz türü)</td><td>Sana yanıt vermek</td><td>Yalnızca bize e-posta gönderdiğinde (bölüm 8)</td><td>Yanıtladıktan sonra silinir (bölüm 11)</td></tr>
+<tr><td>Satın alma bildirimi: uygulama adı, platform, satın alma türü, ürün kimliği, fiyat, mağaza satın alma belirteci; sunucu günlüğünde satın alma belirtecinin başı, uygulamanın kullanıcı aracısı ve IP adresinin ilk iki bölümü</td><td>Satış bildirimi, yinelenen bildirimleri ayıklamak, kötüye kullanım amaçlı istekleri fark etmek</td><td>Android’de bir satın alma tamamlandığında otomatik olarak (bölüm 7)</td><td>Sunucu günlüğü saklama süresi dolduğunda otomatik olarak silinir</td></tr>
+<tr><td>IP adresi ve erişim zamanı (sunucu günlükleri)</td><td>Uygulama durum dosyasını iletmek</td><td>Uygulama açıldığında otomatik olarak (bölüm 7)</td><td>Sağlayıcının politikasına göre</td></tr>
+<tr><td>Yaklaşık konum, pusula ve eğim değerleri</td><td>Nişan aldığın yönü ve yıldız konumlarını hesaplamak</td><td>Yalnızca izin verdiğinde cihazında (bölüm 3 ve 4); bize asla gönderilmez</td><td>Saklanmaz (bir sinyalin kaydında yalnızca azimut ve yükseklik olmak üzere iki sayı tutulur)</td></tr>
+<tr><td>Gönderdiğin sinyallerin kaydı (mesaj, hedef, gönderme zamanı, yön), uygulama ayarları, satın alma durumu, değerlendirme isteği kayıtları</td><td>Uygulama işlevleri</td><td>Yalnızca cihazında saklanır (bölüm 2); bize asla gönderilmez</td><td>Kayıtlar yolculuk bittikten 24 saat sonra otomatik silinir; uygulamayı silince her şey silinir</td></tr>
+</table>
+<p>Destek e-postalarını isteğine yanıt vermek için; satın alma bildirimlerini ve erişim günlüklerini ise hizmeti ve istediğin satın almaları sağlamak için gerekli olduklarından işleriz (Kore Kişisel Verilerin Korunması Kanunu m. 15/1(4)). Konum ve sensör değerleri yalnızca cihazında ve ancak izin verirsen kullanılır; bize asla gönderilmez. Hassas verileri ya da kimlik numarası gibi benzersiz tanımlayıcıları işlemeyiz.</p>
 
 <h2>1. Topladığımız bilgiler</h2>
 
 <p>Hiçbiri. Adını, iletişim bilgilerini, e-posta adresini, doğum tarihini ya da başka hiçbir kişisel bilgiyi toplamayız. Uygulamada hesap olmadığı için üyelik ya da giriş de hiç yoktur.</p>
 
-<p>Bilgilerin bize gönderilmez ve <strong>hiçbir yerde biriktirilmez.</strong> Android satın alma bildirimi (bölüm 7) de seni tanımlayabilecek hiçbir değer taşımaz ve bildirim gösterildikten sonra saklanmaz.</p>
+<p>Bilgilerin bize gönderilmez ve <strong>hiçbir yerde biriktirilmez.</strong> Android satın alma bildirimi (bölüm 7) de ad, iletişim bilgisi ya da cihaz tanımlayıcısı gibi değerler taşımaz ve hiçbir veri tabanında saklanmaz. Yine de bazı değerler sunucunun erişim günlüğünde kısa süre kalır (bölüm 7).</p>
 
 <h2>2. Yalnızca cihazında saklananlar</h2>
 
@@ -27,7 +38,7 @@
 
 <h2>3. Konum</h2>
 
-<p>Uygulama <strong>yaklaşık konumunu</strong> (şehir düzeyinde) kullanır. Kesin konum istemez; Android’de kesin konum izni manifestten tamamen kaldırılmıştır.</p>
+<p>Uygulama konumunu yalnızca <strong>düşük doğrulukta</strong> (şehir düzeyinde) okur. Android’de kesin konum izni manifestten tamamen kaldırılmıştır; iPhone’da ise konum izni penceresinde “Kesin Konum”u kapatsan da uygulama aynı şekilde çalışır.</p>
 
 <p><strong>Neden gerekli</strong> — aynı yöne nişan alsan bile, gökyüzünün o noktasındaki yıldızlar nerede durduğuna göre değişir. Gökyüzünün hangi bölümüne nişan aldığını bulmak için gözlemcinin konumu gerekir.</p>
 
@@ -60,13 +71,13 @@
 
 <p><strong>Uygulama durum dosyası</strong> (<code>beautiful-tulumba-77ca83.netlify.app</code>) — açılışta uygulama, desteklenen en düşük sürümü içeren tek bir herkese açık JSON dosyasını indirir. <strong>İsteğe hiçbir şey eklenmez</strong> (herkes aynı dosyayı alır). Ancak bu dosyanın barındırma sağlayıcısı (Netlify) IP adresini sunucu kayıtlarında tutabilir.</p>
 
-<p><strong>Satın alma bildirimi (yalnızca Android)</strong> — Android’de bir satın alma tamamlandığı anda uygulama, geliştiriciye “bir tane satıldı” demek için sunucumuza (<code>gwansang-server.onrender.com</code>, Render üzerinde barındırılır) bir istek gönderir. Bu istek yalnızca <strong>uygulama adını, platformu, ürün kimliğini, tutarı ve mağaza sipariş numarasını</strong> taşır; ad, iletişim bilgisi, cihaz tanımlayıcısı ya da mesaj taşımaz. Sunucu bunu tek satır olarak geliştiricinin mesajlaşma uygulamasına (Telegram) iletir, aynı bildirimi iki kez göndermemek için sipariş numarasını yalnızca kısa bir süre kullanır ve <strong>saklamaz.</strong> İstek başarısız olursa satın alman hiçbir şekilde etkilenmez. iOS’ta bu istek gönderilmez.</p>
+<p><strong>Satın alma bildirimi (yalnızca Android)</strong> — Android’de bir satın alma tamamlandığı anda uygulama, geliştiriciye “bir tane satıldı” demek için sunucumuza (<code>gwansang-server.onrender.com</code>, Render üzerinde barındırılır) bir istek gönderir. Bu istek yalnızca <strong>uygulama adını, platformu, satın alma türünü, ürün kimliğini, fiyatı ve mağaza satın alma belirtecini</strong> taşır; ad, iletişim bilgisi, cihaz tanımlayıcısı ya da mesaj taşımaz. Sunucu, geliştiricinin mesajlaşma uygulamasına (Telegram) yalnızca uygulama adını, ürünü ve fiyatı tek satır olarak iletir; satın alma belirteci mesajlaşma uygulamasına gönderilmez. Satın alma belirteci, aynı bildirimi iki kez göndermemek için yalnızca sunucunun belleğinde kısa süre tutulur ve <strong>hiçbir veri tabanında saklanmaz.</strong> Ancak kötüye kullanım amaçlı istekleri fark etmek için sunucunun erişim günlüğü, satın alma belirtecinin ilk 24 karakterini, uygulamanın kullanıcı aracısını (user agent) ve IP adresinin ilk iki bölümünü (örn. 1.2.x.x) içeren tek bir satır tutar; bu satır, Render’ın günlük saklama süresi dolduğunda otomatik olarak silinir. İstek başarısız olursa satın alman hiçbir şekilde etkilenmez. iOS’ta bu istek gönderilmez.</p>
 
 <p>Bize gönderilen istekler yalnızca bu ikisidir. Uygulamanın iletişim kurduğu diğer tek yer, satın almalar ve değerlendirmeler için Apple ve Google mağazalarıdır (bölüm 9).</p>
 
 <h2>8. İletişim ve bildirimler</h2>
 
-<p>Ayarlar’daki <strong>Bize ulaş</strong> <strong>yalnızca e-posta uygulamanı açar.</strong> Uygulama senin adına hiçbir şey göndermez; göndermek sana kalmıştır. Bir e-posta gönderirsen, içeriği (yazdıkların ve yanıt adresin) bize ulaşır; bunu yalnızca sorunu yanıtlamak için kullanırız ve yanıtladıktan sonra sileriz.</p>
+<p>Ayarlar’daki <strong>Bize ulaş</strong> <strong>yalnızca e-posta uygulamanı açar.</strong> Uygulama senin adına hiçbir şey göndermez; göndermek sana kalmıştır. Bir e-posta gönderirsen, içeriği (yazdıkların ve yanıt adresin) bize ulaşır; bunu yalnızca sorunu yanıtlamak için kullanırız ve yanıtladıktan sonra sileriz. Konu satırı uygulama adı, sürüm ve cihaz türüyle (iOS ya da Android) önceden doldurulur.</p>
 
 <h2>9. Reklamlar, satın almalar ve değerlendirmeler</h2>
 
@@ -82,28 +93,76 @@
 <li>Android’de bir satın alma tamamlandığı anda geliştiriciye tek satırlık bir bildirim gider (bölüm 7).</li>
 </ul>
 
-<p><strong>Değerlendirme istekleri</strong> — uygulamayı bir süre kullandıktan sonra ara sıra puan isteyen bir pencere çıkar. Bu pencere <strong>Apple ya da Google’ın gösterdiği bir sistem penceresidir</strong> ve bıraktığın puan ya da yorum mağaza tarafından işlenir. Bize ayrıca hiçbir şey gönderilmez.</p>
+<p><strong>Değerlendirme istekleri</strong> — uygulamayı bir süre kullandıktan sonra ara sıra puan isteyen bir pencere çıkar. Bunlardan biri <strong>Apple ya da Google’ın gösterdiği bir sistem penceresidir</strong>; diğeri, bir sinyal gönderdikten sonra uygulamanın gösterdiği ve dokununca mağazanın değerlendirme sayfasını açan bir istektir. Bıraktığın puan ya da yorum mağaza tarafından işlenir ve bize ayrıca hiçbir şey gönderilmez. Cihazında yalnızca isteklerin ne zaman ve kaç kez gösterildiği kaydedilir (bölüm 2).</p>
 
-<h2>10. Çocuklar</h2>
+<h2>10. Paylaşım, veri işleyenler, yurt dışına aktarım ve satış</h2>
 
-<p>Bu uygulama kişisel bilgi toplamaz, dolayısıyla çocukların kişisel bilgilerini de ayrıca toplamaz.</p>
+<p>Bilgileri üçüncü kişilere vermeyiz ve satmayız. Ödemeleri Apple ve Google kendi politikalarına göre doğrudan işler.</p>
 
-<h2>11. Hakların</h2>
+<p><strong>Veri işleyenler</strong> — Uygulama aşağıdaki şirketlerin sunucularında çalışır. Onlara kendimiz hiçbir kullanıcı verisi vermeyiz; ancak uygulama bağlandığında IP adresin ve erişim zamanın onların günlüklerine kaydedilir ve satın alma bildirimi sunucusu bölüm 7’deki değerleri alır; bu yüzden onları veri işleyen olarak listeliyoruz. Bu değerleri hizmetin işletilmesi dışında kullanmazlar ve kendi koşulları ile politikaları uyarınca korurlar.</p>
+<table>
+<tr><th>Veri işleyen (ülke)</th><th>Görev</th><th>Veri</th><th>Süre</th></tr>
+<tr><td>Netlify, Inc. (ABD)</td><td>Uygulama durum dosyasını iletmek</td><td>IP adresi, erişim zamanı</td><td>Sağlayıcının günlük saklama süresi</td></tr>
+<tr><td>Render Services, Inc. (ABD)</td><td>Satın alma bildirimi sunucusunu işletmek (Android)</td><td>Bölüm 7’deki satın alma bildirimi değerleri ve sunucu günlüğü</td><td>Sağlayıcının günlük saklama süresi</td></tr>
+</table>
 
-<p>Cihazında saklanan kayıtlar <strong>doğrudan uygulamada silinebilir</strong> ve uygulamayı silmek hepsini kaldırır. Hakkında hiçbir bilgi tutmadığımız için bizden göstermemizi, düzeltmemizi ya da silmemizi isteyeceğin bir şey yoktur.</p>
+<p><strong>Yurt dışına aktarım</strong> — Yukarıdaki şirketlerin ABD dahil yurt dışında sunucuları vardır. Uygulama açıldığında ve Android’de bir satın alma tamamlandığında listelenen veriler internet üzerinden (şifreli HTTPS) gönderilir ve yukarıda belirtilen sürelerce saklanır. Bu aktarımlar Kore Kişisel Verilerin Korunması Kanunu m. 28-8/1(3) hükmüne (hizmetin yerine getirilmesi için gereken, bu politikada açıklanan işleme ve saklama hizmeti) dayanır. Uygulamayı kullanmadığın zamanlarda hiçbir şey gönderilmez. Her şirketin iletişim bilgileri kendi gizlilik politikasında yer alır.</p>
 
-<h2>12. Değişiklikler</h2>
+<h2>11. Saklama ve imha</h2>
 
-<p>Bu politika değişirse, yürürlük tarihiyle birlikte bu sayfada yayımlarız.</p>
+<p>Hiçbir kullanıcı verisi saklamadığımız için bizden silmemizi isteyeceğin bir şey yoktur. Cihazındaki değerler bölüm 2’de anlatıldığı gibi silinir ve uygulamayı silince her şey silinir. İletişim üzerinden aldığımız e-postalar yalnızca yanıtlamak için gereken süre kadar saklanır, sonra silinir.</p>
+
+<p><strong>Verileri nasıl imha ediyoruz</strong> — Amacı sona eren veriler gecikmeden silinir. Destek e-postaları yanıtladıktan sonra posta kutusundan silinir ve geri getirilemesin diye çöp kutusu da boşaltılır. Satın alma bildirimi sunucusunun günlüğü, Render’ın günlük saklama süresi dolduğunda otomatik olarak silinir; sunucu belleğindeki satın alma belirteçleri de sunucu yeniden başlayınca kaybolur. Gönderdiğin bir sinyalin kaydı, yolculuğu bittikten 24 saat sonra cihazından otomatik olarak silinir. Kâğıt üzerinde hiçbir kişisel bilgi tutmayız ve başka kanunlar gereği ayrıca saklanan bir bilgi de yoktur; satın alma kayıtları, geçerli kanunlar ve kendi politikaları uyarınca Apple ve Google tarafından tutulur.</p>
+
+<h2>12. Güvenlik önlemleri</h2>
+
+<ul>
+<li><strong>İdari</strong> — Kişisel bilgilere yalnızca tek bir kişi, yani gizlilik sorumlusu erişebilir ve yalnızca uygulamanın çalışması için gereken bilgiyi toplarız.</li>
+<li><strong>Teknik</strong> — Uygulamanın gönderdiği istekler şifreli HTTPS üzerinden gider. Sunucularımızda kullanıcıların kişisel bilgilerini tutan bir veri tabanı yoktur. Satın alma bildirimi uç noktası, anahtarı olmayan istekleri reddeder ve IP başına istek sayısını sınırlar; günlüğü yalnızca satın alma belirtecinin başını ve IP adresinin ilk iki bölümünü tutar.</li>
+<li><strong>Fiziksel</strong> — Kendi sunucu odamız ya da kâğıt kayıtlarımız yoktur; sunucular bölüm 10’daki veri işleyenlerin tesislerinde çalışır.</li>
+</ul>
+
+<h2>13. Çocuklar</h2>
+
+<p>Bu uygulama kişisel bilgi toplamaz, dolayısıyla çocukların kişisel bilgilerini de ayrıca toplamaz. 14 yaşın altındaki bir çocuğun yasal vasisi, bölüm 14’teki hakları çocuk adına kullanabilir.</p>
+
+<h2>14. Hakların</h2>
+
+<p>Cihazında saklanan kayıtlar <strong>doğrudan uygulamada silinebilir</strong> ve uygulamayı silmek hepsini kaldırır. Kore Kişisel Verilerin Korunması Kanunu uyarınca erişim, düzeltme, silme ya da işlemenin durdurulmasını talep edebilirsin; ancak hakkında hiçbir bilgi tutmadığımız için bizden isteyeceğin bir şey yoktur.</p>
+
+<p><strong>Haklarını nasıl kullanırsın</strong> — Bölüm 16’daki adrese e-posta gönder. Yasal vasi ya da yetkilendirdiğin bir kişi de yetki mektubu ekleyerek senin adına talepte bulunabilir. Talebi aldıktan sonra 10 gün içinde işlem yapar ve sonucu e-postayla bildiririz; reddedersek ya da geciktirirsek nedenini ve itiraz yolunu açıklarız. Bize gönderdiğin bir destek e-postası için e-postayla talep et; hemen gösterir, düzeltir ya da sileriz.</p>
+
+<p><strong>Veri taşınabilirliği</strong> — Hiçbir kullanıcı verisi saklamadığımız için başka bir yere aktarılacak bir şey yoktur.</p>
+
+<p><strong>Otomatik kararlar</strong> — Seni etkileyen hiçbir kararı tamamen otomatik yollarla vermeyiz (Kore Kişisel Verilerin Korunması Kanunu m. 37-2).</p>
+
+<h2>15. Değişiklikler</h2>
+
+<p>Bu politika değişirse bu sayfadaki yürürlük tarihini güncelleriz. Değiştirilen politika, bu sayfada yayımlandığı gün yürürlüğe girer.</p>
+
+<p>Önceki yürürlük tarihi: 28 Eylül 2026. Önceki sürümler, bu politikayı barındıran herkese açık deponun geçmişinde görülebilir (github.com/wingoblin/policy).</p>
+
+<h2>16. Gizlilik sorumlusu ve iletişim</h2>
+
+<p>Geliştirici: Nemo Factory<br />Gizlilik sorumlusu: Nemo Factory<br />Erişim talepleri ve şikâyetler: contact@nemofactory.co.kr adresinde kabul edilir<br />İletişim: contact@nemofactory.co.kr</p>
+
+<h2>17. Başvuru yolları (Kore Cumhuriyeti)</h2>
+
+<ul>
+<li>Kişisel Bilgi İhlali Bildirim Merkezi — privacy.kisa.or.kr / 118 (Kore’de)</li>
+<li>Kişisel Bilgi Uyuşmazlıkları Arabuluculuk Komitesi — kopico.go.kr / 1833-6972</li>
+<li>Yüksek Savcılık Siber Soruşturma Birimi — spo.go.kr / 1301</li>
+<li>Kore Ulusal Polis Teşkilatı Siber Suçlar Dairesi — ecrm.police.go.kr / 182</li>
+</ul>
 
 <h2 data-gdpr="eea">AEA, Birleşik Krallık ve İsviçre’deki kullanıcılar için</h2>
 <p>Bu bölüm, Avrupa Ekonomik Alanı (AEA), Birleşik Krallık veya İsviçre’de bulunuyorsanız geçerlidir ve yukarıdaki bölümleri tamamlar.</p>
 <ul>
 <li><strong>Sorumlu kim</strong> — Kendimiz işlediğimiz az miktardaki veri için veri sorumlusu Nemo Factory’dir (Kore Cumhuriyeti). İletişim: <a href="mailto:contact@nemofactory.co.kr">contact@nemofactory.co.kr</a>. Kore Cumhuriyeti, Avrupa Komisyonu’nun ve Birleşik Krallık’ın yeterlilik kararları kapsamındadır.</li>
-<li><strong>Neyi hangi dayanakla işliyoruz</strong> — Yalnızca cihazınızda tutulan verileri biz işlemeyiz. Bize e-posta gönderirseniz mesajınızı yalnızca size yanıt vermek için kullanır (meşru menfaatimiz, GDPR m. 6/1(f)) ve yalnızca yukarıda belirtilen süre boyunca saklarız. Satın alımlar, ayrı veri sorumluları olarak Apple ve Google tarafından yürütülür; uygulama, satın aldığınız içeriğin kilidini açmak için satın alımınızı mağaza üzerinden doğrular (sözleşmenin ifası, GDPR m. 6/1(b)).</li>
+<li><strong>Neyi hangi dayanakla işliyoruz</strong> — Yalnızca cihazınızda tutulan verileri biz işlemeyiz. Bize e-posta gönderirseniz mesajınızı yalnızca size yanıt vermek için kullanır (meşru menfaatimiz, GDPR m. 6/1(f)) ve yalnızca yukarıda belirtilen süre boyunca saklarız. Uygulama durum dosyasını barındıran sunucudaki erişim günlükleri (IP adresi) ile Android satın alma bildirimi (bölüm 7), uygulamayı güvenle işletme ve satışları doğrulama yönündeki meşru menfaatimize dayanır (GDPR m. 6/1(f)). Satın alımlar, ayrı veri sorumluları olarak Apple ve Google tarafından yürütülür; uygulama, satın aldığınız içeriğin kilidini açmak için satın alımınızı mağaza üzerinden doğrular (sözleşmenin ifası, GDPR m. 6/1(b)).</li>
 <li><strong>Haklarınız</strong> — Verilerinize erişim, düzeltme, silme, işlemenin kısıtlanması ve veri taşınabilirliği talep edebilir; meşru menfaatimize dayanan işlemeye itiraz edebilirsiniz. Bize e-posta gönderin; bir ay içinde yanıt veririz. Sizi tanımlayan neredeyse hiçbir veri tutmadığımız için sizinle bağlantılı veri bulamayabiliriz.</li>
 <li><strong>Otomatik karar yok</strong> — Yalnızca otomatik işlemeye dayanan ve hukuki ya da benzer şekilde önemli sonuçlar doğuran kararlar vermeyiz.</li>
 <li><strong>Çocuklar</strong> — Uygulama çocuklardan kişisel veri toplamaz. Ülkenizin çevrim içi hizmetler için ebeveyn onayı aradığı yaşın altındaysanız (AEA’da 13 ile 16 arası, Birleşik Krallık’ta 13), bize e-posta göndermeden önce ebeveyninize sorun. Böyle bir onay olmadan bir çocuğun verilerini tuttuğumuzu öğrenirsek bu verileri sileriz.</li>
-<li><strong>Aktarımlar</strong> — Apple ve Google; AB–ABD Veri Gizliliği Çerçevesi (EU–US Data Privacy Framework) veya Standart Sözleşme Maddeleri gibi kendi güvenceleri kapsamında verileri ABD dahil ülkeniz dışına aktarabilir.</li>
+<li><strong>Aktarımlar</strong> — Apple, Google ile Netlify ve Render (bölüm 10); AB–ABD Veri Gizliliği Çerçevesi (EU–US Data Privacy Framework) veya Standart Sözleşme Maddeleri gibi kendi güvenceleri kapsamında verileri ABD dahil ülkeniz dışına aktarabilir.</li>
 <li><strong>Şikâyetler</strong> — Yaşadığınız veya çalıştığınız ülkenin veri koruma otoritesine şikâyette bulunabilirsiniz.</li>
 </ul>

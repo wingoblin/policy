@@ -1,14 +1,25 @@
 <h1>Earth Here — Politique de confidentialité</h1>
 
-<p><strong>Date d’entrée en vigueur :</strong> 28 septembre 2026<br /><strong>Contact :</strong> contact@nemofactory.co.kr</p>
+<p><strong>Date d’entrée en vigueur :</strong> 17 décembre 2026<br /><strong>Contact :</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>En une ligne.</strong> Earth Here n’a ni inscription ni connexion, et ne reçoit aucune donnée personnelle comme votre nom ou vos coordonnées. <strong>Aucun serveur ne stocke vos données.</strong> Le journal des signaux que vous envoyez et les messages que vous écrivez restent entièrement sur votre appareil. L’app n’envoie que deux requêtes vers l’extérieur : le <strong>fichier d’état de l’app</strong> et, sur Android, au moment où un achat est finalisé, <strong>une ligne de notification d’achat</strong> (section 7). En dehors de cela, les seuls endroits avec lesquels l’app communique sont les <strong>boutiques d’Apple et de Google</strong> lorsque vous effectuez un achat (section 9).</p>
+
+<h2>En un coup d’œil</h2>
+<table>
+<tr><th>Données</th><th>Finalité</th><th>Quand et comment</th><th>Conservation</th></tr>
+<tr><td>E-mail d’assistance (votre adresse e-mail et ce que vous écrivez, plus le nom de l’app, la version et le type d’appareil préremplis dans l’objet)</td><td>Vous répondre</td><td>Uniquement lorsque vous nous envoyez un e-mail (section 8)</td><td>Supprimé une fois que nous avons répondu (section 11)</td></tr>
+<tr><td>Notification d’achat : nom de l’app, plateforme, type d’achat, ID du produit, prix, jeton d’achat de la boutique ; dans le journal du serveur, le début du jeton d’achat, le user agent de l’app et les deux premières parties de l’adresse IP</td><td>Notification de vente, suppression des notifications en double, repérage des requêtes abusives</td><td>Automatiquement lorsqu’un achat est finalisé sur Android (section 7)</td><td>Supprimé automatiquement à l’issue de la durée de conservation du journal du serveur</td></tr>
+<tr><td>Adresse IP et heure d’accès (journaux du serveur)</td><td>Fourniture du fichier d’état de l’app</td><td>Automatiquement à l’ouverture de l’app (section 7)</td><td>Selon la politique du prestataire</td></tr>
+<tr><td>Position approximative, valeurs de la boussole et de l’inclinaison</td><td>Calcul de la direction visée et de la position des étoiles</td><td>Uniquement sur votre appareil, lorsque vous accordez l’autorisation (sections 3 et 4) ; jamais envoyées à nous</td><td>Non conservées (seuls deux nombres, azimut et hauteur, restent dans le journal d’un signal)</td></tr>
+<tr><td>Journal des signaux envoyés (message, cible, moment d’envoi, direction), réglages de l’app, statut d’achat, enregistrements des demandes d’avis</td><td>Fonctions de l’app</td><td>Stockés uniquement sur votre appareil (section 2) ; jamais envoyés à nous</td><td>Journaux supprimés automatiquement 24 heures après la fin du voyage ; tout est supprimé lorsque vous supprimez l’app</td></tr>
+</table>
+<p>Nous traitons les e-mails d’assistance pour répondre à votre demande, ainsi que les notifications d’achat et les journaux d’accès parce qu’ils sont nécessaires pour fournir le service et les achats que vous avez demandés (loi coréenne sur la protection des informations personnelles, art. 15, par. 1, point 4). Les valeurs de position et de capteurs ne sont utilisées que sur votre appareil, et seulement si vous accordez l’autorisation ; elles ne nous sont jamais envoyées. Nous ne traitons ni données sensibles ni identifiants uniques tels que les numéros de pièce d’identité.</p>
 
 <h2>1. Données personnelles collectées</h2>
 
 <p>Aucune. Nous ne collectons ni votre nom, ni vos coordonnées, ni votre e-mail, ni votre date de naissance, ni aucune autre donnée personnelle. L’app n’a pas de compte, il n’existe donc aucune procédure d’inscription ou de connexion.</p>
 
-<p>Vos informations ne nous sont pas transmises et <strong>ne s’accumulent nulle part.</strong> La notification d’achat Android (section 7) ne contient pas non plus de valeur permettant de vous identifier, et elle n’est pas conservée une fois la notification affichée.</p>
+<p>Vos informations ne nous sont pas transmises et <strong>ne s’accumulent nulle part.</strong> La notification d’achat Android (section 7) ne contient pas non plus de valeurs telles que votre nom, vos coordonnées ou des identifiants d’appareil, et n’est enregistrée dans aucune base de données. Certaines valeurs restent toutefois brièvement dans le journal d’accès du serveur (section 7).</p>
 
 <h2>2. Ce qui est stocké uniquement sur votre appareil</h2>
 
@@ -27,7 +38,7 @@
 
 <h2>3. Localisation</h2>
 
-<p>L’app utilise votre <strong>position approximative</strong> (à l’échelle de la ville). Elle ne demande pas la position précise et, sur Android, l’autorisation de localisation précise a été entièrement retirée du manifeste.</p>
+<p>L’app ne lit votre position qu’avec une <strong>faible précision</strong> (à l’échelle de la ville). Sur Android, l’autorisation de localisation précise a été entièrement retirée du manifeste, et sur iPhone l’app fonctionne de la même façon si vous désactivez « Position précise » dans la fenêtre d’autorisation de localisation.</p>
 
 <p><strong>Pourquoi c’est nécessaire</strong> — même en visant la même direction, les étoiles qui s’y trouvent changent selon l’endroit où vous êtes. Pour calculer quelle partie du ciel vous visez, il faut la position de l’observateur.</p>
 
@@ -60,13 +71,13 @@
 
 <p><strong>Fichier d’état de l’app</strong> (<code>beautiful-tulumba-77ca83.netlify.app</code>) — au lancement, l’app télécharge un unique fichier JSON public indiquant la version minimale prise en charge. <strong>Aucune valeur n’est jointe à la requête</strong> (tout le monde reçoit le même fichier). Votre adresse IP peut toutefois rester dans les journaux du serveur de l’hébergeur de ce fichier (Netlify).</p>
 
-<p><strong>Notification d’achat (Android uniquement)</strong> — sur Android, au moment où un achat est finalisé, l’app envoie une seule requête à notre serveur (<code>gwansang-server.onrender.com</code>, hébergé chez Render) pour signaler au développeur qu’« une vente a eu lieu ». Elle ne contient que <strong>le nom de l’app, la plateforme, l’ID du produit, le montant et le numéro de commande de la boutique</strong> ; ni nom, ni coordonnées, ni identifiant d’appareil, ni message. Le serveur transmet ce contenu en une ligne à la messagerie du développeur (Telegram), n’utilise le numéro de commande que brièvement pour éviter que la même notification arrive deux fois, et <strong>ne le conserve pas.</strong> Si la requête échoue, votre achat n’en est aucunement affecté. Sur iOS, cette requête n’est pas envoyée.</p>
+<p><strong>Notification d’achat (Android uniquement)</strong> — sur Android, au moment où un achat est finalisé, l’app envoie une requête à notre serveur (<code>gwansang-server.onrender.com</code>, hébergé chez Render) pour indiquer au développeur qu’« un exemplaire a été vendu ». Elle ne contient que <strong>le nom de l’app, la plateforme, le type d’achat, l’ID du produit, le prix et le jeton d’achat de la boutique</strong> ; ni nom, ni coordonnées, ni identifiant d’appareil, ni message. Le serveur ne transmet que le nom de l’app, le produit et le prix, en une ligne, à la messagerie du développeur (Telegram) ; le jeton d’achat n’est pas envoyé à la messagerie. Le jeton d’achat est conservé brièvement dans la mémoire du serveur pour éviter d’envoyer deux fois la même notification et <strong>n’est enregistré dans aucune base de données.</strong> Toutefois, pour repérer les requêtes abusives, le journal d’accès du serveur conserve une ligne contenant les 24 premiers caractères du jeton d’achat, le user agent de l’app et les deux premières parties de l’adresse IP (par ex. 1.2.x.x) ; elle est supprimée automatiquement à l’issue de la durée de conservation des journaux de Render. Si la requête échoue, votre achat n’est en rien affecté. Sur iOS, cette requête n’est pas envoyée.</p>
 
 <p>Ces deux requêtes sont les seules qui nous sont envoyées. En dehors d’elles, les seuls endroits avec lesquels l’app communique sont les boutiques d’Apple et de Google, pour les achats et les avis (section 9).</p>
 
 <h2>8. Contact et signalements</h2>
 
-<p><strong>Nous écrire</strong>, dans les réglages, <strong>ne fait qu’ouvrir votre app de messagerie.</strong> L’app n’envoie rien à votre place ; c’est vous qui décidez d’envoyer ou non. Si vous nous écrivez, nous recevons le contenu de l’e-mail (ce que vous avez écrit et votre adresse de réponse) ; nous l’utilisons uniquement pour répondre à votre demande et le supprimons une fois la réponse faite.</p>
+<p><strong>Contact</strong> dans les Réglages <strong>ouvre seulement votre app de messagerie.</strong> L’app n’envoie rien à votre place ; c’est à vous de décider d’envoyer ou non. Si vous envoyez un e-mail, son contenu (ce que vous avez écrit et votre adresse de réponse) nous parvient ; nous ne l’utilisons que pour répondre à votre demande et le supprimons une fois la réponse donnée. L’objet est prérempli avec le nom de l’app, la version et le type d’appareil (iOS ou Android).</p>
 
 <h2>9. Publicités, achats et avis</h2>
 
@@ -82,28 +93,76 @@
 <li>Sur Android, au moment où un achat est finalisé, une notification d’une ligne est envoyée au développeur (section 7).</li>
 </ul>
 
-<p><strong>Demandes d’avis</strong> — après un certain temps d’utilisation, l’app affiche parfois une fenêtre vous invitant à laisser une note. Cette fenêtre est <strong>une fenêtre système affichée par Apple ou Google</strong>, et la note ou l’avis que vous laissez est traité par la boutique. Rien ne nous est transmis séparément.</p>
+<p><strong>Demandes d’avis</strong> — après que vous avez utilisé l’app un certain temps, une fenêtre vous demandant une note s’affiche occasionnellement. L’une est <strong>une fenêtre système affichée par Apple ou Google</strong> ; l’autre est une demande que l’app affiche après l’envoi d’un signal, et la toucher ouvre la page d’avis de la boutique. La note ou l’avis que vous laissez est traité par la boutique, et rien ne nous est envoyé séparément. Seuls le moment et le nombre de fois où ces fenêtres ont été affichées sont enregistrés sur votre appareil (section 2).</p>
 
-<h2>10. Enfants</h2>
+<h2>10. Partage, sous-traitants, transfert international et vente</h2>
 
-<p>Cette app ne collecte aucune donnée personnelle ; elle ne collecte donc pas non plus séparément de données personnelles d’enfants.</p>
+<p>Nous ne transmettons ni ne vendons aucune information à des tiers. Les paiements sont traités directement par Apple et Google selon leurs propres politiques.</p>
 
-<h2>11. Vos droits</h2>
+<p><strong>Sous-traitants</strong> — L’app fonctionne sur les serveurs des sociétés ci-dessous. Nous ne leur remettons nous-mêmes aucune donnée d’utilisateur, mais lorsque l’app se connecte, votre adresse IP et l’heure d’accès sont enregistrées dans leurs journaux, et le serveur de notification d’achat reçoit les valeurs de la section 7 ; nous les indiquons donc comme sous-traitants. Elles n’utilisent pas ces valeurs en dehors de l’exploitation du service et les protègent selon leurs propres conditions et politiques.</p>
+<table>
+<tr><th>Sous-traitant (pays)</th><th>Tâche</th><th>Données</th><th>Durée</th></tr>
+<tr><td>Netlify, Inc. (États-Unis)</td><td>Fourniture du fichier d’état de l’app</td><td>Adresse IP, heure d’accès</td><td>Durée de conservation des journaux du prestataire</td></tr>
+<tr><td>Render Services, Inc. (États-Unis)</td><td>Exploitation du serveur de notification d’achat (Android)</td><td>Les valeurs de la notification d’achat et le journal du serveur de la section 7</td><td>Durée de conservation des journaux du prestataire</td></tr>
+</table>
 
-<p>Les journaux enregistrés sur votre appareil <strong>peuvent être effacés directement dans l’app</strong>, et supprimer l’app les fait tous disparaître. Nous ne détenons aucune information vous concernant ; il n’y a donc rien que vous puissiez nous demander de consulter, rectifier ou effacer.</p>
+<p><strong>Transfert international</strong> — Les sociétés ci-dessus ont des serveurs à l’étranger, notamment aux États-Unis. Lorsque l’app s’ouvre, et lorsqu’un achat est finalisé sur Android, les données indiquées sont envoyées par internet (HTTPS chiffré) et conservées pendant les durées indiquées ci-dessus. Ces transferts reposent sur l’art. 28-8, par. 1, point 3 de la loi coréenne sur la protection des informations personnelles (sous-traitance et stockage nécessaires à l’exécution du service, rendus publics dans la présente politique). Lorsque vous n’utilisez pas l’app, rien n’est envoyé. Les coordonnées de chaque société figurent dans sa politique de confidentialité.</p>
 
-<h2>12. Modifications</h2>
+<h2>11. Conservation et destruction</h2>
 
-<p>En cas de modification, nous la publions sur cette page avec sa date d’entrée en vigueur.</p>
+<p>Nous ne conservons aucune donnée d’utilisateur, il n’y a donc rien dont vous puissiez nous demander la suppression. Les valeurs présentes sur votre appareil sont supprimées comme décrit à la section 2, et tout est supprimé lorsque vous supprimez l’app. Les e-mails reçus via Contact ne sont conservés que le temps nécessaire pour répondre, puis supprimés.</p>
+
+<p><strong>Comment nous détruisons les données</strong> — Les données sont supprimées sans délai dès que leur finalité est atteinte. Les e-mails d’assistance sont supprimés de la boîte de réception une fois que nous avons répondu, et la corbeille est vidée afin qu’ils ne puissent pas être récupérés. Le journal du serveur de notification d’achat est supprimé automatiquement à l’issue de la durée de conservation des journaux de Render, et les jetons d’achat conservés dans la mémoire du serveur disparaissent au redémarrage du serveur. Le journal d’un signal que vous avez envoyé est supprimé automatiquement de votre appareil 24 heures après la fin de son voyage. Nous ne conservons aucune information personnelle sur papier, et aucune n’est conservée séparément en vertu d’autres lois ; les enregistrements d’achat sont conservés par Apple et Google conformément aux lois applicables et à leurs propres politiques.</p>
+
+<h2>12. Mesures de sécurité</h2>
+
+<ul>
+<li><strong>Organisationnelles</strong> — Une seule personne, le responsable de la protection des données, peut traiter des informations personnelles, et nous ne collectons que ce dont l’app a besoin pour fonctionner.</li>
+<li><strong>Techniques</strong> — Les requêtes envoyées par l’app transitent par HTTPS chiffré. Nos serveurs ne disposent d’aucune base de données d’informations personnelles des utilisateurs. Le point de réception des notifications d’achat rejette les requêtes sans sa clé et limite le nombre de requêtes par IP, et son journal ne conserve que le début du jeton d’achat et les deux premières parties de l’adresse IP.</li>
+<li><strong>Physiques</strong> — Nous n’avons ni salle de serveurs ni dossiers papier propres ; les serveurs fonctionnent dans les installations des sous-traitants de la section 10.</li>
+</ul>
+
+<h2>13. Enfants</h2>
+
+<p>Cette app ne collecte aucune donnée personnelle et ne collecte donc pas non plus de données personnelles d’enfants. Le représentant légal d’un enfant de moins de 14 ans peut exercer à sa place les droits de la section 14.</p>
+
+<h2>14. Vos droits</h2>
+
+<p>Les journaux enregistrés sur votre appareil <strong>peuvent être supprimés directement dans l’app</strong>, et la suppression de l’app les efface tous. En vertu de la loi coréenne sur la protection des informations personnelles, vous pouvez demander l’accès, la rectification, la suppression ou la suspension du traitement, mais nous ne détenons aucune information vous concernant ; il n’y a donc rien que vous puissiez nous demander.</p>
+
+<p><strong>Comment exercer vos droits</strong> — Écrivez-nous à l’adresse indiquée à la section 16. Un représentant légal ou une personne que vous autorisez peut aussi en faire la demande en votre nom en joignant une lettre d’autorisation. Nous agissons dans les 10 jours suivant la réception de la demande et vous informons du résultat par e-mail ; si nous refusons ou différons, nous en expliquons la raison et la manière de contester. Pour un e-mail d’assistance que vous nous avez envoyé, demandez-le par e-mail et nous le montrerons, le rectifierons ou le supprimerons immédiatement.</p>
+
+<p><strong>Portabilité des données</strong> — Nous ne conservons aucune donnée d’utilisateur, il n’y a donc rien à transférer ailleurs.</p>
+
+<p><strong>Décisions automatisées</strong> — Nous ne prenons aucune décision vous concernant par des moyens entièrement automatisés (art. 37-2 de la loi coréenne sur la protection des informations personnelles).</p>
+
+<h2>15. Modifications</h2>
+
+<p>Si cette politique change, nous mettrons à jour la date d’entrée en vigueur sur cette page. La politique modifiée entre en vigueur le jour de sa publication sur cette page.</p>
+
+<p>Date d’entrée en vigueur précédente : 28 septembre 2026. Les versions antérieures peuvent être consultées dans l’historique du dépôt public qui héberge cette politique (github.com/wingoblin/policy).</p>
+
+<h2>16. Responsable de la protection des données et contact</h2>
+
+<p>Développeur : Nemo Factory<br />Responsable de la protection des données : Nemo Factory<br />Demandes d’accès et réclamations : reçues à contact@nemofactory.co.kr<br />Contact : contact@nemofactory.co.kr</p>
+
+<h2>17. Voies de recours (République de Corée)</h2>
+
+<ul>
+<li>Centre de signalement des atteintes aux informations personnelles (Personal Information Infringement Report Center) — privacy.kisa.or.kr / 118 (en Corée)</li>
+<li>Comité de médiation des litiges relatifs aux informations personnelles (Personal Information Dispute Mediation Committee) — kopico.go.kr / 1833-6972</li>
+<li>Division de la cyberenquête du Parquet suprême — spo.go.kr / 1301</li>
+<li>Bureau de la cybercriminalité de l’Agence nationale de la police coréenne — ecrm.police.go.kr / 182</li>
+</ul>
 
 <h2 data-gdpr="eea">Pour les utilisateurs de l’EEE, du Royaume-Uni et de la Suisse</h2>
 <p>Cette section s’applique si vous vous trouvez dans l’Espace économique européen, au Royaume-Uni ou en Suisse. Elle complète les sections ci-dessus.</p>
 <ul>
 <li><strong>Responsable du traitement</strong> — Nemo Factory (République de Corée) est le responsable du traitement pour le peu de données que nous traitons nous-mêmes. Contact : <a href="mailto:contact@nemofactory.co.kr">contact@nemofactory.co.kr</a>. La République de Corée bénéficie de décisions d’adéquation de la Commission européenne et du Royaume-Uni.</li>
-<li><strong>Ce que nous traitons et sur quelle base</strong> — Nous ne traitons pas les données conservées uniquement sur votre appareil. Si vous nous écrivez par e-mail, nous utilisons votre message uniquement pour vous répondre (notre intérêt légitime, art. 6, par. 1, point f) du RGPD) et ne le conservons que pendant la durée indiquée ci-dessus. Les achats sont gérés par Apple et Google en tant que responsables du traitement distincts ; l’app vérifie votre achat auprès de la boutique pour débloquer ce que vous avez acheté (exécution d’un contrat, art. 6, par. 1, point b) du RGPD).</li>
+<li><strong>Ce que nous traitons et sur quelle base</strong> — Nous ne traitons pas les données conservées uniquement sur votre appareil. Si vous nous écrivez par e-mail, nous utilisons votre message uniquement pour vous répondre (notre intérêt légitime, art. 6, par. 1, point f) du RGPD) et ne le conservons que pendant la durée indiquée ci-dessus. Les journaux d’accès (adresse IP) du serveur qui héberge le fichier d’état de l’app et la notification d’achat Android (section 7) reposent sur notre intérêt légitime à faire fonctionner l’app en toute sécurité et à confirmer les ventes (art. 6, par. 1, point f) du RGPD). Les achats sont gérés par Apple et Google en tant que responsables du traitement distincts ; l’app vérifie votre achat auprès de la boutique pour débloquer ce que vous avez acheté (exécution d’un contrat, art. 6, par. 1, point b) du RGPD).</li>
 <li><strong>Vos droits</strong> — Vous pouvez demander l’accès, la rectification, l’effacement, la limitation du traitement et la portabilité de vos données, et vous opposer aux traitements fondés sur notre intérêt légitime. Écrivez-nous par e-mail : nous vous répondrons dans un délai d’un mois. Comme nous ne détenons presque rien qui vous identifie, il se peut que nous ne trouvions aucune donnée liée à vous.</li>
 <li><strong>Aucune décision automatisée</strong> — Nous ne prenons aucune décision fondée exclusivement sur un traitement automatisé produisant des effets juridiques ou des effets similaires significatifs.</li>
 <li><strong>Enfants</strong> — L’app ne collecte aucune donnée personnelle auprès des enfants. Si vous n’avez pas atteint l’âge en dessous duquel votre pays exige le consentement d’un parent pour les services en ligne (entre 13 et 16 ans dans l’EEE, 13 ans au Royaume-Uni), demandez à un parent avant de nous écrire par e-mail. Si nous apprenons que nous détenons des données d’un enfant sans ce consentement, nous les supprimons.</li>
-<li><strong>Transferts</strong> — Apple et Google peuvent transférer des données hors de votre pays, notamment vers les États-Unis, sur la base de leurs propres garanties, telles que le cadre de protection des données UE–États-Unis (EU–US Data Privacy Framework) ou les clauses contractuelles types.</li>
+<li><strong>Transferts</strong> — Apple, Google, ainsi que Netlify et Render (section 10) peuvent transférer des données hors de votre pays, notamment vers les États-Unis, sur la base de leurs propres garanties, telles que le cadre de protection des données UE–États-Unis (EU–US Data Privacy Framework) ou les clauses contractuelles types.</li>
 <li><strong>Réclamations</strong> — Vous pouvez introduire une réclamation auprès de l’autorité de protection des données du pays où vous vivez ou travaillez.</li>
 </ul>

@@ -1,14 +1,25 @@
 <h1>Earth Here — Patakaran sa Privacy</h1>
 
-<p><strong>Petsa ng bisa:</strong> Setyembre 28, 2026<br /><strong>Makipag-ugnayan:</strong> contact@nemofactory.co.kr</p>
+<p><strong>Petsa ng bisa:</strong> Disyembre 17, 2026<br /><strong>Makipag-ugnayan:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>Sa madaling salita.</strong> Walang sign-up at walang sign-in ang Earth Here, at hindi ito tumatanggap ng personal na impormasyon gaya ng inyong pangalan o contact details. <strong>Walang server na nag-iimbak ng inyong impormasyon.</strong> Ang log ng mga signal na ipinadala ninyo at ang mga mensaheng isinulat ninyo ay nasa inyong device lamang. Dalawang request lang ang ipinapadala ng app palabas: ang <strong>status file ng app</strong> at, sa Android sa sandaling makumpleto ang isang pagbili, ang <strong>isang linyang abiso ng pagbili</strong> (seksyon 7). Bukod dito, ang tanging kinakausap ng app ay ang <strong>mga store ng Apple at Google</strong> kapag bumibili kayo (seksyon 9).</p>
+
+<h2>Sa isang tingin</h2>
+<table>
+<tr><th>Data</th><th>Layunin</th><th>Kailan at paano</th><th>Pag-iimbak</th></tr>
+<tr><td>Support email (ang inyong email address at ang isinulat ninyo, kasama ang pangalan ng app, bersyon, at uri ng device na naka-fill na sa subject)</td><td>Pagsagot sa inyo</td><td>Kapag nagpadala lang kayo ng email sa amin (seksyon 8)</td><td>Binubura kapag nakasagot na kami (seksyon 11)</td></tr>
+<tr><td>Abiso ng pagbili: pangalan ng app, platform, uri ng pagbili, product ID, presyo, purchase token ng store; sa server log, ang simula ng purchase token, ang user agent ng app, at ang unang dalawang bahagi ng IP address</td><td>Abiso ng benta, pag-iwas sa dobleng abiso, pagtukoy sa mapang-abusong request</td><td>Awtomatiko kapag nakumpleto ang pagbili sa Android (seksyon 7)</td><td>Awtomatikong binubura kapag natapos ang retention period ng server log</td></tr>
+<tr><td>IP address at oras ng pag-access (mga server log)</td><td>Pagpapadala ng status file ng app</td><td>Awtomatiko kapag binuksan ang app (seksyon 7)</td><td>Ayon sa patakaran ng provider</td></tr>
+<tr><td>Tinatayang lokasyon, mga halaga ng compass at tilt</td><td>Pagkalkula ng direksyong tinututukan at ng posisyon ng mga bituin</td><td>Sa inyong device lang, kapag nagbigay kayo ng pahintulot (seksyon 3 at 4); hindi kailanman ipinapadala sa amin</td><td>Hindi iniimbak (dalawang numero lang, azimuth at altitude, ang natitira sa log ng isang signal)</td></tr>
+<tr><td>Log ng mga signal na ipinadala, mga setting ng app, katayuan ng pagbili, mga tala ng hiling na mag-review</td><td>Mga tampok ng app</td><td>Nakaimbak sa inyong device lang (seksyon 2); hindi kailanman ipinapadala sa amin</td><td>Awtomatikong binubura ang mga log 24 oras matapos ang biyahe; lahat ay nabubura kapag binura ninyo ang app</td></tr>
+</table>
+<p>Pinoproseso namin ang mga support email para sagutin ang inyong hiling, at ang mga abiso ng pagbili at access log dahil kailangan ang mga ito para maibigay ang serbisyo at ang mga pagbiling hiniling ninyo (Personal Information Protection Act ng Korea, Artikulo 15(1)(4)). Ang mga halaga ng lokasyon at sensor ay ginagamit lang sa inyong device, at kung nagbigay lang kayo ng pahintulot; hindi kailanman ipinapadala sa amin. Hindi kami nagpoproseso ng sensitibong data o natatanging identifier tulad ng mga national ID number.</p>
 
 <h2>1. Personal na impormasyong kinokolekta namin</h2>
 
 <p>Wala. Hindi namin kinokolekta ang inyong pangalan, contact details, email, petsa ng kapanganakan o anumang personal na impormasyon. Walang account ang app, kaya wala talagang proseso ng sign-up o sign-in.</p>
 
-<p>Hindi ipinapadala sa amin ang inyong impormasyon at <strong>hindi ito naiipon kahit saan.</strong> Ang abiso ng pagbili sa Android (seksyon 7) ay wala ring dalang anumang value na makakapagpakilala sa inyo, at hindi ito itinatago pagkatapos maipakita ang abiso.</p>
+<p>Hindi ipinapadala sa amin ang inyong impormasyon at <strong>hindi ito naiipon kahit saan.</strong> Ang abiso ng pagbili sa Android (seksyon 7) ay wala ring dalang mga halaga tulad ng inyong pangalan, contact details, o device identifier, at hindi ito iniimbak sa anumang database. Gayunman, may ilang halagang saglit na nananatili sa access log ng server (seksyon 7).</p>
 
 <h2>2. Nakaimbak lamang sa inyong device</h2>
 
@@ -27,7 +38,7 @@
 
 <h2>3. Lokasyon</h2>
 
-<p>Ginagamit ng app ang inyong <strong>tinatayang lokasyon</strong> (antas ng lungsod). Hindi ito humihingi ng eksaktong lokasyon, at sa Android ay tuluyan nang tinanggal sa manifest ang pahintulot para sa eksaktong lokasyon.</p>
+<p>Binabasa lang ng app ang inyong lokasyon sa <strong>mababang katumpakan</strong> (antas ng lungsod). Sa Android, tuluyan nang tinanggal sa manifest ang pahintulot para sa eksaktong lokasyon, at sa iPhone ay gumagana pa rin nang pareho ang app kung i-off ninyo ang “Precise Location” sa prompt ng pahintulot sa lokasyon.</p>
 
 <p><strong>Bakit ito kailangan</strong> — kahit iisang direksyon ang tinututukan, nag-iiba ang mga bituin sa bahaging iyon ng langit depende sa kung saan kayo nakatayo. Para makuwenta kung aling bahagi ng langit ang tinututukan ninyo, kailangan ang lokasyon ng nagmamasid.</p>
 
@@ -60,13 +71,13 @@
 
 <p><strong>Status file ng app</strong> (<code>beautiful-tulumba-77ca83.netlify.app</code>) — pagbukas ng app, nagda-download ito ng iisang pampublikong JSON file na naglalaman ng pinakamababang suportadong bersyon. <strong>Walang anumang value na kasama sa request</strong> (iisang file ang natatanggap ng lahat). Gayunman, maaaring maitala ang inyong IP address sa mga server log ng hosting provider ng file na ito (Netlify).</p>
 
-<p><strong>Abiso ng pagbili (Android lang)</strong> — sa Android, sa sandaling makumpleto ang isang pagbili, nagpapadala ang app ng isang request sa aming server (<code>gwansang-server.onrender.com</code>, naka-host sa Render) para sabihin sa developer na “may isang nabenta”. Ang dala lang nito ay <strong>ang pangalan ng app, platform, product ID, halaga, at order number ng store</strong>; walang pangalan, contact details, device identifier, o mensahe. Ipinapasa ng server ang laman nito bilang isang linya sa messenger ng developer (Telegram), ginagamit lang sandali ang order number para hindi madoble ang parehong abiso, at <strong>hindi ito hiwalay na iniimbak.</strong> Kung pumalya ang request, walang anumang epekto ito sa pagbili. Sa iOS, hindi ipinapadala ang request na ito.</p>
+<p><strong>Abiso ng pagbili (Android lang)</strong> — sa Android, sa sandaling makumpleto ang isang pagbili, nagpapadala ang app ng isang request sa aming server (<code>gwansang-server.onrender.com</code>, naka-host sa Render) para sabihin sa developer na “may isang nabenta”. Dala lang nito ang <strong>pangalan ng app, platform, uri ng pagbili, product ID, presyo, at purchase token ng store</strong>; walang pangalan, contact details, device identifier, o mensahe. Ipinapasa ng server sa messenger ng developer (Telegram) bilang isang linya ang pangalan ng app, produkto, at presyo lang; hindi ipinapadala sa messenger ang purchase token. Saglit na hawak ang purchase token sa memorya ng server para hindi maipadala nang dalawang beses ang parehong abiso at <strong>hindi ito iniimbak sa anumang database.</strong> Gayunman, para matukoy ang mapang-abusong request, nag-iiwan ang access log ng server ng isang linyang may unang 24 na karakter ng purchase token, ang user agent ng app, at ang unang dalawang bahagi ng IP address (hal. 1.2.x.x); awtomatiko itong binubura kapag natapos ang retention period ng log ng Render. Kung mabigo ang request, hindi apektado ang inyong pagbili. Sa iOS, hindi ipinapadala ang request na ito.</p>
 
 <p>Ang dalawang ito lang ang mga request na ipinapadala sa amin. Bukod dito, ang tanging kinakausap ng app ay ang mga store ng Apple at Google, para sa pagbili at review (seksyon 9).</p>
 
 <h2>8. Pakikipag-ugnayan at pag-uulat</h2>
 
-<p>Ang <strong>Makipag-ugnayan sa amin</strong> sa Settings ay <strong>nagbubukas lang ng inyong mail app.</strong> Hindi nagpapadala ang app ng anuman para sa inyo; kayo ang magpapasya kung ipapadala. Kapag nagpadala kayo ng email, darating sa amin ang laman nito (ang isinulat ninyo at ang inyong reply address); ginagamit lang namin ito para sagutin ang inyong tanong at binubura namin ito pagkatapos sumagot.</p>
+<p>Ang <strong>Makipag-ugnayan</strong> sa Settings ay <strong>bubuksan lang ang inyong mail app.</strong> Wala itong ipinapadala para sa inyo; kayo ang magpapasya kung magpapadala. Kung magpadala kayo ng email, mapupunta sa amin ang laman nito (ang isinulat ninyo at ang inyong reply address); ginagamit lang namin ito para sagutin ang inyong tanong at binubura namin ito kapag nakasagot na kami. Naka-fill na ang subject ng pangalan ng app, bersyon, at uri ng device (iOS o Android).</p>
 
 <h2>9. Ads, pagbili, at review</h2>
 
@@ -82,28 +93,76 @@
 <li>Sa Android, sa sandaling makumpleto ang isang pagbili, may isang linyang abiso na ipinapadala sa developer (seksyon 7).</li>
 </ul>
 
-<p><strong>Paghingi ng review</strong> — matapos gamitin ang app nang ilang panahon, paminsan-minsan ay may lalabas na window na humihingi ng rating. Ang window na ito ay <strong>system window na ipinapakita ng Apple o Google</strong>, at ang rating o review na iiwan ninyo ay hinahawakan ng store. Walang anumang hiwalay na ipinapadala sa amin.</p>
+<p><strong>Mga hiling na mag-review</strong> — matapos ninyong gamitin ang app nang ilang sandali, paminsan-minsang may lumalabas na prompt na humihingi ng rating. Ang isa ay <strong>system prompt na ipinapakita ng Apple o Google</strong>; ang isa pa ay hiling na ipinapakita ng app matapos kayong magpadala ng signal, at kapag pinindot ito ay bubukas ang review page ng store. Ang rating o review na iiwan ninyo ay hinahawakan ng store, at walang hiwalay na ipinapadala sa amin. Kung kailan at ilang beses lang ipinakita ang mga prompt ang itinatala sa inyong device (seksyon 2).</p>
 
-<h2>10. Mga bata</h2>
+<h2>10. Pagbabahagi, mga processor, internasyonal na paglilipat, at pagbebenta</h2>
 
-<p>Hindi nangongolekta ng personal na impormasyon ang app na ito, kaya hindi rin ito hiwalay na nangongolekta ng personal na impormasyon ng mga bata.</p>
+<p>Wala kaming ibinabahagi o ibinebentang impormasyon sa mga third party. Ang mga bayad ay direktang pinoproseso ng Apple at Google ayon sa sarili nilang mga patakaran.</p>
 
-<h2>11. Ang inyong mga karapatan</h2>
+<p><strong>Mga processor</strong> — Tumatakbo ang app sa mga server ng mga kumpanyang nasa ibaba. Hindi kami mismo nagbibigay sa kanila ng anumang data ng user, pero kapag kumonekta ang app, naitatala sa kanilang mga log ang inyong IP address at oras ng pag-access, at natatanggap ng server ng abiso ng pagbili ang mga halaga sa seksyon 7, kaya inililista namin sila bilang mga processor. Hindi nila ginagamit ang mga halagang ito sa labas ng pagpapatakbo ng serbisyo at pinoprotektahan nila ang mga ito ayon sa sarili nilang mga tuntunin at patakaran.</p>
+<table>
+<tr><th>Processor (bansa)</th><th>Gawain</th><th>Data</th><th>Panahon</th></tr>
+<tr><td>Netlify, Inc. (USA)</td><td>Pagpapadala ng status file ng app</td><td>IP address, oras ng pag-access</td><td>Retention period ng log ng provider</td></tr>
+<tr><td>Render Services, Inc. (USA)</td><td>Pagpapatakbo ng server ng abiso ng pagbili (Android)</td><td>Ang mga halaga ng abiso ng pagbili at server log sa seksyon 7</td><td>Retention period ng log ng provider</td></tr>
+</table>
 
-<p>Ang mga log na nakaimbak sa device ay <strong>maaaring burahin nang direkta sa loob ng app</strong>, at mawawala ang lahat kapag binura ang app. Wala kaming iniingatang impormasyon tungkol sa inyo, kaya walang anumang maaari ninyong hilingin sa amin na ipakita, itama, o burahin.</p>
+<p><strong>Internasyonal na paglilipat</strong> — May mga server sa ibang bansa ang mga kumpanyang nasa itaas, kasama na sa USA. Kapag binuksan ang app, at kapag nakumpleto ang pagbili sa Android, ipinapadala ang nakalistang data sa internet (naka-encrypt na HTTPS) at iniimbak sa mga panahong nakasaad sa itaas. Nakabatay ang mga paglilipat na ito sa Artikulo 28-8(1)(3) ng Personal Information Protection Act ng Korea (outsourcing at pag-iimbak na kailangan para maisagawa ang serbisyo, isinapubliko sa patakarang ito). Kapag hindi ninyo ginagamit ang app, walang ipinapadala. Nasa privacy policy ng bawat kumpanya ang kanilang contact details.</p>
 
-<h2>12. Mga pagbabago sa patakaran</h2>
+<h2>11. Pag-iimbak at pagwasak</h2>
 
-<p>Kapag nagbago ang nilalaman, ipo-post namin ito sa page na ito kasama ang petsa ng bisa.</p>
+<p>Wala kaming iniimbak na data ng user, kaya walang maipapabura ninyo sa amin. Binubura ang mga halaga sa inyong device ayon sa paglalarawan sa seksyon 2, at nabubura ang lahat kapag binura ninyo ang app. Ang mga email na natatanggap sa pamamagitan ng Makipag-ugnayan ay iniimbak lang habang kailangan para sumagot, saka binubura.</p>
+
+<p><strong>Paano namin winawasak ang data</strong> — Binubura ang data nang walang pagkaantala kapag natupad na ang layunin nito. Binubura sa mailbox ang mga support email kapag nakasagot na kami, at inaalis laman ang trash para hindi na maibalik. Awtomatikong binubura ang server log ng abiso ng pagbili kapag natapos ang retention period ng log ng Render, at nawawala ang mga purchase token na hawak sa memorya ng server kapag nag-restart ang server. Awtomatikong binubura sa inyong device ang log ng isang signal na ipinadala ninyo 24 oras matapos ang biyahe nito. Wala kaming iniimbak na personal na impormasyon sa papel, at walang hiwalay na iniingatan ayon sa ibang batas; ang mga tala ng pagbili ay iniingatan ng Apple at Google ayon sa mga umiiral na batas at sarili nilang patakaran.</p>
+
+<h2>12. Mga hakbang sa seguridad</h2>
+
+<ul>
+<li><strong>Administratibo</strong> — Isang tao lang, ang privacy officer, ang puwedeng humawak ng personal na impormasyon, at ang kinokolekta lang namin ay ang kailangan ng app para gumana.</li>
+<li><strong>Teknikal</strong> — Dumadaan sa naka-encrypt na HTTPS ang mga request na ipinapadala ng app. Walang database ng personal na impormasyon ng mga user ang aming mga server. Tinatanggihan ng endpoint ng abiso ng pagbili ang mga request na walang susi nito at nililimitahan ang bilang ng request kada IP, at ang simula lang ng purchase token at ang unang dalawang bahagi ng IP address ang iniingatan ng log nito.</li>
+<li><strong>Pisikal</strong> — Wala kaming sariling server room o papel na talaan; tumatakbo ang mga server sa mga pasilidad ng mga processor sa seksyon 10.</li>
+</ul>
+
+<h2>13. Mga bata</h2>
+
+<p>Hindi nangongolekta ng personal na impormasyon ang app na ito, kaya hindi rin ito hiwalay na nangongolekta ng personal na impormasyon ng mga bata. Ang legal na tagapag-alaga ng batang wala pang 14 taong gulang ay puwedeng gumamit ng mga karapatan sa seksyon 14 sa ngalan ng bata.</p>
+
+<h2>14. Ang inyong mga karapatan</h2>
+
+<p>Ang mga log na nakaimbak sa inyong device ay <strong>puwede ninyong burahin mismo sa app</strong>, at kapag binura ang app ay nawawala ang lahat ng ito. Ayon sa Personal Information Protection Act ng Korea, puwede kayong humiling ng access, pagwawasto, pagbura, o pagtigil ng pagproseso, pero wala kaming hawak na impormasyon tungkol sa inyo, kaya walang maihihiling ninyo sa amin.</p>
+
+<p><strong>Paano gamitin ang inyong mga karapatan</strong> — Mag-email sa amin sa address sa seksyon 16. Ang legal na tagapag-alaga o taong pinahintulutan ninyo ay puwede ring humiling para sa inyo sa pamamagitan ng pagsama ng sulat ng awtorisasyon. Kumikilos kami sa loob ng 10 araw mula nang matanggap ang hiling at ipinapaalam namin ang resulta sa email; kung tatanggihan o ipagpapaliban namin, ipinapaliwanag namin ang dahilan at kung paano tumutol. Para sa support email na ipinadala ninyo sa amin, humiling sa email at agad naming ipapakita, itatama, o buburahin ito.</p>
+
+<p><strong>Data portability</strong> — Wala kaming iniimbak na data ng user, kaya walang ililipat sa ibang lugar.</p>
+
+<p><strong>Mga awtomatikong desisyon</strong> — Wala kaming ginagawang desisyong nakaaapekto sa inyo sa ganap na awtomatikong paraan (Artikulo 37-2 ng Personal Information Protection Act ng Korea).</p>
+
+<h2>15. Mga pagbabago</h2>
+
+<p>Kung magbago ang patakarang ito, ia-update namin ang petsa ng bisa sa pahinang ito. Ang binagong patakaran ay magkakabisa sa araw na mai-post ito sa pahinang ito.</p>
+
+<p>Nakaraang petsa ng bisa: Setyembre 28, 2026. Makikita ang mga naunang bersyon sa kasaysayan ng pampublikong repository na nagho-host ng patakarang ito (github.com/wingoblin/policy).</p>
+
+<h2>16. Privacy officer at pakikipag-ugnayan</h2>
+
+<p>Developer: Nemo Factory<br />Privacy officer: Nemo Factory<br />Mga hiling na access at reklamo: tinatanggap sa contact@nemofactory.co.kr<br />Makipag-ugnayan: contact@nemofactory.co.kr</p>
+
+<h2>17. Mga remedyo (Republic of Korea)</h2>
+
+<ul>
+<li>Personal Information Infringement Report Center — privacy.kisa.or.kr / 118 (sa Korea)</li>
+<li>Personal Information Dispute Mediation Committee — kopico.go.kr / 1833-6972</li>
+<li>Cyber Investigation Division ng Supreme Prosecutors' Office — spo.go.kr / 1301</li>
+<li>Cyber Bureau ng Korean National Police Agency — ecrm.police.go.kr / 182</li>
+</ul>
 
 <h2 data-gdpr="eea">Para sa mga user sa EEA, UK at Switzerland</h2>
 <p>Saklaw ng seksyong ito kung nasa European Economic Area, United Kingdom o Switzerland ka. Dagdag ito sa mga seksyon sa itaas.</p>
 <ul>
 <li><strong>Sino ang responsable</strong> — Ang Nemo Factory (Republic of Korea) ang controller para sa kaunting data na kami mismo ang nagpoproseso. Contact: <a href="mailto:contact@nemofactory.co.kr">contact@nemofactory.co.kr</a>. Saklaw ang Republic of Korea ng mga adequacy decision ng European Commission at ng United Kingdom.</li>
-<li><strong>Ano ang pinoproseso namin at sa anong batayan</strong> — hindi namin pinoproseso ang data na nasa device mo lang. Kung mag-email ka sa amin, ginagamit lang namin ang mensahe mo para sagutin ka (aming lehitimong interes, GDPR Art. 6(1)(f)) at itinatago lang ito nang ayon sa nakasaad sa itaas. Hinahawakan ng Apple at Google ang mga pagbili bilang magkahiwalay na controller; tinitingnan ng app ang pagbili mo sa store para i-unlock ang binili mo (pagtupad ng kontrata, Art. 6(1)(b)).</li>
+<li><strong>Ano ang pinoproseso namin at sa anong batayan</strong> — hindi namin pinoproseso ang data na nasa device mo lang. Kung mag-email ka sa amin, ginagamit lang namin ang mensahe mo para sagutin ka (aming lehitimong interes, GDPR Art. 6(1)(f)) at itinatago lang ito nang ayon sa nakasaad sa itaas. Ang mga access log (IP address) sa server na nagho-host ng status file ng app at ang abiso ng pagbili sa Android (seksyon 7) ay nakabatay sa aming lehitimong interes na patakbuhin nang ligtas ang app at kumpirmahin ang mga benta (Art. 6(1)(f)). Hinahawakan ng Apple at Google ang mga pagbili bilang magkahiwalay na controller; tinitingnan ng app ang pagbili mo sa store para i-unlock ang binili mo (pagtupad ng kontrata, Art. 6(1)(b)).</li>
 <li><strong>Mga karapatan mo</strong> — puwede kang humiling ng access, pagwawasto, pagbura, paghihigpit sa pagproseso at data portability, at puwede kang tumutol sa pagprosesong nakabatay sa aming lehitimong interes. Mag-email sa amin at sasagot kami sa loob ng isang buwan. Dahil halos wala kaming hawak na nagpapakilala sa iyo, baka hindi namin mahanap ang data na naka-link sa iyo.</li>
 <li><strong>Walang automated na desisyon</strong> — wala kaming ginagawang desisyon na may legal o katulad na makabuluhang epekto na nakabatay lamang sa automated na pagproseso.</li>
 <li><strong>Mga bata</strong> — walang kinokolektang personal na data ang app mula sa mga bata. Kung mas bata ka sa edad kung kailan kailangan sa bansa mo ang pahintulot ng magulang para sa mga online service (sa pagitan ng 13 at 16 sa EEA, 13 sa UK), magtanong muna sa magulang bago mag-email sa amin. Kapag nalaman naming may hawak kaming data ng bata nang walang ganitong pahintulot, buburahin namin ito.</li>
-<li><strong>Paglilipat ng data</strong> — maaaring ilipat ng Apple at ng Google ang data palabas ng bansa mo, kasama na sa United States, sa ilalim ng sarili nilang mga pananggalang tulad ng EU–US Data Privacy Framework o Standard Contractual Clauses.</li>
+<li><strong>Paglilipat ng data</strong> — maaaring ilipat ng Apple, ng Google, at ng Netlify at Render (seksyon 10) ang data palabas ng bansa mo, kasama na sa United States, sa ilalim ng sarili nilang mga pananggalang tulad ng EU–US Data Privacy Framework o Standard Contractual Clauses.</li>
 <li><strong>Mga reklamo</strong> — puwede kang magreklamo sa awtoridad sa proteksyon ng data ng bansa kung saan ka nakatira o nagtatrabaho.</li>
 </ul>

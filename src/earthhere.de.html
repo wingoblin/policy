@@ -1,14 +1,25 @@
 <h1>Earth Here — Datenschutzerklärung</h1>
 
-<p><strong>Gültig ab:</strong> 28. September 2026<br /><strong>Kontakt:</strong> contact@nemofactory.co.kr</p>
+<p><strong>Gültig ab:</strong> 17. Dezember 2026<br /><strong>Kontakt:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>In einem Satz.</strong> Earth Here hat weder Registrierung noch Anmeldung und nimmt keine personenbezogenen Daten wie Ihren Namen oder Ihre Kontaktdaten entgegen. <strong>Es gibt keinen Server, der Ihre Daten speichert.</strong> Das Protokoll der gesendeten Signale und die Nachrichten, die Sie schreiben, liegen ausschließlich auf Ihrem Gerät. Die App sendet nur zwei Anfragen nach außen: die <strong>App-Statusdatei</strong> und unter Android, im Moment eines abgeschlossenen Kaufs, <strong>eine einzeilige Kaufmeldung</strong> (Abschnitt 7). Darüber hinaus kommuniziert die App nur mit den <strong>Stores von Apple und Google</strong>, wenn Sie etwas kaufen (Abschnitt 9).</p>
+
+<h2>Auf einen Blick</h2>
+<table>
+<tr><th>Daten</th><th>Zweck</th><th>Wann und wie</th><th>Aufbewahrung</th></tr>
+<tr><td>Support-E-Mail (Ihre E-Mail-Adresse und Ihr Text, dazu App-Name, Version und Gerätetyp, die im Betreff vorausgefüllt sind)</td><td>Antwort an Sie</td><td>Nur, wenn Sie uns eine E-Mail senden (Abschnitt 8)</td><td>Wird nach der Antwort gelöscht (Abschnitt 11)</td></tr>
+<tr><td>Kaufmeldung: App-Name, Plattform, Kaufart, Produkt-ID, Preis, Store-Kauftoken; im Serverprotokoll der Anfang des Kauftokens, der User-Agent der App und die ersten zwei Teile der IP-Adresse</td><td>Verkaufsmeldung, Vermeiden doppelter Meldungen, Erkennen missbräuchlicher Anfragen</td><td>Automatisch, wenn unter Android ein Kauf abgeschlossen wird (Abschnitt 7)</td><td>Wird automatisch gelöscht, wenn die Aufbewahrungsfrist des Serverprotokolls endet</td></tr>
+<tr><td>IP-Adresse und Zugriffszeit (Serverprotokolle)</td><td>Auslieferung der App-Statusdatei</td><td>Automatisch beim Öffnen der App (Abschnitt 7)</td><td>Nach der Richtlinie des Anbieters</td></tr>
+<tr><td>Ungefährer Standort, Kompass- und Neigungswerte</td><td>Berechnung der Zielrichtung und der Sternpositionen</td><td>Nur auf Ihrem Gerät, wenn Sie die Berechtigung erteilen (Abschnitte 3 und 4); wird nie an uns gesendet</td><td>Nicht gespeichert (im Protokoll eines Signals bleiben nur zwei Zahlen, Azimut und Höhe)</td></tr>
+<tr><td>Protokoll der gesendeten Signale (Nachricht, Ziel, Sendezeitpunkt, Richtung), App-Einstellungen, Kaufstatus, Aufzeichnungen zu Bewertungsanfragen</td><td>App-Funktionen</td><td>Nur auf Ihrem Gerät gespeichert (Abschnitt 2); wird nie an uns gesendet</td><td>Protokolle werden 24 Stunden nach Ende der Reise automatisch gelöscht; alles wird beim Löschen der App gelöscht</td></tr>
+</table>
+<p>Wir verarbeiten Support-E-Mails, um Ihre Anfrage zu beantworten, sowie Kaufmeldungen und Zugriffsprotokolle, weil sie zur Bereitstellung des Dienstes und der von Ihnen gewünschten Käufe erforderlich sind (koreanisches Gesetz zum Schutz personenbezogener Daten, Art. 15 Abs. 1 Nr. 4). Standort- und Sensorwerte werden nur auf Ihrem Gerät und nur mit Ihrer Berechtigung verwendet und nie an uns gesendet. Wir verarbeiten keine sensiblen Daten und keine eindeutigen Kennungen wie Personalausweisnummern.</p>
 
 <h2>1. Erhobene personenbezogene Daten</h2>
 
 <p>Keine. Wir erheben weder Namen, Kontaktdaten, E-Mail-Adresse noch Geburtsdatum oder sonstige personenbezogene Daten. Die App hat keine Konten, daher gibt es überhaupt keine Registrierung oder Anmeldung.</p>
 
-<p>Ihre Daten werden nicht an uns übermittelt und <strong>nirgends angesammelt.</strong> Auch die Android-Kaufmeldung (Abschnitt 7) enthält keinen Wert, der Sie identifizieren könnte, und wird nach dem Anzeigen der Meldung nicht aufbewahrt.</p>
+<p>Ihre Daten werden nicht an uns übermittelt und <strong>nirgends angesammelt.</strong> Auch die Android-Kaufmeldung (Abschnitt 7) enthält keine Werte wie Ihren Namen, Ihre Kontaktdaten oder Gerätekennungen und wird in keiner Datenbank gespeichert. Einige Werte verbleiben jedoch kurzzeitig im Zugriffsprotokoll des Servers (Abschnitt 7).</p>
 
 <h2>2. Nur auf Ihrem Gerät gespeichert</h2>
 
@@ -27,7 +38,7 @@
 
 <h2>3. Standort</h2>
 
-<p>Die App verwendet Ihren <strong>ungefähren Standort</strong> (auf Stadtebene). Sie fragt nicht nach dem genauen Standort, und unter Android wurde die Berechtigung für den genauen Standort vollständig aus dem Manifest entfernt.</p>
+<p>Die App liest Ihren Standort nur mit <strong>geringer Genauigkeit</strong> (auf Stadtebene). Unter Android wurde die Berechtigung für den genauen Standort vollständig aus dem Manifest entfernt, und unter iPhone funktioniert die App genauso, wenn Sie in der Standortabfrage „Genauer Standort“ ausschalten.</p>
 
 <p><strong>Warum er nötig ist</strong> — auch wenn Sie in dieselbe Richtung zielen, stehen dort je nach Ihrem Standort andere Sterne. Um zu berechnen, auf welchen Teil des Himmels Sie zielen, braucht es den Standort des Beobachters.</p>
 
@@ -60,13 +71,13 @@
 
 <p><strong>App-Statusdatei</strong> (<code>beautiful-tulumba-77ca83.netlify.app</code>) — beim Start lädt die App eine einzelne öffentliche JSON-Datei herunter, in der die mindestens unterstützte Version steht. <strong>Der Anfrage wird kein Wert beigefügt</strong> (alle erhalten dieselbe Datei). In den Serverprotokollen des Hosting-Anbieters dieser Datei (Netlify) kann jedoch Ihre IP-Adresse verbleiben.</p>
 
-<p><strong>Kaufmeldung (nur Android)</strong> — unter Android sendet die App im Moment eines abgeschlossenen Kaufs eine einzige Anfrage an unseren Server (<code>gwansang-server.onrender.com</code>, gehostet bei Render), um dem Entwickler mitzuteilen, dass „eins verkauft wurde“. Sie enthält nur <strong>App-Name, Plattform, Produkt-ID, Betrag und Store-Bestellnummer</strong>; keinen Namen, keine Kontaktdaten, keine Gerätekennung und keine Nachricht. Der Server leitet diesen Inhalt als eine Zeile an den Messenger des Entwicklers (Telegram) weiter, nutzt die Bestellnummer nur kurz, um doppelte Meldungen zu verhindern, und <strong>speichert sie nicht gesondert.</strong> Schlägt die Anfrage fehl, hat das keinerlei Auswirkung auf den Kauf. Unter iOS wird diese Anfrage nicht gesendet.</p>
+<p><strong>Kaufmeldung (nur Android)</strong> — unter Android sendet die App im Moment eines abgeschlossenen Kaufs eine einzige Anfrage an unseren Server (<code>gwansang-server.onrender.com</code>, gehostet bei Render), um dem Entwickler mitzuteilen, dass „eins verkauft wurde“. Sie enthält nur <strong>App-Name, Plattform, Kaufart, Produkt-ID, Preis und Store-Kauftoken</strong>; keinen Namen, keine Kontaktdaten, keine Gerätekennung und keine Nachricht. Der Server leitet nur App-Name, Produkt und Preis als eine Zeile an den Messenger des Entwicklers (Telegram) weiter; das Kauftoken wird nicht an den Messenger gesendet. Das Kauftoken wird kurz im Arbeitsspeicher des Servers gehalten, um doppelte Meldungen zu verhindern, und <strong>in keiner Datenbank gespeichert.</strong> Zur Erkennung missbräuchlicher Anfragen behält das Zugriffsprotokoll des Servers jedoch eine Zeile mit den ersten 24 Zeichen des Kauftokens, dem User-Agent der App und den ersten zwei Teilen der IP-Adresse (z. B. 1.2.x.x); sie wird automatisch gelöscht, wenn die Aufbewahrungsfrist des Protokolls bei Render endet. Schlägt die Anfrage fehl, hat das keinerlei Auswirkung auf den Kauf. Unter iOS wird diese Anfrage nicht gesendet.</p>
 
 <p>Diese beiden sind die einzigen Anfragen, die an uns gehen. Darüber hinaus kommuniziert die App nur mit den Stores von Apple und Google, für Käufe und Bewertungen (Abschnitt 9).</p>
 
 <h2>8. Kontakt und Meldungen</h2>
 
-<p><strong>Kontakt</strong> in den Einstellungen <strong>öffnet nur Ihre Mail-App.</strong> Die App sendet nichts in Ihrem Namen; ob Sie senden, entscheiden Sie. Wenn Sie eine E-Mail schicken, erreicht uns ihr Inhalt (Ihr Text und Ihre Antwortadresse); wir verwenden ihn nur zur Beantwortung Ihrer Anfrage und löschen ihn nach der Antwort.</p>
+<p><strong>Kontakt</strong> in den Einstellungen <strong>öffnet nur Ihre Mail-App.</strong> Die App sendet nichts in Ihrem Namen; ob Sie senden, entscheiden Sie. Wenn Sie eine E-Mail schicken, erreicht uns ihr Inhalt (Ihr Text und Ihre Antwortadresse); wir verwenden ihn nur zur Beantwortung Ihrer Anfrage und löschen ihn nach der Antwort. Der Betreff ist mit App-Name, Version und Gerätetyp (iOS oder Android) vorausgefüllt.</p>
 
 <h2>9. Werbung, Käufe und Bewertungen</h2>
 
@@ -82,28 +93,76 @@
 <li>Unter Android geht im Moment eines abgeschlossenen Kaufs eine einzeilige Meldung an den Entwickler (Abschnitt 7).</li>
 </ul>
 
-<p><strong>Bewertungsanfragen</strong> — nachdem Sie die App eine Weile genutzt haben, erscheint gelegentlich ein Fenster mit der Bitte um eine Bewertung. Dieses Fenster ist <strong>ein Systemfenster, das Apple bzw. Google anzeigt</strong>, und Ihre Bewertung oder Rezension verarbeitet der Store. An uns wird nichts gesondert übermittelt.</p>
+<p><strong>Bewertungsanfragen</strong> — nachdem Sie die App eine Weile genutzt haben, erscheint gelegentlich ein Fenster mit der Bitte um eine Bewertung. Eines davon ist <strong>ein Systemfenster, das Apple bzw. Google anzeigt</strong>; das andere ist eine Bitte, die die App nach dem Senden eines Signals anzeigt, und ein Tippen darauf öffnet die Bewertungsseite des Stores. Ihre Bewertung oder Rezension verarbeitet der Store, und an uns wird nichts gesondert übermittelt. Nur wann und wie oft die Fenster angezeigt wurden, wird auf Ihrem Gerät festgehalten (Abschnitt 2).</p>
 
-<h2>10. Kinder</h2>
+<h2>10. Weitergabe, Auftragsverarbeiter, Übermittlung ins Ausland und Verkauf</h2>
 
-<p>Diese App erhebt keine personenbezogenen Daten und erhebt daher auch keine personenbezogenen Daten von Kindern.</p>
+<p>Wir geben keine Daten an Dritte weiter und verkaufen keine. Zahlungen wickeln Apple und Google direkt nach ihren eigenen Richtlinien ab.</p>
 
-<h2>11. Ihre Rechte</h2>
+<p><strong>Auftragsverarbeiter</strong> — Die App läuft auf den Servern der unten genannten Unternehmen. Wir übergeben ihnen von uns aus keine Nutzerdaten, aber wenn sich die App verbindet, werden Ihre IP-Adresse und die Zugriffszeit in deren Protokollen festgehalten, und der Server für die Kaufmeldung erhält die Werte aus Abschnitt 7; deshalb führen wir sie als Auftragsverarbeiter auf. Sie verwenden diese Werte nicht außerhalb des Dienstbetriebs und schützen sie nach ihren eigenen Bedingungen und Richtlinien.</p>
+<table>
+<tr><th>Auftragsverarbeiter (Land)</th><th>Aufgabe</th><th>Daten</th><th>Dauer</th></tr>
+<tr><td>Netlify, Inc. (USA)</td><td>Auslieferung der App-Statusdatei</td><td>IP-Adresse, Zugriffszeit</td><td>Aufbewahrungsfrist der Protokolle des Anbieters</td></tr>
+<tr><td>Render Services, Inc. (USA)</td><td>Betrieb des Servers für die Kaufmeldung (Android)</td><td>Die Werte der Kaufmeldung und das Serverprotokoll aus Abschnitt 7</td><td>Aufbewahrungsfrist der Protokolle des Anbieters</td></tr>
+</table>
 
-<p>Die auf Ihrem Gerät gespeicherten Protokolle <strong>können Sie direkt in der App löschen</strong>, und mit dem Löschen der App verschwinden sie alle. Wir bewahren keine Daten über Sie auf; es gibt daher nichts, wofür Sie bei uns Auskunft, Berichtigung oder Löschung verlangen könnten.</p>
+<p><strong>Übermittlung ins Ausland</strong> — Die oben genannten Unternehmen haben Server im Ausland, auch in den USA. Wenn die App geöffnet wird und wenn unter Android ein Kauf abgeschlossen wird, werden die genannten Daten über das Internet (verschlüsseltes HTTPS) gesendet und für die oben angegebenen Zeiträume aufbewahrt. Diese Übermittlungen stützen sich auf Art. 28-8 Abs. 1 Nr. 3 des koreanischen Gesetzes zum Schutz personenbezogener Daten (für die Vertragserfüllung nötige Auftragsverarbeitung und Speicherung, in dieser Richtlinie offengelegt). Wenn Sie die App nicht nutzen, wird nichts gesendet. Die Kontaktdaten der Unternehmen finden Sie in deren Datenschutzerklärungen.</p>
 
-<h2>12. Änderungen</h2>
+<h2>11. Aufbewahrung und Vernichtung</h2>
 
-<p>Ändert sich der Inhalt, veröffentlichen wir ihn auf dieser Seite mit dem Datum des Inkrafttretens.</p>
+<p>Wir bewahren keine Nutzerdaten auf, daher gibt es nichts, dessen Löschung Sie von uns verlangen könnten. Werte auf Ihrem Gerät werden wie in Abschnitt 2 beschrieben gelöscht, und beim Löschen der App wird alles gelöscht. E-Mails, die wir über Kontakt erhalten, werden nur so lange aufbewahrt, wie es für die Antwort nötig ist, und dann gelöscht.</p>
+
+<p><strong>Wie wir Daten vernichten</strong> — Daten werden unverzüglich gelöscht, sobald ihr Zweck erfüllt ist. Support-E-Mails werden nach der Antwort aus dem Postfach gelöscht, und der Papierkorb wird geleert, sodass sie nicht wiederhergestellt werden können. Das Serverprotokoll der Kaufmeldung wird automatisch gelöscht, wenn die Aufbewahrungsfrist der Protokolle bei Render endet, und im Arbeitsspeicher des Servers gehaltene Kauftokens verschwinden, wenn der Server neu startet. Das Protokoll eines gesendeten Signals wird 24 Stunden nach dem Ende seiner Reise automatisch von Ihrem Gerät gelöscht. Wir bewahren keine personenbezogenen Daten auf Papier auf, und nach anderen Gesetzen wird nichts gesondert aufbewahrt; Kaufbelege werden von Apple und Google nach den geltenden Gesetzen und ihren eigenen Richtlinien aufbewahrt.</p>
+
+<h2>12. Sicherheitsmaßnahmen</h2>
+
+<ul>
+<li><strong>Organisatorisch</strong> — Nur eine Person, der Datenschutzbeauftragte, kann mit personenbezogenen Daten umgehen, und wir erheben nur das, was die App zum Funktionieren braucht.</li>
+<li><strong>Technisch</strong> — Anfragen der App werden über verschlüsseltes HTTPS übertragen. Unsere Server haben keine Datenbank mit personenbezogenen Daten von Nutzern. Der Endpunkt für die Kaufmeldung weist Anfragen ohne seinen Schlüssel ab und begrenzt die Anzahl der Anfragen pro IP-Adresse; sein Protokoll behält nur den Anfang des Kauftokens und die ersten zwei Teile der IP-Adresse.</li>
+<li><strong>Physisch</strong> — Wir haben weder einen eigenen Serverraum noch Papierakten; die Server laufen in den Einrichtungen der Auftragsverarbeiter aus Abschnitt 10.</li>
+</ul>
+
+<h2>13. Kinder</h2>
+
+<p>Diese App erhebt keine personenbezogenen Daten und erhebt daher auch keine personenbezogenen Daten von Kindern. Der gesetzliche Vertreter eines Kindes unter 14 Jahren kann die Rechte aus Abschnitt 14 im Namen des Kindes ausüben.</p>
+
+<h2>14. Ihre Rechte</h2>
+
+<p>Die auf Ihrem Gerät gespeicherten Protokolle <strong>können Sie direkt in der App löschen</strong>, und mit dem Löschen der App verschwinden sie alle. Nach dem koreanischen Gesetz zum Schutz personenbezogener Daten können Sie Auskunft, Berichtigung, Löschung oder Einschränkung der Verarbeitung verlangen; wir bewahren jedoch keine Daten über Sie auf, daher gibt es nichts, wofür Sie sich an uns wenden könnten.</p>
+
+<p><strong>So üben Sie Ihre Rechte aus</strong> — Schreiben Sie uns an die Adresse in Abschnitt 16. Ein gesetzlicher Vertreter oder eine von Ihnen bevollmächtigte Person kann die Anfrage auch in Ihrem Namen stellen und fügt dazu eine Vollmacht bei. Wir handeln innerhalb von 10 Tagen nach Eingang der Anfrage und teilen Ihnen das Ergebnis per E-Mail mit; lehnen wir ab oder verzögern wir, erklären wir den Grund und wie Sie Einspruch einlegen können. Für eine Support-E-Mail, die Sie uns gesendet haben, bitten Sie uns per E-Mail, und wir zeigen, berichtigen oder löschen sie sofort.</p>
+
+<p><strong>Datenübertragbarkeit</strong> — Wir bewahren keine Nutzerdaten auf, daher gibt es nichts, was anderswohin übertragen werden könnte.</p>
+
+<p><strong>Automatisierte Entscheidungen</strong> — Wir treffen keine Entscheidungen, die Sie betreffen, ausschließlich automatisiert (Art. 37-2 des koreanischen Gesetzes zum Schutz personenbezogener Daten).</p>
+
+<h2>15. Änderungen</h2>
+
+<p>Wenn sich diese Richtlinie ändert, aktualisieren wir das Datum des Inkrafttretens auf dieser Seite. Die geänderte Richtlinie tritt an dem Tag in Kraft, an dem sie auf dieser Seite veröffentlicht wird.</p>
+
+<p>Vorheriges Datum des Inkrafttretens: 28. September 2026. Frühere Fassungen finden Sie im Verlauf des öffentlichen Repositorys, in dem diese Richtlinie veröffentlicht ist (github.com/wingoblin/policy).</p>
+
+<h2>16. Datenschutzbeauftragter und Kontakt</h2>
+
+<p>Entwickler: Nemo Factory<br />Datenschutzbeauftragter: Nemo Factory<br />Auskunftsersuchen und Beschwerden: werden unter contact@nemofactory.co.kr entgegengenommen<br />Kontakt: contact@nemofactory.co.kr</p>
+
+<h2>17. Rechtsbehelfe (Republik Korea)</h2>
+
+<ul>
+<li>Meldestelle für Verletzungen personenbezogener Daten (Personal Information Infringement Report Center) — privacy.kisa.or.kr / 118 (in Korea)</li>
+<li>Schlichtungsausschuss für Streitigkeiten über personenbezogene Daten (Personal Information Dispute Mediation Committee) — kopico.go.kr / 1833-6972</li>
+<li>Abteilung Cyberermittlungen der Obersten Staatsanwaltschaft — spo.go.kr / 1301</li>
+<li>Cyber-Büro der Nationalen Polizeibehörde Koreas — ecrm.police.go.kr / 182</li>
+</ul>
 
 <h2 data-gdpr="eea">Für Nutzer im EWR, im Vereinigten Königreich und in der Schweiz</h2>
 <p>Dieser Abschnitt gilt, wenn Sie sich im Europäischen Wirtschaftsraum, im Vereinigten Königreich oder in der Schweiz befinden. Er ergänzt die obigen Abschnitte.</p>
 <ul>
 <li><strong>Verantwortlicher</strong> — Nemo Factory (Republik Korea) ist Verantwortlicher für das Wenige, das wir selbst verarbeiten. Kontakt: <a href="mailto:contact@nemofactory.co.kr">contact@nemofactory.co.kr</a>. Für die Republik Korea bestehen Angemessenheitsbeschlüsse der Europäischen Kommission und des Vereinigten Königreichs.</li>
-<li><strong>Was wir verarbeiten und auf welcher Grundlage</strong> — Daten, die nur auf Ihrem Gerät gespeichert sind, verarbeiten wir nicht. Wenn Sie uns eine E-Mail schreiben, nutzen wir Ihre Nachricht nur, um Ihnen zu antworten (unser berechtigtes Interesse, Art. 6 Abs. 1 lit. f DSGVO), und bewahren sie nur so lange auf wie oben beschrieben. Käufe werden von Apple und Google als eigenständigen Verantwortlichen abgewickelt; die App prüft Ihren Kauf beim Store, um das Gekaufte freizuschalten (Vertragserfüllung, Art. 6 Abs. 1 lit. b DSGVO).</li>
+<li><strong>Was wir verarbeiten und auf welcher Grundlage</strong> — Daten, die nur auf Ihrem Gerät gespeichert sind, verarbeiten wir nicht. Wenn Sie uns eine E-Mail schreiben, nutzen wir Ihre Nachricht nur, um Ihnen zu antworten (unser berechtigtes Interesse, Art. 6 Abs. 1 lit. f DSGVO), und bewahren sie nur so lange auf wie oben beschrieben. Zugriffsprotokolle (IP-Adresse) auf dem Server, der die App-Statusdatei bereitstellt, und die Android-Kaufmeldung (Abschnitt 7) beruhen auf unserem berechtigten Interesse am sicheren Betrieb der App und an der Bestätigung von Verkäufen (Art. 6 Abs. 1 lit. f DSGVO). Käufe werden von Apple und Google als eigenständigen Verantwortlichen abgewickelt; die App prüft Ihren Kauf beim Store, um das Gekaufte freizuschalten (Vertragserfüllung, Art. 6 Abs. 1 lit. b DSGVO).</li>
 <li><strong>Ihre Rechte</strong> — Sie können Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Datenübertragbarkeit verlangen und der Verarbeitung auf Grundlage unseres berechtigten Interesses widersprechen. Schreiben Sie uns eine E-Mail; wir antworten innerhalb eines Monats. Da wir fast nichts besitzen, was Sie identifiziert, finden wir möglicherweise keine Daten, die mit Ihnen verknüpft sind.</li>
 <li><strong>Keine automatisierten Entscheidungen</strong> — Wir treffen keine ausschließlich auf automatisierter Verarbeitung beruhenden Entscheidungen, die Ihnen gegenüber rechtliche Wirkung entfalten oder Sie in ähnlicher Weise erheblich beeinträchtigen.</li>
 <li><strong>Kinder</strong> — Die App erhebt keine personenbezogenen Daten von Kindern. Wenn Sie jünger sind als das Alter, unter dem Ihr Land für Online-Dienste die Einwilligung eines Elternteils verlangt (im EWR zwischen 13 und 16 Jahren, im Vereinigten Königreich 13 Jahre), fragen Sie einen Elternteil, bevor Sie uns eine E-Mail schreiben. Erfahren wir, dass wir Daten eines Kindes ohne eine solche Einwilligung besitzen, löschen wir sie.</li>
-<li><strong>Übermittlungen</strong> — Apple und Google können Daten außerhalb Ihres Landes übermitteln, auch in die Vereinigten Staaten, gestützt auf ihre eigenen Garantien wie den EU-US-Datenschutzrahmen (EU–US Data Privacy Framework) oder Standardvertragsklauseln.</li>
+<li><strong>Übermittlungen</strong> — Apple, Google sowie Netlify und Render (Abschnitt 10) können Daten außerhalb Ihres Landes übermitteln, auch in die Vereinigten Staaten, gestützt auf ihre eigenen Garantien wie den EU-US-Datenschutzrahmen (EU–US Data Privacy Framework) oder Standardvertragsklauseln.</li>
 <li><strong>Beschwerden</strong> — Sie können sich bei der Datenschutzaufsichtsbehörde des Landes beschweren, in dem Sie leben oder arbeiten.</li>
 </ul>

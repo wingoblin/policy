@@ -1,14 +1,25 @@
 <h1>Earth Here — Privacy Policy</h1>
 
-<p><strong>Effective:</strong> September 28, 2026<br /><strong>Contact:</strong> contact@nemofactory.co.kr</p>
+<p><strong>Effective:</strong> December 17, 2026<br /><strong>Contact:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>In one line.</strong> Earth Here has no sign-up and no sign-in, and never asks for personal information such as your name or contact details. <strong>There is no server that stores your data.</strong> The log of the signals you send and the messages you write stay entirely on your device. The app sends out only two requests: the <strong>app status file</strong> and, on Android at the moment a purchase completes, a <strong>one-line purchase notification</strong> (section 7). The only other places the app communicates with are the <strong>Apple and Google stores</strong> when you make a purchase (section 9).</p>
+
+<h2>At a glance</h2>
+<table>
+<tr><th>Data</th><th>Purpose</th><th>When and how</th><th>Kept</th></tr>
+<tr><td>Support email (your email address and what you write, plus the app name, version and device type pre-filled in the subject)</td><td>Replying to you</td><td>Only when you send us an email (section 8)</td><td>Deleted once we have replied (section 11)</td></tr>
+<tr><td>Purchase notice: app name, platform, purchase type, product ID, price, store purchase token; in the server log, the start of the purchase token, the app's user agent and the first two parts of the IP address</td><td>Sales notice, removing duplicate notices, spotting abusive requests</td><td>Automatically when a purchase completes on Android (section 7)</td><td>Deleted automatically when the server log retention period ends</td></tr>
+<tr><td>IP address and access time (server logs)</td><td>Delivering the app status file</td><td>Automatically when the app opens (section 7)</td><td>Under the provider's policy</td></tr>
+<tr><td>Approximate location, compass and tilt values</td><td>Working out the direction you aim at and star positions</td><td>Only on your device, when you allow the permission (sections 3 and 4); never sent to us</td><td>Not stored (only two numbers, azimuth and altitude, are kept in a signal's log)</td></tr>
+<tr><td>Log of signals you sent (message, target, sending time, direction), app settings, purchase status, review prompt records</td><td>App features</td><td>Stored on your device only (section 2); never sent to us</td><td>Logs deleted automatically 24 hours after the journey ends; everything deleted when you delete the app</td></tr>
+</table>
+<p>We process support emails to answer your request, and purchase notices and access logs because they are needed to provide the service and the purchases you asked for (Korean Personal Information Protection Act, Article 15(1)(4)). Location and sensor values are used only on your device, and only if you allow the permission; they are never sent to us. We do not process sensitive data or unique identifiers such as national ID numbers.</p>
 
 <h2>1. Information we collect</h2>
 
 <p>None. We do not collect your name, contact details, email, date of birth or any other personal information. The app has no accounts, so there is no sign-up or sign-in at all.</p>
 
-<p>Your information is sent to us and <strong>accumulated nowhere.</strong> The Android purchase notification (section 7) carries no value that could identify you either, and it is not kept after the notification is shown.</p>
+<p>Your information is sent to us and <strong>accumulated nowhere.</strong> The Android purchase notification (section 7) carries no values such as your name, contact details or device identifiers either, and it is not stored in any database. Some values do stay briefly in the server's access log (section 7).</p>
 
 <h2>2. Stored on your device only</h2>
 
@@ -27,7 +38,7 @@
 
 <h2>3. Location</h2>
 
-<p>The app uses your <strong>approximate location</strong> (city level). It does not request precise location, and on Android the precise location permission has been removed from the manifest altogether.</p>
+<p>The app reads your location only at <strong>low accuracy</strong> (city level). On Android the precise location permission has been removed from the manifest altogether, and on iPhone the app works just the same if you turn off “Precise Location” in the location permission prompt.</p>
 
 <p><strong>Why it is needed</strong> — even when aiming in the same direction, the stars in that spot of sky differ depending on where you stand. Working out which part of the sky you are aiming at requires the observer’s location.</p>
 
@@ -60,13 +71,13 @@
 
 <p><strong>App status file</strong> (<code>beautiful-tulumba-77ca83.netlify.app</code>) — at launch the app downloads a single public JSON file holding the minimum supported version. <strong>Nothing is attached to the request</strong> (everyone receives the same file). However, the hosting provider for this file (Netlify) may keep your IP address in its server logs.</p>
 
-<p><strong>Purchase notification (Android only)</strong> — on Android, at the moment a purchase completes, the app sends one request to our server (<code>gwansang-server.onrender.com</code>, hosted on Render) to tell the developer that “one was sold”. It carries only <strong>the app name, platform, product ID, amount and store order number</strong>; no name, contact details, device identifier or message. The server forwards this as one line to the developer’s messenger (Telegram), uses the order number only briefly to avoid sending the same notification twice, and <strong>does not store it.</strong> If the request fails, your purchase is not affected in any way. On iOS this request is not sent.</p>
+<p><strong>Purchase notification (Android only)</strong> — on Android, at the moment a purchase completes, the app sends one request to our server (<code>gwansang-server.onrender.com</code>, hosted on Render) to tell the developer that “one was sold”. It carries only <strong>the app name, platform, purchase type, product ID, price and store purchase token</strong>; no name, contact details, device identifier or message. The server forwards only the app name, product and price as one line to the developer’s messenger (Telegram); the purchase token is not sent to the messenger. The purchase token is held briefly in the server’s memory to avoid sending the same notification twice and is <strong>not stored in any database.</strong> However, to spot abusive requests, the server’s access log keeps one line with the first 24 characters of the purchase token, the app’s user agent and the first two parts of the IP address (e.g. 1.2.x.x); it is deleted automatically when Render’s log retention period ends. If the request fails, your purchase is not affected in any way. On iOS this request is not sent.</p>
 
 <p>These two are the only requests sent to us. The only other places the app communicates with are the Apple and Google stores, for purchases and reviews (section 9).</p>
 
 <h2>8. Contact and reports</h2>
 
-<p><strong>Contact us</strong> in Settings <strong>only opens your mail app.</strong> The app does not send anything on your behalf; whether to send is up to you. If you send an email, what it contains (what you wrote and your reply address) reaches us; we use it only to answer your inquiry and delete it once we have replied.</p>
+<p><strong>Contact us</strong> in Settings <strong>only opens your mail app.</strong> The app does not send anything on your behalf; whether to send is up to you. If you send an email, what it contains (what you wrote and your reply address) reaches us; we use it only to answer your inquiry and delete it once we have replied. The subject line is pre-filled with the app name, version and device type (iOS or Android).</p>
 
 <h2>9. Ads, purchases and reviews</h2>
 
@@ -82,28 +93,76 @@
 <li>On Android, a one-line notification goes to the developer at the moment a purchase completes (section 7).</li>
 </ul>
 
-<p><strong>Review prompts</strong> — after you have used the app for a while, it occasionally shows a prompt asking for a rating. This prompt is <strong>a system prompt shown by Apple or Google</strong>, and any rating or review you leave is handled by the store. Nothing is sent to us separately.</p>
+<p><strong>Review prompts</strong> — after you have used the app for a while, it occasionally shows a prompt asking for a rating. One is <strong>a system prompt shown by Apple or Google</strong>; the other is a request the app shows after you send a signal, and tapping it opens the store’s review page. Any rating or review you leave is handled by the store, and nothing is sent to us separately. Only when and how many times the prompts were shown is recorded on your device (section 2).</p>
 
-<h2>10. Children</h2>
+<h2>10. Sharing, processors, international transfer and sale</h2>
 
-<p>This app collects no personal information, so it does not separately collect children’s personal information either.</p>
+<p>We pass on or sell no information to third parties. Payments are processed directly by Apple and Google under their own policies.</p>
 
-<h2>11. Your rights</h2>
+<p><strong>Processors</strong> — The app runs on the servers of the companies below. We do not hand them any user data ourselves, but when the app connects, your IP address and access time are recorded in their logs, and the purchase notice server receives the values in section 7, so we list them as processors. They do not use these values outside running the service and protect them under their own terms and policies.</p>
+<table>
+<tr><th>Processor (country)</th><th>Task</th><th>Data</th><th>Period</th></tr>
+<tr><td>Netlify, Inc. (USA)</td><td>Delivering the app status file</td><td>IP address, access time</td><td>Provider's log retention period</td></tr>
+<tr><td>Render Services, Inc. (USA)</td><td>Running the purchase notice server (Android)</td><td>The purchase notice values and server log in section 7</td><td>Provider's log retention period</td></tr>
+</table>
 
-<p>The logs stored on your device <strong>can be deleted directly in the app</strong>, and deleting the app removes all of them. We hold no information about you, so there is nothing for you to ask us to disclose, correct or delete.</p>
+<p><strong>International transfer</strong> — The companies above have servers abroad, including in the USA. When the app opens, and when a purchase completes on Android, the data listed is sent over the internet (encrypted HTTPS), and kept for the periods shown above. These transfers rely on Article 28-8(1)(3) of the Korean Personal Information Protection Act (outsourcing and storage needed to perform the service, disclosed in this policy). When you are not using the app, nothing is sent. Each company's contact details are in its privacy policy.</p>
 
-<h2>12. Changes</h2>
+<h2>11. Retention and destruction</h2>
 
-<p>If this policy changes, we post it on this page with its effective date.</p>
+<p>We keep no user data, so there is nothing for you to ask us to delete. Values on your device are deleted as described in section 2, and everything is deleted when you delete the app. Emails received through Contact are kept only as long as needed to reply, then deleted.</p>
+
+<p><strong>How we destroy data</strong> — Data is deleted without delay once its purpose is fulfilled. Support emails are deleted from the mailbox once we have replied, and the trash is emptied so they cannot be recovered. The purchase notice server log is deleted automatically when Render's log retention period ends, and purchase tokens held in server memory disappear when the server restarts. The log of a signal you sent is deleted automatically from your device 24 hours after its journey ends. We keep no personal information on paper, and none is kept separately under other laws; purchase records are kept by Apple and Google under the applicable laws and their own policies.</p>
+
+<h2>12. Security measures</h2>
+
+<ul>
+<li><strong>Administrative</strong> — Only one person, the privacy officer, can handle personal information, and we collect only what the app needs to work.</li>
+<li><strong>Technical</strong> — Requests the app sends travel over encrypted HTTPS. Our servers have no database of users' personal information. The purchase notice endpoint rejects requests without its key and limits the number of requests per IP, and its log keeps only the start of the purchase token and the first two parts of the IP address.</li>
+<li><strong>Physical</strong> — We have no server room or paper records of our own; servers run in the facilities of the processors in section 10.</li>
+</ul>
+
+<h2>13. Children</h2>
+
+<p>This app collects no personal information, so it does not separately collect children’s personal information either. The legal guardian of a child under 14 may exercise the rights in section 14 on the child's behalf.</p>
+
+<h2>14. Your rights</h2>
+
+<p>The logs stored on your device <strong>can be deleted directly in the app</strong>, and deleting the app removes all of them. Under the Korean Personal Information Protection Act you may request access, correction, deletion or suspension of processing, but we hold no information about you, so there is nothing for you to ask us for.</p>
+
+<p><strong>How to exercise your rights</strong> — Email us at the address in section 16. A legal guardian or someone you authorize may also ask on your behalf by attaching a letter of authorization. We act within 10 days of receiving the request and tell you the result by email; if we refuse or delay, we explain why and how to object. For a support email you sent us, ask by email and we will show, correct or delete it right away.</p>
+
+<p><strong>Data portability</strong> — We keep no user data, so there is nothing to transfer elsewhere.</p>
+
+<p><strong>Automated decisions</strong> — We make no decisions affecting you by fully automated means (Article 37-2 of the Korean Personal Information Protection Act).</p>
+
+<h2>15. Changes</h2>
+
+<p>If this policy changes, we will update the effective date on this page. The revised policy takes effect on the day it is posted on this page.</p>
+
+<p>Previous effective date: September 28, 2026. Earlier versions can be seen in the history of the public repository that hosts this policy (github.com/wingoblin/policy).</p>
+
+<h2>16. Privacy officer and contact</h2>
+
+<p>Developer: Nemo Factory<br />Privacy officer: Nemo Factory<br />Access requests and complaints: received at contact@nemofactory.co.kr<br />Contact: contact@nemofactory.co.kr</p>
+
+<h2>17. Remedies (Republic of Korea)</h2>
+
+<ul>
+<li>Personal Information Infringement Report Center — privacy.kisa.or.kr / 118 (in Korea)</li>
+<li>Personal Information Dispute Mediation Committee — kopico.go.kr / 1833-6972</li>
+<li>Supreme Prosecutors' Office Cyber Investigation Division — spo.go.kr / 1301</li>
+<li>Korean National Police Agency Cyber Bureau — ecrm.police.go.kr / 182</li>
+</ul>
 
 <h2 data-gdpr="eea">For users in the EEA, the UK and Switzerland</h2>
 <p>This section applies if you are in the European Economic Area, the United Kingdom or Switzerland. It adds to the sections above.</p>
 <ul>
 <li><strong>Who is responsible</strong> — Nemo Factory (Republic of Korea) is the controller for the little we process ourselves. Contact: <a href="mailto:contact@nemofactory.co.kr">contact@nemofactory.co.kr</a>. The Republic of Korea is covered by adequacy decisions of the European Commission and the United Kingdom.</li>
-<li><strong>What we process and on what basis</strong> — data kept only on your device is not processed by us. If you email us, we use your message only to answer you (our legitimate interest, Art. 6(1)(f) GDPR) and keep it only as long as described above. Purchases are handled by Apple and Google as separate controllers; the app checks your purchase with the store to unlock what you bought (performance of a contract, Art. 6(1)(b)).</li>
+<li><strong>What we process and on what basis</strong> — data kept only on your device is not processed by us. If you email us, we use your message only to answer you (our legitimate interest, Art. 6(1)(f) GDPR) and keep it only as long as described above. Access logs (IP address) on the server hosting the app status file, and the Android purchase notice (section 7), rely on our legitimate interest in running the app safely and confirming sales (Art. 6(1)(f)). Purchases are handled by Apple and Google as separate controllers; the app checks your purchase with the store to unlock what you bought (performance of a contract, Art. 6(1)(b)).</li>
 <li><strong>Your rights</strong> — you can ask for access, rectification, erasure, restriction of processing and data portability, and you can object to processing based on our legitimate interest. Email us and we will reply within one month. Because we hold almost nothing that identifies you, we may not be able to find data linked to you.</li>
 <li><strong>No automated decisions</strong> — we make no decisions with legal or similarly significant effects based solely on automated processing.</li>
 <li><strong>Children</strong> — the app collects no personal data from children. If you are under the age at which your country requires a parent's consent for online services (between 13 and 16 in the EEA, 13 in the UK), ask a parent before emailing us. If we learn that we hold a child's data without such consent, we delete it.</li>
-<li><strong>Transfers</strong> — Apple and Google may transfer data outside your country, including to the United States, under their own safeguards such as the EU–US Data Privacy Framework or Standard Contractual Clauses.</li>
+<li><strong>Transfers</strong> — Apple, Google, and Netlify and Render (section 10) may transfer data outside your country, including to the United States, under their own safeguards such as the EU–US Data Privacy Framework or Standard Contractual Clauses.</li>
 <li><strong>Complaints</strong> — you can complain to the data protection authority of the country where you live or work.</li>
 </ul>

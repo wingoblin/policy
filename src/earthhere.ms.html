@@ -1,14 +1,25 @@
 <h1>Earth Here — Dasar Privasi</h1>
 
-<p><strong>Tarikh berkuat kuasa:</strong> 28 September 2026<br /><strong>Hubungi:</strong> contact@nemofactory.co.kr</p>
+<p><strong>Tarikh berkuat kuasa:</strong> 17 Disember 2026<br /><strong>Hubungi:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>Secara ringkas.</strong> Earth Here tiada pendaftaran dan tiada log masuk, dan tidak menerima maklumat peribadi seperti nama atau butiran hubungan anda. <strong>Tiada pelayan yang menyimpan maklumat anda.</strong> Rekod isyarat yang anda hantar dan mesej yang anda tulis semuanya hanya berada dalam peranti anda. Aplikasi hanya menghantar dua permintaan ke luar: <strong>fail status aplikasi</strong> dan, pada Android ketika pembelian selesai, <strong>satu baris makluman pembelian</strong> (seksyen 7). Selain itu, satu-satunya tempat aplikasi berhubung ialah <strong>kedai Apple dan Google</strong> ketika anda membuat pembelian (seksyen 9).</p>
+
+<h2>Sekilas pandang</h2>
+<table>
+<tr><th>Data</th><th>Tujuan</th><th>Bila dan bagaimana</th><th>Penyimpanan</th></tr>
+<tr><td>E-mel sokongan (alamat e-mel anda dan apa yang anda tulis, serta nama aplikasi, versi dan jenis peranti yang telah diisi dahulu pada subjek)</td><td>Membalas anda</td><td>Hanya apabila anda menghantar e-mel kepada kami (seksyen 8)</td><td>Dipadam selepas kami membalas (seksyen 11)</td></tr>
+<tr><td>Makluman pembelian: nama aplikasi, platform, jenis pembelian, ID produk, harga, token pembelian kedai; dalam log pelayan, bahagian awal token pembelian, user agent aplikasi dan dua bahagian pertama alamat IP</td><td>Makluman jualan, mengelakkan makluman berganda, mengesan permintaan yang disalahgunakan</td><td>Secara automatik apabila pembelian selesai pada Android (seksyen 7)</td><td>Dipadam secara automatik apabila tempoh penyimpanan log pelayan tamat</td></tr>
+<tr><td>Alamat IP dan masa akses (log pelayan)</td><td>Menyampaikan fail status aplikasi</td><td>Secara automatik apabila aplikasi dibuka (seksyen 7)</td><td>Mengikut dasar penyedia</td></tr>
+<tr><td>Lokasi anggaran, nilai kompas dan kecondongan</td><td>Mengira arah yang anda tuju dan kedudukan bintang</td><td>Hanya pada peranti anda, apabila anda memberi kebenaran (seksyen 3 dan 4); tidak pernah dihantar kepada kami</td><td>Tidak disimpan (hanya dua nombor, azimut dan altitud, kekal dalam rekod isyarat)</td></tr>
+<tr><td>Rekod isyarat yang dihantar (mesej, sasaran, masa hantar, arah), tetapan aplikasi, status pembelian, rekod permintaan ulasan</td><td>Ciri aplikasi</td><td>Disimpan pada peranti anda sahaja (seksyen 2); tidak pernah dihantar kepada kami</td><td>Rekod dipadam secara automatik 24 jam selepas perjalanan tamat; semuanya dipadam apabila anda memadam aplikasi</td></tr>
+</table>
+<p>Kami memproses e-mel sokongan untuk menjawab permintaan anda, dan makluman pembelian serta log akses kerana ia diperlukan untuk menyediakan perkhidmatan dan pembelian yang anda minta (Akta Perlindungan Maklumat Peribadi Korea, Perkara 15(1)(4)). Nilai lokasi dan penderia hanya digunakan pada peranti anda, dan hanya jika anda memberi kebenaran; ia tidak pernah dihantar kepada kami. Kami tidak memproses data sensitif atau pengecam unik seperti nombor kad pengenalan.</p>
 
 <h2>1. Maklumat peribadi yang kami kumpul</h2>
 
 <p>Tiada. Kami tidak mengumpul nama, butiran hubungan, e-mel, tarikh lahir atau apa-apa maklumat peribadi. Aplikasi tidak mempunyai akaun, jadi proses pendaftaran dan log masuk langsung tidak wujud.</p>
 
-<p>Maklumat anda tidak dihantar kepada kami dan <strong>tidak terkumpul di mana-mana.</strong> Makluman pembelian Android (seksyen 7) juga tidak membawa apa-apa nilai yang boleh mengenal pasti anda, dan tidak disimpan selepas makluman dipaparkan.</p>
+<p>Maklumat anda tidak dihantar kepada kami dan <strong>tidak terkumpul di mana-mana.</strong> Makluman pembelian Android (seksyen 7) juga tidak membawa nilai seperti nama, butiran hubungan atau pengecam peranti anda, dan tidak disimpan dalam mana-mana pangkalan data. Namun, beberapa nilai kekal seketika dalam log akses pelayan (seksyen 7).</p>
 
 <h2>2. Yang disimpan dalam peranti sahaja</h2>
 
@@ -27,7 +38,7 @@
 
 <h2>3. Lokasi</h2>
 
-<p>Aplikasi menggunakan <strong>lokasi anggaran</strong> (peringkat bandar). Ia tidak meminta lokasi tepat, dan pada Android kebenaran lokasi tepat telah dibuang sepenuhnya daripada manifes.</p>
+<p>Aplikasi membaca lokasi anda hanya pada <strong>ketepatan rendah</strong> (peringkat bandar). Pada Android, kebenaran lokasi tepat telah dibuang sepenuhnya daripada manifes, dan pada iPhone aplikasi berfungsi sama sahaja jika anda mematikan “Lokasi Tepat” dalam tetingkap kebenaran lokasi.</p>
 
 <p><strong>Mengapa ia diperlukan</strong> — walaupun menghala ke arah yang sama, bintang di titik langit itu berbeza bergantung pada tempat anda berdiri. Untuk mengira bahagian langit mana yang sedang anda halakan, lokasi pemerhati diperlukan.</p>
 
@@ -60,13 +71,13 @@
 
 <p><strong>Fail status aplikasi</strong> (<code>beautiful-tulumba-77ca83.netlify.app</code>) — apabila dibuka, aplikasi memuat turun satu fail JSON awam yang mencatatkan versi minimum yang disokong. Permintaan ini <strong>tidak membawa sebarang nilai</strong> (semua orang menerima fail yang sama). Namun, alamat IP anda mungkin tercatat dalam log pelayan penyedia pengehosan fail ini (Netlify).</p>
 
-<p><strong>Makluman pembelian (Android sahaja)</strong> — pada Android, ketika pembelian selesai, aplikasi menghantar satu permintaan ke pelayan kami (<code>gwansang-server.onrender.com</code>, dihoskan di Render) untuk memberitahu pembangun bahawa “satu telah terjual”. Ia hanya membawa <strong>nama aplikasi, platform, ID produk, jumlah dan nombor pesanan kedai</strong>; tiada nama, butiran hubungan, pengecam peranti atau mesej. Pelayan memanjangkan kandungan ini sebagai satu baris ke aplikasi pesanan pembangun (Telegram), menggunakan nombor pesanan hanya seketika untuk mengelakkan makluman yang sama dihantar dua kali, dan <strong>tidak menyimpannya secara berasingan.</strong> Jika permintaan gagal, pembelian anda tidak terjejas langsung. Pada iOS, permintaan ini tidak dihantar.</p>
+<p><strong>Makluman pembelian (Android sahaja)</strong> — pada Android, ketika pembelian selesai, aplikasi menghantar satu permintaan ke pelayan kami (<code>gwansang-server.onrender.com</code>, dihoskan di Render) untuk memberitahu pembangun bahawa “satu telah terjual”. Ia hanya membawa <strong>nama aplikasi, platform, jenis pembelian, ID produk, harga dan token pembelian kedai</strong>; tiada nama, butiran hubungan, pengecam peranti atau mesej. Pelayan hanya memajukan nama aplikasi, produk dan harga sebagai satu baris ke utusan pembangun (Telegram); token pembelian tidak dihantar ke utusan itu. Token pembelian disimpan seketika dalam memori pelayan untuk mengelakkan makluman yang sama dihantar dua kali dan <strong>tidak disimpan dalam mana-mana pangkalan data.</strong> Walau bagaimanapun, untuk mengesan permintaan yang disalahgunakan, log akses pelayan menyimpan satu baris yang mengandungi 24 aksara pertama token pembelian, user agent aplikasi dan dua bahagian pertama alamat IP (cth. 1.2.x.x); ia dipadam secara automatik apabila tempoh penyimpanan log Render tamat. Jika permintaan gagal, pembelian anda tidak terjejas langsung. Pada iOS, permintaan ini tidak dihantar.</p>
 
 <p>Hanya dua inilah permintaan yang dihantar kepada kami. Selain itu, satu-satunya tempat aplikasi berhubung ialah kedai Apple dan Google, untuk pembelian dan ulasan (seksyen 9).</p>
 
 <h2>8. Pertanyaan dan laporan</h2>
 
-<p><strong>Hubungi kami</strong> dalam Tetapan <strong>hanya membuka aplikasi e-mel anda.</strong> Aplikasi tidak menghantar apa-apa bagi pihak anda; anda yang menentukan sama ada mahu menghantarnya. Jika anda menghantar e-mel, kandungannya (apa yang anda tulis dan alamat balasan anda) akan sampai kepada kami; kami menggunakannya hanya untuk menjawab pertanyaan anda dan memadamnya selepas selesai menjawab.</p>
+<p><strong>Hubungi kami</strong> dalam Tetapan <strong>hanya membuka aplikasi mel anda.</strong> Aplikasi tidak menghantar apa-apa bagi pihak anda; anda yang menentukan sama ada hendak menghantar. Jika anda menghantar e-mel, kandungannya (apa yang anda tulis dan alamat balasan anda) sampai kepada kami; kami hanya menggunakannya untuk menjawab pertanyaan anda dan memadamnya selepas kami membalas. Subjek diisi dahulu dengan nama aplikasi, versi dan jenis peranti (iOS atau Android).</p>
 
 <h2>9. Iklan, pembelian dan ulasan</h2>
 
@@ -82,28 +93,76 @@
 <li>Pada Android, satu baris makluman dihantar kepada pembangun ketika pembelian selesai (seksyen 7).</li>
 </ul>
 
-<p><strong>Permintaan ulasan</strong> — selepas aplikasi digunakan untuk seketika, sesekali akan muncul tetingkap yang meminta anda memberi penilaian. Tetingkap ini ialah <strong>tetingkap sistem yang dipaparkan oleh Apple atau Google</strong>, dan penilaian atau ulasan yang anda berikan dikendalikan oleh kedai. Tiada apa-apa yang dihantar kepada kami secara berasingan.</p>
+<p><strong>Permintaan ulasan</strong> — selepas anda menggunakan aplikasi seketika, sekali-sekala satu tetingkap yang meminta penilaian dipaparkan. Satu daripadanya ialah <strong>tetingkap sistem yang dipaparkan oleh Apple atau Google</strong>; yang satu lagi ialah permintaan yang dipaparkan aplikasi selepas anda menghantar isyarat, dan mengetuknya membuka halaman ulasan kedai. Penilaian atau ulasan yang anda tinggalkan dikendalikan oleh kedai, dan tiada apa-apa dihantar kepada kami secara berasingan. Hanya bila dan berapa kali tetingkap itu dipaparkan yang direkodkan pada peranti anda (seksyen 2).</p>
 
-<h2>10. Kanak-kanak</h2>
+<h2>10. Perkongsian, pemproses, pemindahan antarabangsa dan jualan</h2>
 
-<p>Aplikasi ini tidak mengumpul maklumat peribadi, jadi ia juga tidak mengumpul maklumat peribadi kanak-kanak secara berasingan.</p>
+<p>Kami tidak menyerahkan atau menjual maklumat kepada pihak ketiga. Pembayaran diproses terus oleh Apple dan Google mengikut dasar mereka sendiri.</p>
 
-<h2>11. Hak anda</h2>
+<p><strong>Pemproses</strong> — Aplikasi berjalan pada pelayan syarikat di bawah. Kami sendiri tidak menyerahkan sebarang data pengguna kepada mereka, tetapi apabila aplikasi menyambung, alamat IP dan masa akses anda direkodkan dalam log mereka, dan pelayan makluman pembelian menerima nilai-nilai dalam seksyen 7, maka kami menyenaraikan mereka sebagai pemproses. Mereka tidak menggunakan nilai-nilai ini di luar operasi perkhidmatan dan melindunginya mengikut terma dan dasar mereka sendiri.</p>
+<table>
+<tr><th>Pemproses (negara)</th><th>Tugas</th><th>Data</th><th>Tempoh</th></tr>
+<tr><td>Netlify, Inc. (AS)</td><td>Menyampaikan fail status aplikasi</td><td>Alamat IP, masa akses</td><td>Tempoh penyimpanan log penyedia</td></tr>
+<tr><td>Render Services, Inc. (AS)</td><td>Mengendalikan pelayan makluman pembelian (Android)</td><td>Nilai makluman pembelian dan log pelayan dalam seksyen 7</td><td>Tempoh penyimpanan log penyedia</td></tr>
+</table>
 
-<p>Rekod yang disimpan dalam peranti <strong>boleh dipadam terus dalam aplikasi</strong>, dan semuanya hilang apabila aplikasi dipadam. Kami tidak menyimpan sebarang maklumat tentang anda, jadi tiada apa-apa yang perlu anda minta kami paparkan, betulkan atau padam.</p>
+<p><strong>Pemindahan antarabangsa</strong> — Syarikat di atas mempunyai pelayan di luar negara, termasuk di AS. Apabila aplikasi dibuka, dan apabila pembelian selesai pada Android, data yang disenaraikan dihantar melalui internet (HTTPS yang disulitkan) dan disimpan untuk tempoh yang ditunjukkan di atas. Pemindahan ini bergantung pada Perkara 28-8(1)(3) Akta Perlindungan Maklumat Peribadi Korea (pengendalian dan penyimpanan yang diperlukan untuk melaksanakan perkhidmatan, didedahkan dalam dasar ini). Apabila anda tidak menggunakan aplikasi, tiada apa-apa dihantar. Butiran hubungan setiap syarikat ada dalam dasar privasinya.</p>
 
-<h2>12. Perubahan dasar</h2>
+<h2>11. Penyimpanan dan pemusnahan</h2>
 
-<p>Jika kandungan berubah, kami akan menyiarkannya di halaman ini bersama tarikh berkuat kuasa.</p>
+<p>Kami tidak menyimpan data pengguna, jadi tiada apa-apa yang boleh anda minta kami padamkan. Nilai pada peranti anda dipadam seperti diterangkan dalam seksyen 2, dan semuanya dipadam apabila anda memadam aplikasi. E-mel yang diterima melalui Hubungi kami disimpan hanya selama perlu untuk membalas, kemudian dipadam.</p>
+
+<p><strong>Cara kami memusnahkan data</strong> — Data dipadam tanpa lengah sebaik tujuannya tercapai. E-mel sokongan dipadam daripada peti mel selepas kami membalas, dan tong sampah dikosongkan supaya tidak dapat dipulihkan. Log pelayan makluman pembelian dipadam secara automatik apabila tempoh penyimpanan log Render tamat, dan token pembelian yang disimpan dalam memori pelayan hilang apabila pelayan dimulakan semula. Rekod isyarat yang anda hantar dipadam secara automatik daripada peranti anda 24 jam selepas perjalanannya tamat. Kami tidak menyimpan maklumat peribadi di atas kertas, dan tiada yang disimpan secara berasingan di bawah undang-undang lain; rekod pembelian disimpan oleh Apple dan Google mengikut undang-undang yang terpakai dan dasar mereka sendiri.</p>
+
+<h2>12. Langkah keselamatan</h2>
+
+<ul>
+<li><strong>Pentadbiran</strong> — Hanya seorang, pegawai perlindungan maklumat peribadi, yang boleh mengendalikan maklumat peribadi, dan kami hanya mengumpul apa yang diperlukan aplikasi untuk berfungsi.</li>
+<li><strong>Teknikal</strong> — Permintaan yang dihantar aplikasi bergerak melalui HTTPS yang disulitkan. Pelayan kami tidak mempunyai pangkalan data maklumat peribadi pengguna. Titik penerimaan makluman pembelian menolak permintaan tanpa kuncinya dan mengehadkan bilangan permintaan bagi setiap IP, dan lognya hanya menyimpan bahagian awal token pembelian dan dua bahagian pertama IP.</li>
+<li><strong>Fizikal</strong> — Kami tidak mempunyai bilik pelayan atau rekod kertas sendiri; pelayan berjalan di kemudahan pemproses dalam seksyen 10.</li>
+</ul>
+
+<h2>13. Kanak-kanak</h2>
+
+<p>Aplikasi ini tidak mengumpul maklumat peribadi, jadi ia juga tidak mengumpul maklumat peribadi kanak-kanak secara berasingan. Penjaga sah kanak-kanak di bawah umur 14 tahun boleh menggunakan hak dalam seksyen 14 bagi pihak kanak-kanak itu.</p>
+
+<h2>14. Hak anda</h2>
+
+<p>Log yang disimpan pada peranti anda <strong>boleh dipadam terus dalam aplikasi</strong>, dan memadam aplikasi membuang semuanya. Di bawah Akta Perlindungan Maklumat Peribadi Korea anda boleh meminta akses, pembetulan, pemadaman atau penggantungan pemprosesan, tetapi kami tidak menyimpan apa-apa maklumat tentang anda, jadi tiada apa-apa yang boleh anda minta daripada kami.</p>
+
+<p><strong>Cara menggunakan hak anda</strong> — E-mel kami di alamat dalam seksyen 16. Penjaga sah atau orang yang anda beri kuasa juga boleh meminta bagi pihak anda dengan melampirkan surat kuasa. Kami bertindak dalam tempoh 10 hari selepas menerima permintaan dan memberitahu hasilnya melalui e-mel; jika kami menolak atau menangguhkan, kami menjelaskan sebabnya dan cara membantah. Bagi e-mel sokongan yang anda hantar kepada kami, mintalah melalui e-mel dan kami akan segera menunjukkan, membetulkan atau memadamnya.</p>
+
+<p><strong>Kebolehpindahan data</strong> — Kami tidak menyimpan data pengguna, jadi tiada apa-apa untuk dipindahkan ke tempat lain.</p>
+
+<p><strong>Keputusan automatik</strong> — Kami tidak membuat keputusan yang menjejaskan anda dengan cara yang sepenuhnya automatik (Perkara 37-2 Akta Perlindungan Maklumat Peribadi Korea).</p>
+
+<h2>15. Perubahan</h2>
+
+<p>Jika dasar ini berubah, kami akan mengemas kini tarikh berkuat kuasa pada halaman ini. Dasar yang disemak berkuat kuasa pada hari ia disiarkan pada halaman ini.</p>
+
+<p>Tarikh berkuat kuasa sebelumnya: 28 September 2026. Versi terdahulu boleh dilihat dalam sejarah repositori awam yang menempatkan dasar ini (github.com/wingoblin/policy).</p>
+
+<h2>16. Pegawai perlindungan maklumat peribadi dan hubungan</h2>
+
+<p>Pembangun: Nemo Factory<br />Pegawai perlindungan maklumat peribadi: Nemo Factory<br />Permintaan akses dan aduan: diterima di contact@nemofactory.co.kr<br />Hubungi: contact@nemofactory.co.kr</p>
+
+<h2>17. Remedi (Republik Korea)</h2>
+
+<ul>
+<li>Pusat Laporan Pelanggaran Maklumat Peribadi (Personal Information Infringement Report Center) — privacy.kisa.or.kr / 118 (di Korea)</li>
+<li>Jawatankuasa Pengantaraan Pertikaian Maklumat Peribadi (Personal Information Dispute Mediation Committee) — kopico.go.kr / 1833-6972</li>
+<li>Bahagian Siasatan Siber Pejabat Pendakwa Raya Agung — spo.go.kr / 1301</li>
+<li>Biro Siber Agensi Polis Kebangsaan Korea — ecrm.police.go.kr / 182</li>
+</ul>
 
 <h2 data-gdpr="eea">Untuk pengguna di EEA, UK dan Switzerland</h2>
 <p>Bahagian ini terpakai jika anda berada di Kawasan Ekonomi Eropah, United Kingdom atau Switzerland. Ia menambah bahagian-bahagian di atas.</p>
 <ul>
 <li><strong>Siapa yang bertanggungjawab</strong> — Nemo Factory (Republik Korea) ialah pengawal data bagi sedikit data yang kami proses sendiri. Hubungi: <a href="mailto:contact@nemofactory.co.kr">contact@nemofactory.co.kr</a>. Republik Korea diliputi oleh keputusan kecukupan (adequacy decision) Suruhanjaya Eropah dan United Kingdom.</li>
-<li><strong>Apa yang kami proses dan atas dasar apa</strong> — data yang disimpan hanya dalam peranti anda tidak diproses oleh kami. Jika anda menghantar e-mel kepada kami, kami menggunakan mesej anda hanya untuk membalas anda (kepentingan sah kami, GDPR Perkara 6(1)(f)) dan menyimpannya hanya selama yang diterangkan di atas. Pembelian dikendalikan oleh Apple dan Google sebagai pengawal yang berasingan; apl menyemak pembelian anda dengan kedai untuk membuka apa yang anda beli (pelaksanaan kontrak, Perkara 6(1)(b)).</li>
+<li><strong>Apa yang kami proses dan atas dasar apa</strong> — data yang disimpan hanya dalam peranti anda tidak diproses oleh kami. Jika anda menghantar e-mel kepada kami, kami menggunakan mesej anda hanya untuk membalas anda (kepentingan sah kami, GDPR Perkara 6(1)(f)) dan menyimpannya hanya selama yang diterangkan di atas. Log akses (alamat IP) pada pelayan yang menempatkan fail status aplikasi dan makluman pembelian Android (seksyen 7) bergantung pada kepentingan sah kami untuk menjalankan aplikasi dengan selamat dan mengesahkan jualan (GDPR Perkara 6(1)(f)). Pembelian dikendalikan oleh Apple dan Google sebagai pengawal yang berasingan; apl menyemak pembelian anda dengan kedai untuk membuka apa yang anda beli (pelaksanaan kontrak, Perkara 6(1)(b)).</li>
 <li><strong>Hak anda</strong> — anda boleh meminta akses, pembetulan, pemadaman, sekatan pemprosesan dan kemudahalihan data, dan anda boleh membantah pemprosesan berdasarkan kepentingan sah kami. Hantar e-mel kepada kami dan kami akan membalas dalam tempoh sebulan. Oleh sebab kami hampir tidak menyimpan apa-apa yang mengenal pasti anda, kami mungkin tidak dapat mencari data yang dikaitkan dengan anda.</li>
 <li><strong>Tiada keputusan automatik</strong> — kami tidak membuat sebarang keputusan yang mempunyai kesan undang-undang atau kesan ketara yang serupa berdasarkan semata-mata pemprosesan automatik.</li>
 <li><strong>Kanak-kanak</strong> — apl tidak mengumpul sebarang data peribadi daripada kanak-kanak. Jika umur anda di bawah had umur yang memerlukan persetujuan ibu bapa untuk perkhidmatan dalam talian di negara anda (antara 13 hingga 16 tahun di EEA, 13 tahun di UK), minta kebenaran ibu bapa sebelum menghantar e-mel kepada kami. Jika kami mendapati kami menyimpan data kanak-kanak tanpa persetujuan sedemikian, kami akan memadamkannya.</li>
-<li><strong>Pemindahan data</strong> — Apple dan Google mungkin memindahkan data ke luar negara anda, termasuk ke Amerika Syarikat, di bawah perlindungan mereka sendiri seperti Rangka Kerja Privasi Data EU–AS (EU–US Data Privacy Framework) atau Klausa Kontrak Standard.</li>
+<li><strong>Pemindahan data</strong> — Apple, Google serta Netlify dan Render (seksyen 10) mungkin memindahkan data ke luar negara anda, termasuk ke Amerika Syarikat, di bawah perlindungan mereka sendiri seperti Rangka Kerja Privasi Data EU–AS (EU–US Data Privacy Framework) atau Klausa Kontrak Standard.</li>
 <li><strong>Aduan</strong> — anda boleh membuat aduan kepada pihak berkuasa perlindungan data di negara tempat anda tinggal atau bekerja.</li>
 </ul>

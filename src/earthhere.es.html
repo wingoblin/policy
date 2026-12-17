@@ -1,14 +1,25 @@
 <h1>Earth Here — Política de privacidad</h1>
 
-<p><strong>Fecha de entrada en vigor:</strong> 28 de septiembre de 2026<br /><strong>Contacto:</strong> contact@nemofactory.co.kr</p>
+<p><strong>Fecha de entrada en vigor:</strong> 17 de diciembre de 2026<br /><strong>Contacto:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>En una línea.</strong> Earth Here no tiene registro ni inicio de sesión, y no recibe datos personales como su nombre o sus datos de contacto. <strong>No hay ningún servidor que almacene su información.</strong> El registro de las señales que envía y los mensajes que escribe están únicamente en su dispositivo. La app solo envía dos solicitudes al exterior: el <strong>archivo de estado de la app</strong> y, en Android, en el momento en que se completa una compra, <strong>una línea de aviso de compra</strong> (apartado 7). Aparte de eso, los únicos lugares con los que se comunica la app son las <strong>tiendas de Apple y Google</strong> cuando usted compra algo (apartado 9).</p>
+
+<h2>De un vistazo</h2>
+<table>
+<tr><th>Datos</th><th>Finalidad</th><th>Cuándo y cómo</th><th>Conservación</th></tr>
+<tr><td>Correo de consulta (su dirección de correo y lo que escriba, más el nombre de la app, la versión y el tipo de dispositivo que ya vienen en el asunto)</td><td>Responderle</td><td>Solo cuando usted nos envía un correo (apartado 8)</td><td>Se elimina cuando le hemos respondido (apartado 11)</td></tr>
+<tr><td>Aviso de compra: nombre de la app, plataforma, tipo de compra, ID del producto, precio, token de compra de la tienda; en el registro del servidor, el comienzo del token de compra, el user agent de la app y las dos primeras partes de la dirección IP</td><td>Aviso de venta, evitar avisos duplicados, detectar solicitudes abusivas</td><td>Automáticamente cuando se completa una compra en Android (apartado 7)</td><td>Se elimina automáticamente al terminar el plazo de conservación del registro del servidor</td></tr>
+<tr><td>Dirección IP y hora de acceso (registros del servidor)</td><td>Entrega del archivo de estado de la app</td><td>Automáticamente al abrir la app (apartado 7)</td><td>Según la política del proveedor</td></tr>
+<tr><td>Ubicación aproximada, valores de la brújula y de la inclinación</td><td>Calcular la dirección a la que apunta y la posición de las estrellas</td><td>Solo en su dispositivo, cuando concede el permiso (apartados 3 y 4); nunca se nos envía</td><td>No se guarda (en el registro de una señal solo quedan dos números, acimut y altura)</td></tr>
+<tr><td>Registro de las señales enviadas (mensaje, destino, momento de envío, dirección), ajustes de la app, estado de compra, registros de solicitudes de valoración</td><td>Funciones de la app</td><td>Guardado solo en su dispositivo (apartado 2); nunca se nos envía</td><td>Los registros se eliminan automáticamente 24 horas después de terminar el viaje; todo se elimina al borrar la app</td></tr>
+</table>
+<p>Tratamos los correos de consulta para responder a su solicitud, y los avisos de compra y los registros de acceso porque son necesarios para prestar el servicio y las compras que usted solicita (Ley coreana de protección de datos personales, art. 15.1.4). Los valores de ubicación y de sensores se usan solo en su dispositivo y solo si usted concede el permiso; nunca se nos envían. No tratamos datos sensibles ni identificadores únicos como los números de documento de identidad.</p>
 
 <h2>1. Datos personales que recopilamos</h2>
 
 <p>Ninguno. No recopilamos su nombre, datos de contacto, correo electrónico, fecha de nacimiento ni ningún otro dato personal. La app no tiene cuentas, así que no existe ningún proceso de registro ni de inicio de sesión.</p>
 
-<p>Su información <strong>no se nos envía ni se acumula en ninguna parte.</strong> El aviso de compra de Android (apartado 7) tampoco lleva ningún valor que permita identificarle, y no se conserva una vez mostrado el aviso.</p>
+<p>Su información <strong>no se nos envía ni se acumula en ninguna parte.</strong> El aviso de compra de Android (apartado 7) tampoco lleva valores como su nombre, sus datos de contacto o identificadores del dispositivo, y no se guarda en ninguna base de datos. Algunos valores sí permanecen brevemente en el registro de acceso del servidor (apartado 7).</p>
 
 <h2>2. Lo que se guarda solo en su dispositivo</h2>
 
@@ -27,7 +38,7 @@
 
 <h2>3. Ubicación</h2>
 
-<p>La app usa su <strong>ubicación aproximada</strong> (a nivel de ciudad). No solicita la ubicación precisa y, en Android, el permiso de ubicación precisa se ha eliminado por completo del manifiesto.</p>
+<p>La app lee su ubicación solo con <strong>baja precisión</strong> (a nivel de ciudad). En Android, el permiso de ubicación precisa se ha eliminado por completo del manifiesto y, en iPhone, la app funciona igual si desactiva «Ubicación precisa» en la ventana de permiso de ubicación.</p>
 
 <p><strong>Por qué se necesita</strong> — aunque apunte en la misma dirección, las estrellas que hay en ese punto del cielo cambian según dónde esté usted. Para calcular a qué parte del cielo está apuntando hace falta la ubicación del observador.</p>
 
@@ -60,13 +71,13 @@
 
 <p><strong>Archivo de estado de la app</strong> (<code>beautiful-tulumba-77ca83.netlify.app</code>) — al abrir la app, se descarga un único archivo JSON público que indica la versión mínima compatible. La solicitud <strong>no lleva ningún valor</strong> (todo el mundo recibe el mismo archivo). No obstante, en los registros del servidor del proveedor de alojamiento de este archivo (Netlify) puede quedar su dirección IP.</p>
 
-<p><strong>Aviso de compra (solo Android)</strong> — en Android, en el momento en que se completa una compra, la app envía una única solicitud a nuestro servidor (<code>gwansang-server.onrender.com</code>, alojado en Render) para avisar al desarrollador de que «se ha vendido uno». Solo lleva <strong>el nombre de la app, la plataforma, el ID del producto, el importe y el número de pedido de la tienda</strong>; no lleva nombre, datos de contacto, identificadores del dispositivo ni mensajes. El servidor reenvía este contenido en una línea a la mensajería del desarrollador (Telegram), usa el número de pedido solo brevemente para evitar que el mismo aviso llegue dos veces y <strong>no lo guarda aparte.</strong> Si la solicitud falla, la compra no se ve afectada en absoluto. En iOS no se envía esta solicitud.</p>
+<p><strong>Aviso de compra (solo Android)</strong> — en Android, en el momento en que se completa una compra, la app envía una solicitud a nuestro servidor (<code>gwansang-server.onrender.com</code>, alojado en Render) para avisar al desarrollador de que «se ha vendido uno». Lleva únicamente <strong>el nombre de la app, la plataforma, el tipo de compra, el ID del producto, el precio y el token de compra de la tienda</strong>; ningún nombre, dato de contacto, identificador del dispositivo ni mensaje. El servidor reenvía solo el nombre de la app, el producto y el precio, en una línea, al mensajero del desarrollador (Telegram); el token de compra no se envía al mensajero. El token de compra se mantiene brevemente en la memoria del servidor para evitar enviar el mismo aviso dos veces y <strong>no se guarda en ninguna base de datos.</strong> Sin embargo, para detectar solicitudes abusivas, el registro de acceso del servidor conserva una línea con los primeros 24 caracteres del token de compra, el user agent de la app y las dos primeras partes de la dirección IP (p. ej. 1.2.x.x); se elimina automáticamente al terminar el plazo de conservación de registros de Render. Si la solicitud falla, su compra no se ve afectada en absoluto. En iOS no se envía esta solicitud.</p>
 
 <p>Estas dos son todas las solicitudes que se nos envían. Aparte de ellas, los únicos lugares con los que se comunica la app son las tiendas de Apple y Google, para compras y valoraciones (apartado 9).</p>
 
 <h2>8. Consultas e informes</h2>
 
-<p><strong>Contacto</strong>, en los ajustes, <strong>solo abre su app de correo.</strong> La app no envía nada en su nombre; usted decide si lo envía. Si nos envía un correo, nos llega lo que contiene (lo que escribió y su dirección de respuesta); lo usamos solo para responder a su consulta y lo borramos una vez respondida.</p>
+<p><strong>Contacto</strong> en Ajustes <strong>solo abre su app de correo.</strong> La app no envía nada en su nombre; usted decide si lo envía. Si envía un correo, su contenido (lo que escribió y su dirección de respuesta) nos llega; solo lo usamos para responder a su consulta y lo eliminamos cuando le hemos respondido. El asunto viene rellenado con el nombre de la app, la versión y el tipo de dispositivo (iOS o Android).</p>
 
 <h2>9. Anuncios, compras y valoraciones</h2>
 
@@ -82,28 +93,76 @@
 <li>En Android, en el momento en que se completa una compra, le llega al desarrollador un aviso de una línea (apartado 7).</li>
 </ul>
 
-<p><strong>Solicitudes de valoración</strong> — después de usar la app durante un tiempo, de vez en cuando aparece una ventana que le pide una valoración. Esa ventana es <strong>una ventana del sistema que muestran Apple o Google</strong>, y la valoración o reseña que deje la gestiona la tienda. No se nos envía nada aparte.</p>
+<p><strong>Solicitudes de valoración</strong> — después de que haya usado la app durante un tiempo, ocasionalmente se muestra una ventana que le pide una valoración. Una es <strong>una ventana del sistema que muestra Apple o Google</strong>; la otra es una petición que muestra la app después de que usted envía una señal, y al tocarla se abre la página de valoraciones de la tienda. La puntuación o la reseña que deje las gestiona la tienda y no se nos envía nada por separado. En su dispositivo solo se anota cuándo y cuántas veces se mostraron las ventanas (apartado 2).</p>
 
-<h2>10. Menores</h2>
+<h2>10. Compartición, encargados del tratamiento, transferencia internacional y venta</h2>
 
-<p>Esta app no recopila datos personales, así que tampoco recopila por separado datos personales de menores.</p>
+<p>No cedemos ni vendemos información a terceros. Los pagos los procesan directamente Apple y Google según sus propias políticas.</p>
 
-<h2>11. Sus derechos</h2>
+<p><strong>Encargados del tratamiento</strong> — La app funciona en los servidores de las empresas que figuran abajo. Nosotros no les entregamos datos de usuarios, pero cuando la app se conecta, su dirección IP y la hora de acceso quedan en sus registros, y el servidor de avisos de compra recibe los valores del apartado 7, por lo que las indicamos como encargados del tratamiento. No usan estos valores fuera del funcionamiento del servicio y los protegen según sus propias condiciones y políticas.</p>
+<table>
+<tr><th>Encargado (país)</th><th>Tarea</th><th>Datos</th><th>Plazo</th></tr>
+<tr><td>Netlify, Inc. (EE. UU.)</td><td>Entrega del archivo de estado de la app</td><td>Dirección IP, hora de acceso</td><td>Plazo de conservación de registros del proveedor</td></tr>
+<tr><td>Render Services, Inc. (EE. UU.)</td><td>Funcionamiento del servidor de avisos de compra (Android)</td><td>Los valores del aviso de compra y el registro del servidor del apartado 7</td><td>Plazo de conservación de registros del proveedor</td></tr>
+</table>
 
-<p>Los registros guardados en su dispositivo <strong>pueden borrarse directamente en la app</strong>, y al eliminar la app desaparecen todos. No conservamos ninguna información sobre usted, así que no hay nada que pueda pedirnos consultar, rectificar o suprimir.</p>
+<p><strong>Transferencia internacional</strong> — Las empresas anteriores tienen servidores en el extranjero, incluido EE. UU. Cuando se abre la app, y cuando se completa una compra en Android, los datos indicados se envían por internet (HTTPS cifrado) y se conservan durante los plazos señalados arriba. Estas transferencias se basan en el art. 28-8.1.3 de la Ley coreana de protección de datos personales (encargo y almacenamiento necesarios para prestar el servicio, divulgados en esta política). Cuando no usa la app, no se envía nada. Los datos de contacto de cada empresa figuran en su política de privacidad.</p>
 
-<h2>12. Cambios en la política</h2>
+<h2>11. Conservación y destrucción</h2>
 
-<p>Si el contenido cambia, lo publicaremos en esta página junto con su fecha de entrada en vigor.</p>
+<p>No conservamos datos de usuarios, así que no hay nada que pueda pedirnos eliminar. Los valores de su dispositivo se eliminan como se describe en el apartado 2, y todo se elimina al borrar la app. Los correos que recibimos a través de Contacto se conservan solo el tiempo necesario para responder y después se eliminan.</p>
+
+<p><strong>Cómo destruimos los datos</strong> — Los datos se eliminan sin demora una vez cumplida su finalidad. Los correos de consulta se eliminan del buzón cuando hemos respondido y se vacía la papelera para que no puedan recuperarse. El registro del servidor de avisos de compra se elimina automáticamente al terminar el plazo de conservación de registros de Render, y los tokens de compra mantenidos en la memoria del servidor desaparecen cuando el servidor se reinicia. El registro de una señal que usted envió se elimina automáticamente de su dispositivo 24 horas después de terminar su viaje. No conservamos datos personales en papel ni se guardan por separado en virtud de otras leyes; los registros de compra los conservan Apple y Google conforme a las leyes aplicables y a sus propias políticas.</p>
+
+<h2>12. Medidas de seguridad</h2>
+
+<ul>
+<li><strong>Administrativas</strong> — Solo una persona, el responsable de protección de datos, puede tratar datos personales, y recopilamos solo lo que la app necesita para funcionar.</li>
+<li><strong>Técnicas</strong> — Las solicitudes que envía la app viajan por HTTPS cifrado. Nuestros servidores no tienen ninguna base de datos con datos personales de los usuarios. El punto de recepción de avisos de compra rechaza las solicitudes sin su clave y limita el número de solicitudes por IP, y su registro conserva solo el comienzo del token de compra y las dos primeras partes de la IP.</li>
+<li><strong>Físicas</strong> — No tenemos sala de servidores ni documentos en papel propios; los servidores funcionan en las instalaciones de los encargados del apartado 10.</li>
+</ul>
+
+<h2>13. Menores</h2>
+
+<p>Esta app no recopila datos personales, por lo que tampoco recopila datos personales de menores. El representante legal de un menor de 14 años puede ejercer en su nombre los derechos del apartado 14.</p>
+
+<h2>14. Sus derechos</h2>
+
+<p>Los registros guardados en su dispositivo <strong>puede eliminarlos directamente en la app</strong>, y al borrar la app desaparecen todos. Conforme a la Ley coreana de protección de datos personales puede solicitar el acceso, la rectificación, la supresión o la suspensión del tratamiento, pero no conservamos ninguna información sobre usted, así que no hay nada que pueda pedirnos.</p>
+
+<p><strong>Cómo ejercer sus derechos</strong> — Escríbanos al correo del apartado 16. Un representante legal o una persona que usted autorice también puede solicitarlo en su nombre adjuntando una carta de autorización. Actuamos en un plazo de 10 días desde la recepción de la solicitud y le comunicamos el resultado por correo; si la rechazamos o la aplazamos, le explicamos el motivo y cómo presentar una objeción. Para un correo de consulta que nos envió, solicítelo por correo y lo mostraremos, rectificaremos o eliminaremos de inmediato.</p>
+
+<p><strong>Portabilidad de los datos</strong> — No conservamos datos de usuarios, así que no hay nada que trasladar a otro lugar.</p>
+
+<p><strong>Decisiones automatizadas</strong> — No tomamos ninguna decisión que le afecte por medios totalmente automatizados (art. 37-2 de la Ley coreana de protección de datos personales).</p>
+
+<h2>15. Cambios en la política</h2>
+
+<p>Si esta política cambia, actualizaremos la fecha de entrada en vigor en esta página. La política modificada entra en vigor el día en que se publica en esta página.</p>
+
+<p>Fecha de entrada en vigor anterior: 28 de septiembre de 2026. Las versiones anteriores pueden consultarse en el historial del repositorio público que aloja esta política (github.com/wingoblin/policy).</p>
+
+<h2>16. Responsable de protección de datos y contacto</h2>
+
+<p>Desarrollador: Nemo Factory<br />Responsable de protección de datos: Nemo Factory<br />Solicitudes de acceso y reclamaciones: se reciben en contact@nemofactory.co.kr<br />Contacto: contact@nemofactory.co.kr</p>
+
+<h2>17. Vías de recurso (República de Corea)</h2>
+
+<ul>
+<li>Centro de denuncias por infracciones de datos personales (Personal Information Infringement Report Center) — privacy.kisa.or.kr / 118 (en Corea)</li>
+<li>Comité de mediación de conflictos sobre datos personales (Personal Information Dispute Mediation Committee) — kopico.go.kr / 1833-6972</li>
+<li>División de Ciberinvestigación de la Fiscalía Suprema — spo.go.kr / 1301</li>
+<li>Oficina de Ciberseguridad de la Policía Nacional de Corea — ecrm.police.go.kr / 182</li>
+</ul>
 
 <h2 data-gdpr="eea">Para usuarios del EEE, el Reino Unido y Suiza</h2>
 <p>Esta sección se aplica si te encuentras en el Espacio Económico Europeo, el Reino Unido o Suiza, y complementa las secciones anteriores.</p>
 <ul>
 <li><strong>Responsable</strong> — Nemo Factory (República de Corea) es el responsable del tratamiento de lo poco que tratamos nosotros mismos. Contacto: <a href="mailto:contact@nemofactory.co.kr">contact@nemofactory.co.kr</a>. La República de Corea cuenta con decisiones de adecuación de la Comisión Europea y del Reino Unido.</li>
-<li><strong>Qué tratamos y con qué base</strong> — No tratamos los datos que se guardan solo en tu dispositivo. Si nos escribes un correo, usamos tu mensaje solo para responderte (nuestro interés legítimo, art. 6.1.f) RGPD) y lo conservamos solo durante el plazo indicado arriba. Las compras las gestionan Apple y Google como responsables independientes; la app comprueba tu compra con la tienda para desbloquear lo que compraste (ejecución de un contrato, art. 6.1.b) RGPD).</li>
+<li><strong>Qué tratamos y con qué base</strong> — No tratamos los datos que se guardan solo en tu dispositivo. Si nos escribes un correo, usamos tu mensaje solo para responderte (nuestro interés legítimo, art. 6.1.f) RGPD) y lo conservamos solo durante el plazo indicado arriba. Los registros de acceso (dirección IP) del servidor que aloja el archivo de estado de la app y el aviso de compra de Android (apartado 7) se basan en nuestro interés legítimo en hacer funcionar la app de forma segura y confirmar las ventas (art. 6.1.f) RGPD). Las compras las gestionan Apple y Google como responsables independientes; la app comprueba tu compra con la tienda para desbloquear lo que compraste (ejecución de un contrato, art. 6.1.b) RGPD).</li>
 <li><strong>Tus derechos</strong> — Puedes solicitar el acceso, la rectificación, la supresión, la limitación del tratamiento y la portabilidad de los datos, y oponerte al tratamiento basado en nuestro interés legítimo. Escríbenos un correo y te responderemos en el plazo de un mes. Como no guardamos casi nada que te identifique, es posible que no encontremos datos vinculados a ti.</li>
 <li><strong>Sin decisiones automatizadas</strong> — No tomamos decisiones basadas únicamente en el tratamiento automatizado que produzcan efectos jurídicos o te afecten significativamente de modo similar.</li>
 <li><strong>Menores</strong> — La app no recopila datos personales de menores. Si tienes menos de la edad por debajo de la cual tu país exige el consentimiento de tus padres para los servicios en línea (entre 13 y 16 años en el EEE, 13 en el Reino Unido), pide permiso a tus padres antes de escribirnos un correo. Si sabemos que tenemos datos de un menor sin dicho consentimiento, los eliminamos.</li>
-<li><strong>Transferencias</strong> — Apple y Google pueden transferir datos fuera de tu país, incluso a Estados Unidos, con sus propias garantías, como el Marco de Privacidad de Datos UE-EE. UU. (EU–US Data Privacy Framework) o las cláusulas contractuales tipo.</li>
+<li><strong>Transferencias</strong> — Apple, Google, Netlify y Render (apartado 10) pueden transferir datos fuera de tu país, incluso a Estados Unidos, con sus propias garantías, como el Marco de Privacidad de Datos UE-EE. UU. (EU–US Data Privacy Framework) o las cláusulas contractuales tipo.</li>
 <li><strong>Reclamaciones</strong> — Puedes presentar una reclamación ante la autoridad de protección de datos del país donde vives o trabajas.</li>
 </ul>
