@@ -1,8 +1,18 @@
 <h1>Patakaran sa Privacy ng ArtStory</h1>
 
-<p><strong>Petsa ng bisa:</strong> Nobyembre 18, 2026<br /><strong>Makipag-ugnayan:</strong> contact@nemofactory.co.kr</p>
+<p><strong>Petsa ng bisa:</strong> Disyembre 17, 2026<br /><strong>Makipag-ugnayan:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>Sa madaling salita</strong><br />Walang sign-up at walang login ang ArtStory (dating Weather Museum), at hindi kami nangongolekta ng personal na impormasyon gaya ng pangalan o contact details mo. Hindi ina-access ng app ang lokasyon, mga larawan o mga contact mo. May ads para sa mga user na walang subscription; ipinapaliwanag sa seksyon 4 kung ano ang binabasa ng ad network. Walang analytics tool.</p>
+
+<h2>Sa isang tingin</h2>
+<table>
+<tr><th>Data</th><th>Layunin</th><th>Kailan at paano</th><th>Itinatago</th></tr>
+<tr><td>Support email (ang email address mo at ang isinulat mo)</td><td>Pagsagot sa iyo</td><td>Kapag nagpadala ka lang ng email sa amin</td><td>Binubura kapag nasagot na namin (seksyon 8)</td></tr>
+<tr><td>Advertising identifier, impormasyon ng device, tantiyang rehiyon mula sa IP, mga ad na nakita o na-tap (sa Android, pati impormasyon ng mga naka-install na app)</td><td>Pagpapakita ng ads, pagsukat sa mga ito, pag-iwas sa ad fraud</td><td>Direktang binabasa ng ad network mula sa device ng mga user na walang subscription (seksyon 4)</td><td>Ayon sa patakaran ng bawat ad network</td></tr>
+<tr><td>Abiso ng pagbili: product ID, presyo, order number ng store; sa server log, ang simula ng order number, ang user agent ng app at ang unang dalawang bahagi ng IP address</td><td>Abiso ng benta, pag-alis ng dobleng abiso, pagtukoy sa mapang-abusong request</td><td>Awtomatiko kapag natapos ang pagbili sa Android (seksyon 5)</td><td>Awtomatikong binubura kapag natapos ang retention period ng server log</td></tr>
+<tr><td>IP address at oras ng pag-access (server logs)</td><td>Paghahatid ng mga file ng painting at update</td><td>Awtomatiko kapag nagda-download ng mga file ang app (seksyon 5)</td><td>Ayon sa patakaran ng bawat provider</td></tr>
+</table>
+<p>Pinoproseso namin ang support email para sagutin ang hiling mo, at ang mga abiso ng pagbili at access log dahil kailangan ang mga ito para maibigay ang serbisyo at ang mga pagbiling hiniling mo (Korean Personal Information Protection Act, Article 15(1)(4)). Ginagamit lang ang advertising identifier para sa personalized ads kung papayagan mo ang tracking (iPhone) o tatanggapin mo ang personalized ads (Europe). Hindi kami nagpoproseso ng sensitibong data o natatanging identifier gaya ng national ID number.</p>
 
 <h2>1. Personal na impormasyong kinokolekta namin</h2>
 <p>Wala. Walang personal na impormasyon — pangalan, contact details, email, larawan o anupaman — ang nakakarating sa amin. Walang account, kaya walang sign-up o login.</p>
@@ -39,19 +49,19 @@
 <h2>5. Bawat request na ipinapadala ng app palabas — lahat</h2>
 <ul>
 <li><strong>Mga painting at story (Cloudflare)</strong> — Dina-download ng app ang listahan ng mga painting at story, mga salin para sa wikang pinili mo, at mga image file mula sa art host namin (museum-art.art-cdn.workers.dev, mga static file ng Cloudflare). Pag-download lang ito; walang data mo na ipinapadala. Isang request sa parehong host ang nagtatanong lang ng kasalukuyang oras, para maibigay ang mga subscription coin sa tamang petsa.</li>
-<li><strong>Pag-check ng bersyon</strong> — Pagbukas ng app, binabasa nito ang isang maliit na file na nagsasabi kung puwedeng magpatuloy ang kasalukuyang bersyon, at ang mga ad setting (ginagamit para patayin ang ads kapag may emergency). Nagbabasa lang ito; walang data mo na ipinapadala.</li>
+<li><strong>Pag-check ng bersyon (Netlify)</strong> — Pagbukas ng app, binabasa nito ang isang maliit na file na nagsasabi kung puwedeng magpatuloy ang kasalukuyang bersyon, at ang mga ad setting (ginagamit para patayin ang ads kapag may emergency). Nagbabasa lang ito; walang data mo na ipinapadala.</li>
 <li><strong>Pag-check ng update ng app (Expo)</strong> — Pagbukas ng app, tinatanong nito ang update server ng Expo kung may bagong screen update. Walang kasamang personal na impormasyon.</li>
 <li><strong>Mga ad request</strong> — Kumokonekta sa ad network ang mga user na walang subscription para makatanggap ng ads (seksyon 4). Pagkatapos mong mag-subscribe, hindi na kumokonekta ang app sa ad network.</li>
 <li><strong>Mga bayad sa store</strong> — Nakikipag-ugnayan ang app sa App Store o Google Play sa device mo para ipakita ang mga presyo, bumili at i-check ang subscription mo.</li>
-<li><strong>Abiso ng pagbili (Android lang)</strong> — Kapag natapos ang isang pagbili sa Android, nagpapadala ang app ng isang request sa server namin (gwansang-server.onrender.com, naka-host sa Render) para sabihin sa developer na "may isang nabenta". Naglalaman lang ito ng pangalan ng app, platform, product ID, presyo at order number ng store — hindi kailanman ang pangalan, contact details o device identifier mo. Ipinapasa ito ng server bilang isang linya sa messenger ng developer (Telegram) at saglit lang ginagamit ang order number para maiwasan ang dobleng abiso, nang hindi ito iniimbak. Hindi kailanman ipinapadala ng iPhone ang request na ito.</li>
+<li><strong>Abiso ng pagbili (Android lang)</strong> — Kapag natapos ang isang pagbili sa Android, nagpapadala ang app ng isang request sa server namin (gwansang-server.onrender.com, naka-host sa Render) para sabihin sa developer na "may isang nabenta". Naglalaman lang ito ng pangalan ng app, platform, uri ng pagbili, product ID, presyo at order number ng store — hindi kailanman ang pangalan, contact details o device identifier mo. Ang pangalan lang ng app, produkto at presyo ang ipinapasa ng server bilang isang linya sa messenger ng developer (Telegram); hindi ipinapadala sa messenger ang order number. Saglit lang itinatago ang order number sa memory ng server para maiwasan ang dobleng abiso at hindi ito iniimbak sa anumang database. Gayunpaman, para matukoy ang mapang-abusong request, nagtatago ang access log ng server ng isang linya na may unang 24 na character ng order number, ang user agent ng app at ang unang dalawang bahagi ng IP address (hal. 1.2.x.x); awtomatiko itong binubura kapag natapos ang log retention period ng Render. Hindi kailanman ipinapadala ng iPhone ang request na ito.</li>
 </ul>
 <p>Puwedeng mag-log ng IP address at oras ng access mo ang mga server na naaabot ng mga request na ito; hinahawakan ng bawat provider ang mga log na iyon ayon sa sarili nitong patakaran. Ang pag-share ng painting ay nag-aabot lang ng larawan at link ng app sa share sheet ng device mo kapag tinap mo ang Share; wala nang iba pang ipinapadala ang app.</p>
 
 <h2>6. Ang nakaimbak lang sa device mo</h2>
-<p>Ang na-download na listahan ng mga painting at mga image file, ang coin ledger mo (mga biniling coin, subscription coin, mga binuksang story), antas ng subscription, mga favorite, mga libreng nabasa, mga posisyon kung saan ka huminto, napiling wika, laki ng caption, mga setting ng music at notification, at ang Painting of the Day para sa home screen widget. Nananatili ang mga ito sa device mo at nabubura kapag binura mo ang app. Wala sa mga ito ang makakakilala sa iyo.</p>
+<p>Ang na-download na listahan ng mga painting at mga image file, ang coin ledger mo (mga biniling coin, subscription coin, mga binuksang story), antas ng subscription, mga favorite, mga libreng nabasa, mga posisyon kung saan ka huminto, napiling wika, laki ng caption, mga setting ng music at notification, ang Painting of the Day para sa home screen widget, ang huling oras ng server na natanggap (para dumating sa tamang petsa ang mga subscription coin), tala kung kailan ka namin hiniling na i-rate ang app (petsa ng unang pagbukas, bilang ng paghiling, huling beses), tala ng mga ad tap na itinatago para maiwasan ang ad fraud, at kopya ng na-download na ad settings. Nananatili ang mga ito sa device mo at nabubura kapag binura mo ang app. Wala sa mga ito ang makakakilala sa iyo.</p>
 <p>Sa EEA, UK at Switzerland, nakaimbak din sa device mo kung pumayag ka o tumanggi sa personalized ads (seksyon 4).</p>
 
-<h2>7. Pagbibigay sa third party, paglilipat sa ibang bansa, pagbebenta</h2>
+<h2>7. Pagbibigay sa third party, mga processor, paglilipat sa ibang bansa, pagbebenta</h2>
 <p>Hindi kami nagbabahagi o nagbebenta ng anumang impormasyon sa mga third party. Pinoproseso ng Apple at Google ang mga bayad ayon sa sarili nilang patakaran. Gayunman, ang mga value na direktang binabasa ng ad network mula sa device mo (seksyon 4) ay inililipat sa mga server ng provider na iyon sa ibang bansa.</p>
 <table>
 <tr><th>Tatanggap</th><th>Data</th><th>Layunin</th></tr>
@@ -60,26 +70,48 @@
 <tr><td>Meta Platforms, Inc. (Meta Audience Network)</td><td>Advertising identifier, device/OS/bersyon ng app, tinatayang bansa at wika, mga interaksyon sa ads</td><td>Pagpapakita ng ads at pagsukat ng performance nito</td></tr>
 </table>
 <p>Kung gusto mo, patayin ang tracking para hindi maibahagi ang advertising identifier.</p>
+<p><strong>Mga processor</strong> — Tumatakbo ang app sa mga server ng mga kumpanyang nasa ibaba. Kami mismo ay hindi nagbibigay sa kanila ng anumang data ng user, ngunit kapag kumonekta ang app, naitatala sa kanilang mga log ang IP address at oras ng pag-access mo, at natatanggap ng server ng abiso ng pagbili ang mga value sa seksyon 5, kaya inililista namin sila bilang mga processor. Hindi nila ginagamit ang mga value na ito sa labas ng pagpapatakbo ng serbisyo at pinoprotektahan nila ang mga ito ayon sa sarili nilang mga tuntunin at patakaran.</p>
+<table>
+<tr><th>Processor (bansa)</th><th>Gawain</th><th>Data</th><th>Panahon</th></tr>
+<tr><td>Cloudflare, Inc. (USA)</td><td>Paghahatid ng mga file ng painting at story, pagsagot sa oras ng server</td><td>IP address, oras ng pag-access</td><td>Retention period ng log ng provider</td></tr>
+<tr><td>Netlify, Inc. (USA)</td><td>Paghahatid ng file ng pag-check ng bersyon</td><td>IP address, oras ng pag-access</td><td>Retention period ng log ng provider</td></tr>
+<tr><td>650 Industries, Inc. (Expo, USA)</td><td>Paghahatid ng mga update ng app</td><td>IP address, oras ng pag-access, bersyon ng app, uri ng device</td><td>Retention period ng log ng provider</td></tr>
+<tr><td>Render Services, Inc. (USA)</td><td>Pagpapatakbo ng server ng abiso ng pagbili (Android)</td><td>Ang mga value ng abiso ng pagbili at ang server log sa seksyon 5</td><td>Retention period ng log ng provider</td></tr>
+</table>
+<p><strong>Paglilipat sa ibang bansa</strong> — May mga server sa ibang bansa, kabilang ang USA, ang mga kumpanya sa itaas at ang mga ad network sa seksyon 4. Habang ginagamit mo ang app, ipinapadala ang mga nakalistang data sa internet (naka-encrypt na HTTPS) ayon sa pangangailangan at itinatago sa mga panahong nakasaad sa itaas. Nakabatay ang mga paglilipat na ito sa Article 28-8(1)(3) ng Korean Personal Information Protection Act (outsourcing at pag-iimbak na kailangan para maisagawa ang serbisyo, isinasapubliko sa patakarang ito); ginagamit lang ang advertising identifier para sa personalized ads kapag pinayagan mo ang tracking o pumayag ka. Kung ayaw mo nito, patayin ang tracking o burahin ang advertising ID mo; kapag hindi mo ginagamit ang app, walang ipinapadala. Kung walang download, gayunman, hindi mo makikita ang mga bagong painting. Nasa privacy policy ng bawat kumpanya ang contact details nito.</p>
 
 <h2>8. Pagtatago at pagbura</h2>
 <p>Wala kaming itinatagong data ng user, kaya walang mahihiling na burahin. Ang mga value na binasa ng ad network ay itinatago at binubura ayon sa patakaran ng provider na iyon. Nabubura ang data sa device mo kapag binura mo ang app. Ang mga email na natatanggap namin ay itinatago lang hangga't kailangan para sumagot, at pagkatapos ay binubura.</p>
+<p><strong>Paano namin sinisira ang data</strong> — Agad na binubura ang data kapag natupad na ang layunin nito. Binubura sa mailbox ang mga support email kapag nasagot na namin ang mga ito, at pinapalaya ang trash para hindi na mabawi. Awtomatikong binubura ang server log ng abiso ng pagbili kapag natapos ang log retention period ng Render, at nawawala ang mga order number na nasa memory ng server kapag nag-restart ang server. Nabubura ang data sa device mo kapag binura mo ang app. Wala kaming itinatagong personal na impormasyon sa papel, at walang hiwalay na itinatago ayon sa ibang batas; ang mga tala ng pagbili ay itinatago ng Apple at Google ayon sa mga naaangkop na batas at sarili nilang patakaran.</p>
 
-<h2>9. Mga batang wala pang 14 taong gulang</h2>
-<p>Hindi kami sadyang nangongolekta ng personal na impormasyon mula sa mga bata. Kapag naka-off ang tracking, hindi ginagamit ang advertising identifier para sa personalized ads.</p>
+<h2>9. Mga hakbang sa seguridad</h2>
+<ul>
+<li><strong>Administratibo</strong> — Isang tao lang, ang privacy officer, ang puwedeng humawak ng personal na impormasyon, at ang kinokolekta lang namin ay ang kailangan ng app para gumana.</li>
+<li><strong>Teknikal</strong> — Dumadaan sa naka-encrypt na HTTPS ang bawat request ng app. Walang database ng personal na impormasyon ng mga user ang mga server namin. Tinatanggihan ng endpoint ng abiso ng pagbili ang mga request na walang susi nito at nililimitahan ang bilang ng request kada IP, at ang simula lang ng order number at ang unang dalawang bahagi ng IP address ang itinatago ng log nito.</li>
+<li><strong>Pisikal</strong> — Wala kaming sariling server room o papel na talaan; tumatakbo ang mga server sa mga pasilidad ng mga processor sa seksyon 7.</li>
+</ul>
 
-<h2>10. Pinagmulan ng mga painting at larawan</h2>
+<h2>10. Mga batang wala pang 14 taong gulang</h2>
+<p>Hindi kami sadyang nangongolekta ng personal na impormasyon mula sa mga bata. Kapag naka-off ang tracking, hindi ginagamit ang advertising identifier para sa personalized ads. Ang legal na tagapag-alaga ng batang wala pang 14 taong gulang ay puwedeng gumamit ng mga karapatan sa seksyon 12 para sa bata.</p>
+
+<h2>11. Pinagmulan ng mga painting at larawan</h2>
 <p>Ang mga painting sa app ay mga obrang paso na ang copyright (public domain), sa mga bersyong inilathala sa Wikimedia Commons. Ang mga larawan ng lugar sa mga museum tour ay may malayang lisensya (CC BY at katulad nito), at nakalagay sa screen ang credits.</p>
 
-<h2>11. Ang iyong mga karapatan</h2>
+<h2>12. Ang iyong mga karapatan</h2>
 <p>Ayon sa mga naaangkop na batas sa privacy, puwede mong hilingin ang pag-access, pagtama, pagbura o pagpapahinto ng pagproseso ng personal na impormasyon mo. Dahil wala kaming hawak na personal na impormasyon, walang mahihiling, at puwede mong burahin ang data sa device mo anumang oras sa pamamagitan ng pagbura ng app.</p>
+<p><strong>Paano gamitin ang mga karapatan mo</strong> — Mag-email sa amin sa address sa seksyon 14. Puwede ring humiling para sa iyo ang legal na tagapag-alaga o ang taong pinahintulutan mo sa pamamagitan ng pagsama ng sulat ng awtorisasyon. Kumikilos kami sa loob ng 10 araw mula nang matanggap ang hiling at ipinaaalam namin ang resulta sa pamamagitan ng email; kung tatanggihan o ipagpapaliban namin, ipinapaliwanag namin ang dahilan at kung paano tumutol. Para sa support email na ipinadala mo sa amin, hilingin ito sa pamamagitan ng email at ipapakita, itatama o buburahin namin ito agad.</p>
+<p><strong>Pag-opt out sa advertising identifier</strong> — iPhone: Settings → Privacy &amp; Security → Tracking, pagkatapos ay patayin ang app na ito (o "Allow Apps to Request to Track"). Puwede mo ring patayin ang Personalized Ads sa Settings → Privacy &amp; Security → Apple Advertising. Android: Settings → Privacy (o Google) → Ads → Delete advertising ID. Sa EEA, UK at Switzerland, puwede mo rin itong baguhin sa Settings → Personalized ads sa loob ng app. Hindi kumokonekta sa mga ad network ang app ng mga subscriber.</p>
+<p><strong>Data portability</strong> — Wala kaming itinatagong data ng user, kaya walang maililipat sa ibang lugar.</p>
+<p><strong>Mga awtomatikong desisyon</strong> — Hindi kami gumagawa ng mga desisyong nakakaapekto sa iyo sa pamamagitan ng ganap na awtomatikong paraan (Article 37-2 ng Korean Personal Information Protection Act). Ang ad na ipinapakita ng isang ad network ay ayon sa patakaran ng network na iyon.</p>
 
-<h2>12. Mga pagbabago sa patakarang ito</h2>
+<h2>13. Mga pagbabago sa patakarang ito</h2>
 <p>Kapag nagbago ang patakarang ito, ia-update namin ang petsa ng bisa sa pahinang ito. Magkakabisa ang binagong patakaran sa araw na nai-post ito rito.</p>
+<p>Nakaraang petsa ng bisa: Nobyembre 18, 2026. Makikita ang mga naunang bersyon sa history ng pampublikong repository na nagho-host ng patakarang ito (github.com/wingoblin/policy).</p>
 
-<h2>13. Privacy officer at pakikipag-ugnayan</h2>
-<p>Developer: Nemo Factory<br />Privacy officer: ang developer mismo ng app<br />Makipag-ugnayan: contact@nemofactory.co.kr</p>
+<h2>14. Privacy officer at pakikipag-ugnayan</h2>
+<p>Developer: Nemo Factory<br />Privacy officer: Nemo Factory<br />Mga hiling na access at reklamo: walang hiwalay na departamento; direktang tinatanggap at inaasikaso ng privacy officer ang mga ito sa email sa ibaba<br />Makipag-ugnayan: contact@nemofactory.co.kr</p>
 
-<h2>14. Mga remedyo</h2>
+<h2>15. Mga remedyo</h2>
 <p>Kung kailangan mo ng payo o gusto mong mag-ulat ng paglabag sa privacy, puwede kang makipag-ugnayan sa mga sumusunod na ahensya sa Korea.</p>
 <ul>
 <li>Personal Information Infringement Report Center (KISA) — privacy.kisa.or.kr / 118</li>

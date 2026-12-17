@@ -1,8 +1,18 @@
 <h1>Política de privacidad de ArtStory</h1>
 
-<p><strong>Vigente desde:</strong> 18 de noviembre de 2026<br /><strong>Contacto:</strong> contact@nemofactory.co.kr</p>
+<p><strong>Vigente desde:</strong> 17 de diciembre de 2026<br /><strong>Contacto:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>En resumen</strong><br />ArtStory (antes Weather Museum) no tiene registro ni inicio de sesión, y no recopilamos información personal como tu nombre o tus datos de contacto. La app no accede a tu ubicación, tus fotos ni tus contactos. Los usuarios sin suscripción ven anuncios; la sección 4 explica lo que lee la red publicitaria. No hay herramientas de análisis.</p>
+
+<h2>De un vistazo</h2>
+<table>
+<tr><th>Datos</th><th>Finalidad</th><th>Cuándo y cómo</th><th>Conservación</th></tr>
+<tr><td>Correo de soporte (tu dirección de correo y lo que escribes)</td><td>Responderte</td><td>Solo cuando nos envías un correo</td><td>Se elimina una vez que respondemos (sección 8)</td></tr>
+<tr><td>Identificador publicitario, información del dispositivo, región aproximada deducida de la IP, anuncios vistos o tocados (en Android, también información de las apps instaladas)</td><td>Mostrar anuncios, medirlos y evitar el fraude publicitario</td><td>La red publicitaria lo lee directamente del dispositivo de los usuarios sin suscripción (sección 4)</td><td>Según la política de cada red publicitaria</td></tr>
+<tr><td>Aviso de compra: ID del producto, precio, número de pedido de la tienda; en el registro del servidor, el inicio del número de pedido, el user agent de la app y las dos primeras partes de la dirección IP</td><td>Aviso de venta, eliminar avisos duplicados, detectar solicitudes abusivas</td><td>Automáticamente cuando se completa una compra en Android (sección 5)</td><td>Se elimina automáticamente cuando termina el plazo de conservación del registro del servidor</td></tr>
+<tr><td>Dirección IP y hora de acceso (registros del servidor)</td><td>Entregar los archivos de pinturas y de actualización</td><td>Automáticamente cuando la app descarga archivos (sección 5)</td><td>Según la política de cada proveedor</td></tr>
+</table>
+<p>Tratamos los correos de soporte para responder a tu solicitud, y los avisos de compra y los registros de acceso porque son necesarios para prestar el servicio y las compras que has pedido (Ley coreana de Protección de la Información Personal, art. 15, apartado 1, punto 4). El identificador publicitario se usa para anuncios personalizados solo si permites el rastreo (iPhone) o aceptas los anuncios personalizados (Europa). No tratamos datos sensibles ni identificadores únicos como los números de documento nacional.</p>
 
 <h2>1. Información personal que recopilamos</h2>
 <p>Ninguna. Ningún dato personal —nombre, datos de contacto, correo electrónico, fotos ni nada más— llega a nosotros. No hay cuentas, así que no hay registro ni inicio de sesión.</p>
@@ -39,19 +49,19 @@
 <h2>5. Todas las solicitudes que envía la app</h2>
 <ul>
 <li><strong>Pinturas y relatos (Cloudflare)</strong> — La app descarga la lista de pinturas y relatos, las traducciones del idioma que elegiste y los archivos de imagen desde nuestro servidor de arte (museum-art.art-cdn.workers.dev, archivos estáticos de Cloudflare). Son solo descargas; no se envía ninguno de tus datos. Una solicitud al mismo servidor pide solo la hora actual, para que las monedas de la suscripción se entreguen en la fecha correcta.</li>
-<li><strong>Verificación de versión</strong> — Al iniciarse, la app lee un pequeño archivo que indica si la versión actual puede seguir funcionando y la configuración de anuncios (usada para desactivar los anuncios en caso de emergencia). Solo lee; no se envía ninguno de tus datos.</li>
+<li><strong>Verificación de versión (Netlify)</strong> — Al iniciarse, la app lee un pequeño archivo que indica si la versión actual puede seguir funcionando y la configuración de anuncios (usada para desactivar los anuncios en caso de emergencia). Solo lee; no se envía ninguno de tus datos.</li>
 <li><strong>Verificación de actualizaciones de la app (Expo)</strong> — Al iniciarse, la app pregunta al servidor de actualizaciones de Expo si hay una nueva actualización de pantallas. No incluye información personal.</li>
 <li><strong>Solicitudes de anuncios</strong> — Los usuarios sin suscripción se conectan a la red publicitaria para recibir anuncios (sección 4). Después de suscribirte, la app ya no se conecta a la red publicitaria.</li>
 <li><strong>Pagos en la tienda</strong> — La app se comunica con App Store o Google Play en tu dispositivo para mostrar precios, realizar compras y verificar tu suscripción.</li>
-<li><strong>Aviso de compra (solo Android)</strong> — Cuando se completa una compra en Android, la app envía una solicitud a nuestro servidor (gwansang-server.onrender.com, alojado en Render) para avisar al desarrollador de que «se vendió uno». Contiene solo el nombre de la app, la plataforma, el ID del producto, el precio y el número de pedido de la tienda; nunca tu nombre, tus datos de contacto ni identificadores del dispositivo. El servidor lo reenvía como una sola línea a la mensajería del desarrollador (Telegram) y usa el número de pedido solo brevemente para evitar avisos duplicados, sin guardarlo. iPhone nunca envía esta solicitud.</li>
+<li><strong>Aviso de compra (solo Android)</strong> — Cuando se completa una compra en Android, la app envía una solicitud a nuestro servidor (gwansang-server.onrender.com, alojado en Render) para avisar al desarrollador de que «se vendió uno». Contiene solo el nombre de la app, la plataforma, el tipo de compra, el ID del producto, el precio y el número de pedido de la tienda; nunca tu nombre, tus datos de contacto ni identificadores del dispositivo. El servidor reenvía solo el nombre de la app, el producto y el precio, como una sola línea, a la mensajería del desarrollador (Telegram); el número de pedido no se envía a la mensajería. El número de pedido se mantiene brevemente en la memoria del servidor para evitar avisos duplicados y no se guarda en ninguna base de datos. Sin embargo, para detectar solicitudes abusivas, el registro de acceso del servidor conserva una línea con los primeros 24 caracteres del número de pedido, el user agent de la app y las dos primeras partes de la dirección IP (por ejemplo, 1.2.x.x); se elimina automáticamente cuando termina el plazo de conservación de registros de Render. iPhone nunca envía esta solicitud.</li>
 </ul>
 <p>Los servidores a los que llegan estas solicitudes pueden registrar tu dirección IP y la hora de acceso; cada proveedor trata esos registros según su propia política. Compartir una pintura solo entrega la imagen y un enlace a la app a la hoja de compartir de tu dispositivo cuando tocas Compartir; la app no envía nada más.</p>
 
 <h2>6. Datos guardados solo en tu dispositivo</h2>
-<p>La lista de pinturas y los archivos de imagen descargados, tu registro de monedas (monedas compradas, monedas de suscripción, relatos desbloqueados), el nivel de suscripción, los favoritos, las lecturas gratuitas, los puntos donde te quedaste, el idioma elegido, el tamaño de los subtítulos, los ajustes de música y notificaciones, y la Pintura del Día para el widget de la pantalla de inicio. Todo esto se queda en tu dispositivo y se elimina cuando borras la app. Nada de ello te identifica.</p>
+<p>La lista de pinturas y los archivos de imagen descargados, tu registro de monedas (monedas compradas, monedas de suscripción, relatos desbloqueados), el nivel de suscripción, los favoritos, las lecturas gratuitas, los puntos donde te quedaste, el idioma elegido, el tamaño de los subtítulos, los ajustes de música y notificaciones, la Pintura del Día para el widget de la pantalla de inicio, la última hora recibida del servidor (para que las monedas de suscripción lleguen en la fecha correcta), un registro de cuándo te pedimos que valoraras la app (fecha del primer inicio, número de peticiones, última vez), un registro de toques en anuncios que se guarda para evitar el fraude publicitario y una copia de los ajustes de anuncios descargados. Todo esto se queda en tu dispositivo y se elimina cuando borras la app. Nada de ello te identifica.</p>
 <p>En el EEE, el Reino Unido y Suiza, también se guarda en tu dispositivo si aceptaste o rechazaste los anuncios personalizados (sección 4).</p>
 
-<h2>7. Cesión a terceros, transferencia internacional y venta</h2>
+<h2>7. Cesión a terceros, encargados del tratamiento, transferencia internacional y venta</h2>
 <p>No compartimos ni vendemos ninguna información a terceros. Los pagos los procesan Apple y Google según sus propias políticas. Sin embargo, los valores que la red publicitaria lee directamente desde tu dispositivo (sección 4) se transfieren a los servidores de ese proveedor en el extranjero.</p>
 <table>
 <tr><th>Destinatario</th><th>Datos</th><th>Finalidad</th></tr>
@@ -60,26 +70,48 @@
 <tr><td>Meta Platforms, Inc. (Meta Audience Network)</td><td>Identificador publicitario, dispositivo/sistema operativo/versión de la app, país e idioma aproximados, interacciones con anuncios</td><td>Mostrar anuncios y medir su rendimiento</td></tr>
 </table>
 <p>Si lo prefieres, desactiva el rastreo para impedir que se comparta el identificador publicitario.</p>
+<p><strong>Encargados del tratamiento</strong> — La app funciona en los servidores de las empresas que se indican a continuación. Nosotros no les entregamos ningún dato de usuarios, pero cuando la app se conecta, tu dirección IP y la hora de acceso quedan registradas en sus registros, y el servidor de avisos de compra recibe los valores de la sección 5, por lo que las indicamos como encargados del tratamiento. No usan estos valores fuera del funcionamiento del servicio y los protegen según sus propias condiciones y políticas.</p>
+<table>
+<tr><th>Encargado (país)</th><th>Tarea</th><th>Datos</th><th>Plazo</th></tr>
+<tr><td>Cloudflare, Inc. (EE. UU.)</td><td>Entregar los archivos de pinturas y relatos, responder la hora del servidor</td><td>Dirección IP, hora de acceso</td><td>Plazo de conservación de registros del proveedor</td></tr>
+<tr><td>Netlify, Inc. (EE. UU.)</td><td>Entregar el archivo de verificación de versión</td><td>Dirección IP, hora de acceso</td><td>Plazo de conservación de registros del proveedor</td></tr>
+<tr><td>650 Industries, Inc. (Expo, EE. UU.)</td><td>Entregar las actualizaciones de la app</td><td>Dirección IP, hora de acceso, versión de la app, tipo de dispositivo</td><td>Plazo de conservación de registros del proveedor</td></tr>
+<tr><td>Render Services, Inc. (EE. UU.)</td><td>Operar el servidor de avisos de compra (Android)</td><td>Los valores del aviso de compra y el registro del servidor de la sección 5</td><td>Plazo de conservación de registros del proveedor</td></tr>
+</table>
+<p><strong>Transferencia internacional</strong> — Las empresas anteriores y las redes publicitarias de la sección 4 tienen servidores en el extranjero, incluidos EE. UU. Mientras usas la app, los datos indicados se envían por internet (HTTPS cifrado) según sea necesario y se conservan durante los plazos indicados arriba. Estas transferencias se basan en el art. 28-8, apartado 1, punto 3 de la Ley coreana de Protección de la Información Personal (encargo y almacenamiento necesarios para prestar el servicio, indicados en esta política); el identificador publicitario se usa para anuncios personalizados solo con tu permiso de rastreo o tu consentimiento. Si no lo deseas, desactiva el rastreo o elimina tu ID de publicidad; cuando no usas la app, no se envía nada. Sin descargas, sin embargo, no podrás ver pinturas nuevas. Los datos de contacto de cada empresa están en su política de privacidad.</p>
 
 <h2>8. Conservación y eliminación</h2>
 <p>No guardamos datos de usuarios, así que no hay nada cuya eliminación solicitar. Los valores leídos por la red publicitaria se conservan y eliminan según la política de ese proveedor. Los datos de tu dispositivo se eliminan cuando borras la app. Los correos que recibimos se conservan solo el tiempo necesario para responder y luego se eliminan.</p>
+<p><strong>Cómo destruimos los datos</strong> — Los datos se eliminan sin demora una vez cumplida su finalidad. Los correos de soporte se eliminan del buzón una vez que respondemos y se vacía la papelera para que no puedan recuperarse. El registro del servidor de avisos de compra se elimina automáticamente cuando termina el plazo de conservación de registros de Render, y los números de pedido guardados en la memoria del servidor desaparecen cuando el servidor se reinicia. Los datos de tu dispositivo se eliminan cuando borras la app. No guardamos información personal en papel ni se conserva nada por separado en virtud de otras leyes; los registros de compra los conservan Apple y Google conforme a las leyes aplicables y a sus propias políticas.</p>
 
-<h2>9. Menores de 14 años</h2>
-<p>No recopilamos a sabiendas información personal de menores. Si el rastreo está desactivado, el identificador publicitario no se usa para anuncios personalizados.</p>
+<h2>9. Medidas de seguridad</h2>
+<ul>
+<li><strong>Administrativas</strong> — Solo una persona, el responsable de privacidad, puede tratar información personal, y recopilamos únicamente lo que la app necesita para funcionar.</li>
+<li><strong>Técnicas</strong> — Todas las solicitudes de la app viajan por HTTPS cifrado. Nuestros servidores no tienen una base de datos con información personal de los usuarios. El punto de acceso de los avisos de compra rechaza las solicitudes sin su clave y limita el número de solicitudes por IP, y su registro conserva solo el inicio del número de pedido y las dos primeras partes de la dirección IP.</li>
+<li><strong>Físicas</strong> — No tenemos sala de servidores ni archivos en papel propios; los servidores funcionan en las instalaciones de los encargados del tratamiento de la sección 7.</li>
+</ul>
 
-<h2>10. Origen de las pinturas y las fotos</h2>
+<h2>10. Menores de 14 años</h2>
+<p>No recopilamos a sabiendas información personal de menores. Si el rastreo está desactivado, el identificador publicitario no se usa para anuncios personalizados. El representante legal de un menor de 14 años puede ejercer en su nombre los derechos de la sección 12.</p>
+
+<h2>11. Origen de las pinturas y las fotos</h2>
 <p>Las pinturas de la app son obras cuyos derechos de autor han expirado (dominio público), en las versiones publicadas en Wikimedia Commons. Las fotos de los lugares en los recorridos por museos tienen licencias libres (CC BY y similares), con los créditos indicados en pantalla.</p>
 
-<h2>11. Tus derechos</h2>
+<h2>12. Tus derechos</h2>
 <p>Según la legislación de privacidad aplicable, puedes solicitar el acceso, la rectificación, la supresión o la suspensión del tratamiento de tus datos personales. Como no tenemos ningún dato personal, no hay nada que solicitar, y puedes borrar los datos de tu dispositivo en cualquier momento eliminando la app.</p>
+<p><strong>Cómo ejercer tus derechos</strong> — Escríbenos al correo de la sección 14. Un representante legal o una persona que autorices también puede solicitarlo en tu nombre adjuntando una carta de autorización. Actuamos en un plazo de 10 días desde que recibimos la solicitud y te comunicamos el resultado por correo; si la rechazamos o la retrasamos, explicamos el motivo y cómo oponerte. Si se trata de un correo de soporte que nos enviaste, pídelo por correo y te lo mostraremos, corregiremos o eliminaremos de inmediato.</p>
+<p><strong>Cómo desactivar el identificador publicitario</strong> — iPhone: Ajustes → Privacidad y seguridad → Rastreo, y desactiva esta app (o «Permitir que las apps soliciten rastrear»). También puedes desactivar los anuncios personalizados en Ajustes → Privacidad y seguridad → Publicidad de Apple. Android: Ajustes → Privacidad (o Google) → Anuncios → Borrar ID de publicidad. En el EEE, el Reino Unido y Suiza también puedes cambiarlo en Ajustes → Anuncios personalizados dentro de la app. En la app de los suscriptores no hay conexión con redes publicitarias.</p>
+<p><strong>Portabilidad de los datos</strong> — No guardamos datos de usuarios, así que no hay nada que trasladar a otro lugar.</p>
+<p><strong>Decisiones automatizadas</strong> — No tomamos decisiones que te afecten por medios totalmente automatizados (art. 37-2 de la Ley coreana de Protección de la Información Personal). Qué anuncio muestra una red publicitaria depende de la política de esa red.</p>
 
-<h2>12. Cambios en esta política</h2>
+<h2>13. Cambios en esta política</h2>
 <p>Si esta política cambia, actualizaremos la fecha de entrada en vigor en esta página. La política modificada surte efecto desde el día en que se publica aquí.</p>
+<p>Fecha de entrada en vigor anterior: 18 de noviembre de 2026. Puedes ver las versiones anteriores en el historial del repositorio público que aloja esta política (github.com/wingoblin/policy).</p>
 
-<h2>13. Responsable de privacidad y contacto</h2>
-<p>Desarrollador: Nemo Factory<br />Responsable de privacidad: el propio desarrollador de la app<br />Contacto: contact@nemofactory.co.kr</p>
+<h2>14. Responsable de privacidad y contacto</h2>
+<p>Desarrollador: Nemo Factory<br />Responsable de privacidad: Nemo Factory<br />Solicitudes de acceso y reclamaciones: no hay un departamento aparte; el responsable de privacidad las recibe y las atiende directamente en el correo siguiente<br />Contacto: contact@nemofactory.co.kr</p>
 
-<h2>14. Vías de reclamación</h2>
+<h2>15. Vías de reclamación</h2>
 <p>Si necesitas asesoramiento o quieres denunciar una vulneración de tu privacidad, puedes dirigirte a los siguientes organismos coreanos.</p>
 <ul>
 <li>Centro de Denuncias de Vulneración de Datos Personales (KISA) — privacy.kisa.or.kr / 118</li>

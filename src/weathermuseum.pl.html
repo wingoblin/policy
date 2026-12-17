@@ -1,8 +1,18 @@
 <h1>ArtStory — Polityka prywatności</h1>
 
-<p><strong>Obowiązuje od:</strong> 18 listopada 2026 r.<br /><strong>Kontakt:</strong> contact@nemofactory.co.kr</p>
+<p><strong>Obowiązuje od:</strong> 17 grudnia 2026 r.<br /><strong>Kontakt:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>W skrócie</strong><br />ArtStory (dawniej Weather Museum) nie ma rejestracji ani logowania i nie gromadzimy danych osobowych, takich jak imię i nazwisko czy dane kontaktowe. Aplikacja nie uzyskuje dostępu do lokalizacji, zdjęć ani kontaktów. Użytkownicy bez subskrypcji widzą reklamy; sekcja 4 wyjaśnia, co odczytuje sieć reklamowa. Aplikacja nie zawiera żadnych narzędzi analitycznych.</p>
+
+<h2>W skrócie</h2>
+<table>
+<tr><th>Dane</th><th>Cel</th><th>Kiedy i jak</th><th>Przechowywanie</th></tr>
+<tr><td>E-mail do wsparcia (Twój adres e-mail i treść wiadomości)</td><td>Odpowiedź dla Ciebie</td><td>Tylko gdy wyślesz nam e-mail</td><td>Usuwany po udzieleniu odpowiedzi (sekcja 8)</td></tr>
+<tr><td>Identyfikator reklamowy, informacje o urządzeniu, przybliżony region odgadnięty na podstawie IP, wyświetlone lub stuknięte reklamy (na Androidzie także informacje o zainstalowanych aplikacjach)</td><td>Wyświetlanie reklam, ich pomiar, zapobieganie oszustwom reklamowym</td><td>Odczytywane bezpośrednio z urządzenia użytkowników bez subskrypcji przez sieć reklamową (sekcja 4)</td><td>Zgodnie z polityką każdej sieci reklamowej</td></tr>
+<tr><td>Powiadomienie o zakupie: identyfikator produktu, cena, numer zamówienia w sklepie; w dzienniku serwera początek numeru zamówienia, user agent aplikacji i pierwsze dwie części adresu IP</td><td>Powiadomienie o sprzedaży, usuwanie zdublowanych powiadomień, wykrywanie nadużyć</td><td>Automatycznie po zakończeniu zakupu na Androidzie (sekcja 5)</td><td>Usuwane automatycznie, gdy upłynie okres przechowywania dziennika serwera</td></tr>
+<tr><td>Adres IP i czas dostępu (dzienniki serwerów)</td><td>Dostarczanie plików obrazów i aktualizacji</td><td>Automatycznie, gdy aplikacja pobiera pliki (sekcja 5)</td><td>Zgodnie z polityką każdego dostawcy</td></tr>
+</table>
+<p>E-maile do wsparcia przetwarzamy, aby odpowiedzieć na Twoją prośbę, a powiadomienia o zakupie i dzienniki dostępu — ponieważ są potrzebne do świadczenia usługi i zakupów, o które prosisz (koreańska ustawa o ochronie danych osobowych, art. 15 ust. 1 pkt 4). Identyfikator reklamowy jest używany do reklam spersonalizowanych tylko wtedy, gdy zezwolisz na śledzenie (iPhone) lub zaakceptujesz reklamy spersonalizowane (Europa). Nie przetwarzamy danych wrażliwych ani unikalnych identyfikatorów, takich jak numery dowodów osobistych.</p>
 
 <h2>1. Gromadzone dane osobowe</h2>
 <p>Żadne. Nie docierają do nas żadne dane osobowe — imię i nazwisko, dane kontaktowe, adres e-mail, zdjęcia ani nic innego. Aplikacja nie ma kont, więc nie ma w niej rejestracji ani logowania.</p>
@@ -39,19 +49,19 @@
 <h2>5. Wszystkie połączenia wykonywane przez aplikację</h2>
 <ul>
 <li><strong>Obrazy i historie (Cloudflare)</strong> — Aplikacja pobiera listę obrazów i historii, tłumaczenia dla wybranego języka oraz pliki obrazów z naszego serwera z dziełami sztuki (museum-art.art-cdn.workers.dev, pliki statyczne Cloudflare). Są to wyłącznie pobrania; żadne Twoje dane nie są wysyłane. Jedno żądanie do tego samego serwera pyta tylko o bieżący czas, aby monety z subskrypcji były przyznawane we właściwym dniu.</li>
-<li><strong>Sprawdzenie wersji</strong> — Przy uruchomieniu aplikacja odczytuje jeden niewielki plik określający, czy bieżąca wersja może nadal działać, oraz ustawienia reklam (używane do awaryjnego wyłączenia reklam). Jedynie go odczytuje; żadne Twoje dane nie są wysyłane.</li>
+<li><strong>Sprawdzenie wersji (Netlify)</strong> — Przy uruchomieniu aplikacja odczytuje jeden niewielki plik określający, czy bieżąca wersja może nadal działać, oraz ustawienia reklam (używane do awaryjnego wyłączenia reklam). Jedynie go odczytuje; żadne Twoje dane nie są wysyłane.</li>
 <li><strong>Sprawdzenie aktualizacji aplikacji (Expo)</strong> — Przy uruchomieniu aplikacja pyta serwer aktualizacji Expo, czy dostępna jest nowa aktualizacja ekranów. Nie są dołączane żadne dane osobowe.</li>
 <li><strong>Żądania reklam</strong> — Użytkownicy bez subskrypcji łączą się z siecią reklamową, aby otrzymywać reklamy (sekcja 4). Po wykupieniu subskrypcji aplikacja nie łączy się już z siecią reklamową.</li>
 <li><strong>Płatności w sklepie</strong> — Aplikacja komunikuje się na urządzeniu z App Store lub Google Play, aby wyświetlać ceny, dokonywać zakupów i sprawdzać subskrypcję.</li>
-<li><strong>Powiadomienie o zakupie (tylko Android)</strong> — Po zakończeniu zakupu na Androidzie aplikacja wysyła jedno żądanie na nasz serwer (gwansang-server.onrender.com, hostowany w Render), aby poinformować dewelopera „sprzedano jeden”. Zawiera ono wyłącznie nazwę aplikacji, platformę, identyfikator produktu, cenę i numer zamówienia w sklepie — nigdy imienia i nazwiska, danych kontaktowych ani identyfikatorów urządzenia. Serwer przekazuje je jako jeden wiersz do komunikatora dewelopera (Telegram) i używa numeru zamówienia tylko przez krótki czas, aby uniknąć zdublowanych powiadomień, nie przechowując go. iPhone nigdy nie wysyła tego żądania.</li>
+<li><strong>Powiadomienie o zakupie (tylko Android)</strong> — Po zakończeniu zakupu na Androidzie aplikacja wysyła jedno żądanie na nasz serwer (gwansang-server.onrender.com, hostowany w Render), aby poinformować dewelopera „sprzedano jeden”. Zawiera ono wyłącznie nazwę aplikacji, platformę, rodzaj zakupu, identyfikator produktu, cenę i numer zamówienia w sklepie — nigdy imienia i nazwiska, danych kontaktowych ani identyfikatorów urządzenia. Serwer przekazuje do komunikatora dewelopera (Telegram) jako jeden wiersz tylko nazwę aplikacji, produkt i cenę; numer zamówienia nie jest wysyłany do komunikatora. Numer zamówienia jest przez krótki czas przechowywany w pamięci serwera, aby uniknąć zdublowanych powiadomień, i nie jest zapisywany w żadnej bazie danych. Jednak aby wykrywać nadużycia, dziennik dostępu serwera zachowuje jeden wiersz z pierwszymi 24 znakami numeru zamówienia, user agentem aplikacji i pierwszymi dwiema częściami adresu IP (np. 1.2.x.x); jest on usuwany automatycznie, gdy upłynie okres przechowywania dzienników w Render. iPhone nigdy nie wysyła tego żądania.</li>
 </ul>
 <p>Serwery, do których trafiają te żądania, mogą zapisywać adres IP i czas dostępu; każdy dostawca obsługuje te dzienniki zgodnie z własną polityką. Udostępnienie obrazu jedynie przekazuje obraz i link do aplikacji do arkusza udostępniania urządzenia po stuknięciu „Udostępnij”; aplikacja nie wysyła niczego więcej.</p>
 
 <h2>6. Dane przechowywane wyłącznie na urządzeniu</h2>
-<p>Pobrana lista obrazów i pliki obrazów, rejestr monet (kupione monety, monety z subskrypcji, odblokowane historie), poziom subskrypcji, ulubione, darmowe odczyty, miejsca wznowienia, wybrany język, rozmiar napisów, ustawienia muzyki i powiadomień oraz Obraz Dnia dla widżetu na ekranie głównym. Pozostają one na urządzeniu i są usuwane wraz z usunięciem aplikacji. Żadne z nich nie pozwala Cię zidentyfikować.</p>
+<p>Pobrana lista obrazów i pliki obrazów, rejestr monet (kupione monety, monety z subskrypcji, odblokowane historie), poziom subskrypcji, ulubione, darmowe odczyty, miejsca wznowienia, wybrany język, rozmiar napisów, ustawienia muzyki i powiadomień oraz Obraz Dnia dla widżetu na ekranie głównym, ostatni otrzymany czas serwera (aby monety z subskrypcji przychodziły w odpowiednim dniu), zapis tego, kiedy prosiliśmy Cię o ocenę aplikacji (data pierwszego uruchomienia, liczba próśb, ostatni raz), zapis stuknięć w reklamy przechowywany w celu zapobiegania oszustwom reklamowym oraz kopię pobranych ustawień reklam. Pozostają one na urządzeniu i są usuwane wraz z usunięciem aplikacji. Żadne z nich nie pozwala Cię zidentyfikować.</p>
 <p>W EOG, Wielkiej Brytanii i Szwajcarii na urządzeniu przechowywana jest także informacja, czy zaakceptowano, czy odrzucono reklamy spersonalizowane (sekcja 4).</p>
 
-<h2>7. Udostępnianie, przekazywanie za granicę i sprzedaż</h2>
+<h2>7. Udostępnianie, podmioty przetwarzające, przekazywanie za granicę i sprzedaż</h2>
 <p>Nie udostępniamy ani nie sprzedajemy żadnych informacji podmiotom trzecim. Płatności są przetwarzane przez Apple i Google zgodnie z ich własnymi politykami. Wartości odczytywane przez sieć reklamową bezpośrednio z urządzenia (sekcja 4) są jednak przekazywane na zagraniczne serwery tego dostawcy.</p>
 <table>
 <tr><th>Odbiorca</th><th>Dane</th><th>Cel</th></tr>
@@ -60,26 +70,48 @@
 <tr><td>Meta Platforms, Inc. (Meta Audience Network)</td><td>Identyfikator wyświetlania reklam, urządzenie/system/wersja aplikacji, przybliżony kraj i język, interakcje z reklamami</td><td>Wyświetlanie reklam i pomiar ich skuteczności</td></tr>
 </table>
 <p>Jeśli wolisz, wyłącz śledzenie, aby identyfikator wyświetlania reklam nie był udostępniany.</p>
+<p><strong>Podmioty przetwarzające</strong> — Aplikacja działa na serwerach poniższych firm. Sami nie przekazujemy im żadnych danych użytkowników, ale gdy aplikacja się łączy, Twój adres IP i czas dostępu są zapisywane w ich dziennikach, a serwer powiadomień o zakupie otrzymuje wartości z sekcji 5, dlatego wymieniamy je jako podmioty przetwarzające. Nie używają tych wartości poza prowadzeniem usługi i chronią je zgodnie z własnymi warunkami i politykami.</p>
+<table>
+<tr><th>Podmiot przetwarzający (kraj)</th><th>Zadanie</th><th>Dane</th><th>Okres</th></tr>
+<tr><td>Cloudflare, Inc. (USA)</td><td>Dostarczanie plików obrazów i historii, odpowiadanie czasem serwera</td><td>Adres IP, czas dostępu</td><td>Okres przechowywania dzienników u dostawcy</td></tr>
+<tr><td>Netlify, Inc. (USA)</td><td>Dostarczanie pliku sprawdzania wersji</td><td>Adres IP, czas dostępu</td><td>Okres przechowywania dzienników u dostawcy</td></tr>
+<tr><td>650 Industries, Inc. (Expo, USA)</td><td>Dostarczanie aktualizacji aplikacji</td><td>Adres IP, czas dostępu, wersja aplikacji, typ urządzenia</td><td>Okres przechowywania dzienników u dostawcy</td></tr>
+<tr><td>Render Services, Inc. (USA)</td><td>Prowadzenie serwera powiadomień o zakupie (Android)</td><td>Wartości powiadomienia o zakupie i dziennik serwera z sekcji 5</td><td>Okres przechowywania dzienników u dostawcy</td></tr>
+</table>
+<p><strong>Przekazywanie za granicę</strong> — Powyższe firmy oraz sieci reklamowe z sekcji 4 mają serwery za granicą, także w USA. Gdy korzystasz z aplikacji, wymienione dane są w razie potrzeby wysyłane przez internet (szyfrowane HTTPS) i przechowywane przez okresy podane powyżej. Przekazania te opierają się na art. 28-8 ust. 1 pkt 3 koreańskiej ustawy o ochronie danych osobowych (powierzenie przetwarzania i przechowywanie potrzebne do wykonania usługi, ujawnione w niniejszej polityce); identyfikator reklamowy jest używany do reklam spersonalizowanych tylko za Twoim zezwoleniem na śledzenie lub zgodą. Jeśli tego nie chcesz, wyłącz śledzenie lub usuń swój identyfikator reklamowy; gdy nie korzystasz z aplikacji, nic nie jest wysyłane. Bez pobierania nie zobaczysz jednak nowych obrazów. Dane kontaktowe każdej firmy znajdziesz w jej polityce prywatności.</p>
+
 
 <h2>8. Przechowywanie i usuwanie</h2>
 <p>Nie przechowujemy żadnych danych użytkowników, więc nie ma czego usuwać na żądanie. Wartości odczytane przez sieć reklamową są przechowywane i usuwane zgodnie z polityką tego dostawcy. Dane na urządzeniu są usuwane wraz z usunięciem aplikacji. Otrzymane wiadomości e-mail przechowujemy tylko tak długo, jak to potrzebne do udzielenia odpowiedzi, a następnie je usuwamy.</p>
+<p><strong>Jak niszczymy dane</strong> — Dane są usuwane bez zwłoki, gdy cel zostanie osiągnięty. E-maile do wsparcia są usuwane ze skrzynki po udzieleniu odpowiedzi, a kosz jest opróżniany, aby nie dało się ich odzyskać. Dziennik serwera powiadomień o zakupie jest usuwany automatycznie, gdy upłynie okres przechowywania dzienników w Render, a numery zamówień przechowywane w pamięci serwera znikają po jego ponownym uruchomieniu. Dane na urządzeniu są usuwane wraz z usunięciem aplikacji. Nie przechowujemy żadnych danych osobowych na papierze ani osobno na podstawie innych przepisów; zapisy zakupów przechowują Apple i Google zgodnie z obowiązującymi przepisami i własnymi politykami.</p>
 
-<h2>9. Dzieci</h2>
-<p>Nie gromadzimy świadomie danych osobowych dzieci. Gdy śledzenie jest wyłączone, identyfikator wyświetlania reklam nie jest używany do reklam spersonalizowanych.</p>
+<h2>9. Środki bezpieczeństwa</h2>
+<ul>
+<li><strong>Administracyjne</strong> — Dane osobowe może przetwarzać tylko jedna osoba, inspektor ochrony danych, a zbieramy wyłącznie to, czego aplikacja potrzebuje do działania.</li>
+<li><strong>Techniczne</strong> — Każde żądanie wysyłane przez aplikację przechodzi przez szyfrowane HTTPS. Nasze serwery nie mają bazy danych z danymi osobowymi użytkowników. Punkt końcowy powiadomień o zakupie odrzuca żądania bez klucza i ogranicza liczbę żądań na adres IP, a jego dziennik zachowuje tylko początek numeru zamówienia i pierwsze dwie części adresu IP.</li>
+<li><strong>Fizyczne</strong> — Nie mamy własnej serwerowni ani dokumentacji papierowej; serwery działają w obiektach podmiotów przetwarzających z sekcji 7.</li>
+</ul>
 
-<h2>10. Źródła obrazów i zdjęć</h2>
+<h2>10. Dzieci</h2>
+<p>Nie gromadzimy świadomie danych osobowych dzieci. Gdy śledzenie jest wyłączone, identyfikator wyświetlania reklam nie jest używany do reklam spersonalizowanych. Opiekun prawny dziecka poniżej 14. roku życia może wykonywać w jego imieniu prawa opisane w sekcji 12.</p>
+
+<h2>11. Źródła obrazów i zdjęć</h2>
 <p>Obrazy w aplikacji to dzieła, których prawa autorskie wygasły (domena publiczna), w wersjach opublikowanych w Wikimedia Commons. Zdjęcia miejsc w wycieczkach po muzeach są objęte wolnymi licencjami (CC BY i podobnymi), a informacje o autorach są wyświetlane na ekranie.</p>
 
-<h2>11. Twoje prawa</h2>
+<h2>12. Twoje prawa</h2>
 <p>Możesz żądać dostępu do swoich danych osobowych, ich sprostowania, usunięcia lub wstrzymania ich przetwarzania. Ponieważ nie przechowujemy żadnych danych osobowych, nie ma czego żądać, a dane na urządzeniu możesz w każdej chwili usunąć, usuwając aplikację.</p>
+<p><strong>Jak skorzystać z praw</strong> — Napisz na adres e-mail z sekcji 14. Opiekun prawny lub osoba przez Ciebie upoważniona może też złożyć wniosek w Twoim imieniu, dołączając pełnomocnictwo. Działamy w ciągu 10 dni od otrzymania wniosku i informujemy o wyniku e-mailem; jeśli odmówimy lub opóźnimy, wyjaśnimy powód i sposób sprzeciwu. W sprawie e-maila do wsparcia, który nam wysłałeś(-aś), napisz do nas, a od razu go pokażemy, poprawimy lub usuniemy.</p>
+<p><strong>Rezygnacja z identyfikatora reklamowego</strong> — iPhone: Ustawienia → Prywatność i ochrona → Śledzenie, a następnie wyłącz tę aplikację (lub „Zezwalaj aplikacjom na prośby o śledzenie”). Możesz też wyłączyć Reklamy spersonalizowane w Ustawienia → Prywatność i ochrona → Reklamy Apple. Android: Ustawienia → Prywatność (lub Google) → Reklamy → Usuń identyfikator reklamowy. W EOG, Wielkiej Brytanii i Szwajcarii możesz to też zmienić w Ustawieniach aplikacji → Reklamy spersonalizowane. Aplikacje subskrybentów nie łączą się z sieciami reklamowymi.</p>
+<p><strong>Przenoszenie danych</strong> — Nie przechowujemy żadnych danych użytkowników, więc nie ma czego przenosić gdzie indziej.</p>
+<p><strong>Zautomatyzowane decyzje</strong> — Nie podejmujemy żadnych decyzji dotyczących Ciebie w sposób w pełni zautomatyzowany (art. 37-2 koreańskiej ustawy o ochronie danych osobowych). To, którą reklamę wyświetli sieć reklamowa, zależy od polityki tej sieci.</p>
 
-<h2>12. Zmiany</h2>
-<p>Jeśli polityka ulegnie zmianie, zaktualizujemy datę wejścia w życie na tej stronie. Zmieniona polityka obowiązuje od dnia jej opublikowania tutaj.</p>
+<h2>13. Zmiany</h2>
+<p>Jeśli polityka ulegnie zmianie, zaktualizujemy datę wejścia w życie na tej stronie. Zmieniona polityka obowiązuje od dnia jej opublikowania tutaj. Poprzednia data wejścia w życie: 18 listopada 2026 r. Wcześniejsze wersje można zobaczyć w historii publicznego repozytorium, w którym znajduje się ta polityka (github.com/wingoblin/policy).</p>
 
-<h2>13. Kontakt</h2>
-<p>Deweloper: Nemo Factory<br />Inspektor ochrony danych: deweloper aplikacji<br />Kontakt: contact@nemofactory.co.kr</p>
+<h2>14. Kontakt</h2>
+<p>Deweloper: Nemo Factory<br />Inspektor ochrony danych: Nemo Factory<br />Wnioski o dostęp i skargi: nie ma osobnego działu; przyjmuje je i rozpatruje bezpośrednio inspektor ochrony danych pod poniższym adresem e-mail<br />Kontakt: contact@nemofactory.co.kr</p>
 
-<h2>14. Gdzie złożyć skargę</h2>
+<h2>15. Gdzie złożyć skargę</h2>
 <p>Jeśli potrzebujesz porady lub chcesz zgłosić naruszenie prywatności, możesz zwrócić się do następujących instytucji w Korei.</p>
 <ul>
 <li>Centrum Zgłaszania Naruszeń Prywatności (KISA) — privacy.kisa.or.kr / 118</li>

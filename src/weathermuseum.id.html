@@ -1,8 +1,18 @@
 <h1>Kebijakan Privasi ArtStory</h1>
 
-<p><strong>Berlaku sejak:</strong> 18 November 2026<br /><strong>Kontak:</strong> contact@nemofactory.co.kr</p>
+<p><strong>Berlaku sejak:</strong> 17 Desember 2026<br /><strong>Kontak:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>Ringkasnya</strong><br />ArtStory (sebelumnya Weather Museum) tidak memiliki pendaftaran maupun login, dan kami tidak mengumpulkan informasi pribadi seperti nama atau kontak Anda. Aplikasi tidak mengakses lokasi, foto, atau kontak Anda. Pengguna tanpa langganan melihat iklan; bagian 4 menjelaskan apa yang dibaca jaringan iklan. Tidak ada alat analitik.</p>
+
+<h2>Sekilas</h2>
+<table>
+<tr><th>Data</th><th>Tujuan</th><th>Kapan dan bagaimana</th><th>Disimpan</th></tr>
+<tr><td>Email dukungan (alamat email Anda dan apa yang Anda tulis)</td><td>Membalas Anda</td><td>Hanya saat Anda mengirim email kepada kami</td><td>Dihapus setelah kami membalas (bagian 8)</td></tr>
+<tr><td>ID iklan, informasi perangkat, perkiraan wilayah dari IP, iklan yang dilihat atau diketuk (di Android, juga informasi aplikasi terpasang)</td><td>Menampilkan iklan, mengukurnya, mencegah penipuan iklan</td><td>Dibaca langsung oleh jaringan iklan dari perangkat pengguna tanpa langganan (bagian 4)</td><td>Sesuai kebijakan masing-masing jaringan iklan</td></tr>
+<tr><td>Pemberitahuan pembelian: ID produk, harga, nomor pesanan toko; di log server, awal nomor pesanan, user agent aplikasi, dan dua bagian pertama alamat IP</td><td>Pemberitahuan penjualan, menghapus pemberitahuan ganda, mendeteksi permintaan yang disalahgunakan</td><td>Otomatis saat pembelian selesai di Android (bagian 5)</td><td>Dihapus otomatis saat masa simpan log server berakhir</td></tr>
+<tr><td>Alamat IP dan waktu akses (log server)</td><td>Mengirim file lukisan dan pembaruan</td><td>Otomatis saat aplikasi mengunduh file (bagian 5)</td><td>Sesuai kebijakan masing-masing penyedia</td></tr>
+</table>
+<p>Kami memproses email dukungan untuk menjawab permintaan Anda, serta pemberitahuan pembelian dan log akses karena diperlukan untuk menyediakan layanan dan pembelian yang Anda minta (Undang-Undang Perlindungan Informasi Pribadi Korea, Pasal 15 ayat (1) butir 4). ID iklan hanya digunakan untuk iklan yang dipersonalisasi jika Anda mengizinkan pelacakan (iPhone) atau menerima iklan yang dipersonalisasi (Eropa). Kami tidak memproses data sensitif atau pengenal unik seperti nomor KTP.</p>
 
 <h2>1. Informasi pribadi yang kami kumpulkan</h2>
 <p>Tidak ada. Tidak ada informasi pribadi — nama, kontak, email, foto, atau apa pun — yang sampai kepada kami. Tidak ada akun, jadi tidak ada pendaftaran maupun login.</p>
@@ -39,19 +49,19 @@
 <h2>5. Semua permintaan yang dikirim aplikasi</h2>
 <ul>
 <li><strong>Lukisan dan kisah (Cloudflare)</strong> — Aplikasi mengunduh daftar lukisan dan kisah, terjemahan untuk bahasa yang Anda pilih, dan file gambar dari host karya seni kami (museum-art.art-cdn.workers.dev, file statis Cloudflare). Ini hanya unduhan; tidak ada data Anda yang dikirim. Satu permintaan ke host yang sama hanya menanyakan waktu saat ini, agar koin langganan diberikan pada tanggal yang tepat.</li>
-<li><strong>Pemeriksaan versi</strong> — Saat aplikasi dimulai, aplikasi membaca satu file kecil yang menyatakan apakah versi saat ini boleh tetap berjalan, serta pengaturan iklan (digunakan untuk mematikan iklan dalam keadaan darurat). Aplikasi hanya membaca; tidak ada data Anda yang dikirim.</li>
+<li><strong>Pemeriksaan versi (Netlify)</strong> — Saat aplikasi dimulai, aplikasi membaca satu file kecil yang menyatakan apakah versi saat ini boleh tetap berjalan, serta pengaturan iklan (digunakan untuk mematikan iklan dalam keadaan darurat). Aplikasi hanya membaca; tidak ada data Anda yang dikirim.</li>
 <li><strong>Pemeriksaan pembaruan aplikasi (Expo)</strong> — Saat aplikasi dimulai, aplikasi menanyakan ke server pembaruan Expo apakah ada pembaruan layar baru. Tidak ada informasi pribadi yang disertakan.</li>
 <li><strong>Permintaan iklan</strong> — Pengguna tanpa langganan terhubung ke jaringan iklan untuk menerima iklan (bagian 4). Setelah Anda berlangganan, aplikasi tidak lagi terhubung ke jaringan iklan.</li>
 <li><strong>Pembayaran toko</strong> — Aplikasi berkomunikasi dengan App Store atau Google Play di perangkat Anda untuk menampilkan harga, melakukan pembelian, dan memeriksa langganan Anda.</li>
-<li><strong>Pemberitahuan pembelian (hanya Android)</strong> — Saat pembelian selesai di Android, aplikasi mengirim satu permintaan ke server kami (gwansang-server.onrender.com, di-host di Render) untuk memberi tahu pengembang bahwa "satu terjual". Isinya hanya nama aplikasi, platform, ID produk, harga, dan nomor pesanan toko — tidak pernah nama, kontak, atau ID perangkat Anda. Server meneruskannya sebagai satu baris ke messenger pengembang (Telegram) dan hanya memakai nomor pesanan sebentar untuk mencegah pemberitahuan ganda, tanpa menyimpannya. iPhone tidak pernah mengirim permintaan ini.</li>
+<li><strong>Pemberitahuan pembelian (hanya Android)</strong> — Saat pembelian selesai di Android, aplikasi mengirim satu permintaan ke server kami (gwansang-server.onrender.com, di-host di Render) untuk memberi tahu pengembang bahwa "satu terjual". Isinya hanya nama aplikasi, platform, jenis pembelian, ID produk, harga, dan nomor pesanan toko — tidak pernah nama, kontak, atau ID perangkat Anda. Server hanya meneruskan nama aplikasi, produk, dan harga sebagai satu baris ke messenger pengembang (Telegram); nomor pesanan tidak dikirim ke messenger. Nomor pesanan disimpan sebentar di memori server untuk mencegah pemberitahuan ganda dan tidak disimpan di database mana pun. Namun, untuk mendeteksi permintaan yang disalahgunakan, log akses server menyimpan satu baris berisi 24 karakter pertama nomor pesanan, user agent aplikasi, dan dua bagian pertama alamat IP (mis. 1.2.x.x); baris itu dihapus otomatis saat masa simpan log Render berakhir. iPhone tidak pernah mengirim permintaan ini.</li>
 </ul>
 <p>Server yang dituju permintaan-permintaan ini dapat mencatat alamat IP dan waktu akses Anda; setiap penyedia menangani catatan tersebut sesuai kebijakannya sendiri. Membagikan lukisan hanya menyerahkan gambar dan tautan aplikasi ke lembar berbagi perangkat Anda saat Anda mengetuk Bagikan; aplikasi tidak mengirim apa pun selain itu.</p>
 
 <h2>6. Data yang hanya disimpan di perangkat Anda</h2>
-<p>Daftar lukisan dan file gambar yang diunduh, buku koin Anda (koin yang dibeli, koin langganan, kisah yang dibuka), tingkat langganan, favorit, bacaan gratis, posisi lanjut menonton, bahasa pilihan, ukuran teks, pengaturan musik dan notifikasi, serta Lukisan Hari Ini untuk widget layar utama. Semua ini tetap di perangkat Anda dan terhapus saat Anda menghapus aplikasi. Tidak ada yang dapat mengidentifikasi Anda.</p>
+<p>Daftar lukisan dan file gambar yang diunduh, buku koin Anda (koin yang dibeli, koin langganan, kisah yang dibuka), tingkat langganan, favorit, bacaan gratis, posisi lanjut menonton, bahasa pilihan, ukuran teks, pengaturan musik dan notifikasi, Lukisan Hari Ini untuk widget layar utama, waktu server terakhir yang diterima (agar koin langganan tiba pada tanggal yang tepat), catatan kapan kami meminta Anda menilai aplikasi (tanggal peluncuran pertama, jumlah permintaan, terakhir kali), catatan ketukan iklan yang disimpan untuk mencegah penipuan iklan, serta salinan pengaturan iklan yang diunduh. Semua ini tetap di perangkat Anda dan terhapus saat Anda menghapus aplikasi. Tidak ada yang dapat mengidentifikasi Anda.</p>
 <p>Di EEA, Inggris, dan Swiss, pilihan Anda untuk menyetujui atau menolak iklan yang dipersonalisasi (bagian 4) juga disimpan di perangkat Anda.</p>
 
-<h2>7. Pemberian kepada pihak ketiga, transfer ke luar negeri, penjualan</h2>
+<h2>7. Pemberian kepada pihak ketiga, pemroses, transfer ke luar negeri, penjualan</h2>
 <p>Kami tidak membagikan atau menjual informasi apa pun kepada pihak ketiga. Pembayaran diproses oleh Apple dan Google sesuai kebijakan mereka sendiri. Namun, nilai yang dibaca jaringan iklan langsung dari perangkat Anda (bagian 4) ditransfer ke server penyedia tersebut di luar negeri.</p>
 <table>
 <tr><th>Penerima</th><th>Data</th><th>Tujuan</th></tr>
@@ -60,26 +70,48 @@
 <tr><td>Meta Platforms, Inc. (Meta Audience Network)</td><td>ID iklan, perangkat/OS/versi aplikasi, perkiraan negara dan bahasa, interaksi iklan</td><td>Menampilkan iklan dan mengukur kinerjanya</td></tr>
 </table>
 <p>Jika Anda mau, matikan pelacakan agar ID iklan tidak dibagikan.</p>
+<p><strong>Pemroses</strong> — Aplikasi berjalan di server perusahaan-perusahaan di bawah ini. Kami sendiri tidak menyerahkan data pengguna kepada mereka, tetapi saat aplikasi terhubung, alamat IP dan waktu akses Anda tercatat di log mereka, dan server pemberitahuan pembelian menerima nilai-nilai di bagian 5, sehingga kami mencantumkan mereka sebagai pemroses. Mereka tidak menggunakan nilai-nilai ini di luar menjalankan layanan dan melindunginya sesuai ketentuan dan kebijakan mereka sendiri.</p>
+<table>
+<tr><th>Pemroses (negara)</th><th>Tugas</th><th>Data</th><th>Jangka waktu</th></tr>
+<tr><td>Cloudflare, Inc. (AS)</td><td>Mengirim file lukisan dan kisah, menjawab waktu server</td><td>Alamat IP, waktu akses</td><td>Masa simpan log penyedia</td></tr>
+<tr><td>Netlify, Inc. (AS)</td><td>Mengirim file pemeriksaan versi</td><td>Alamat IP, waktu akses</td><td>Masa simpan log penyedia</td></tr>
+<tr><td>650 Industries, Inc. (Expo, AS)</td><td>Mengirim pembaruan aplikasi</td><td>Alamat IP, waktu akses, versi aplikasi, jenis perangkat</td><td>Masa simpan log penyedia</td></tr>
+<tr><td>Render Services, Inc. (AS)</td><td>Menjalankan server pemberitahuan pembelian (Android)</td><td>Nilai pemberitahuan pembelian dan log server di bagian 5</td><td>Masa simpan log penyedia</td></tr>
+</table>
+<p><strong>Transfer ke luar negeri</strong> — Perusahaan-perusahaan di atas dan jaringan iklan di bagian 4 memiliki server di luar negeri, termasuk di AS. Selama Anda memakai aplikasi, data yang tercantum dikirim melalui internet (HTTPS terenkripsi) sesuai kebutuhan dan disimpan selama jangka waktu yang tertera di atas. Transfer ini didasarkan pada Pasal 28-8 ayat (1) butir 3 Undang-Undang Perlindungan Informasi Pribadi Korea (pengalihdayaan dan penyimpanan yang diperlukan untuk menjalankan layanan, diungkapkan dalam kebijakan ini); ID iklan hanya digunakan untuk iklan yang dipersonalisasi dengan izin pelacakan atau persetujuan Anda. Jika Anda tidak menginginkannya, matikan pelacakan atau hapus ID iklan Anda; saat Anda tidak memakai aplikasi, tidak ada yang dikirim. Namun tanpa unduhan, Anda tidak dapat melihat lukisan baru. Kontak masing-masing perusahaan ada di kebijakan privasinya.</p>
 
 <h2>8. Masa penyimpanan dan penghapusan</h2>
 <p>Kami tidak menyimpan data pengguna, jadi tidak ada yang perlu diminta untuk dihapus. Nilai yang dibaca jaringan iklan disimpan dan dihapus sesuai kebijakan penyedia tersebut. Data di perangkat Anda terhapus saat Anda menghapus aplikasi. Email yang kami terima hanya disimpan selama diperlukan untuk membalas, lalu dihapus.</p>
+<p><strong>Cara kami memusnahkan data</strong> — Data dihapus tanpa menunda setelah tujuannya terpenuhi. Email dukungan dihapus dari kotak surat setelah kami membalas, dan tempat sampah dikosongkan sehingga tidak dapat dipulihkan. Log server pemberitahuan pembelian dihapus otomatis saat masa simpan log Render berakhir, dan nomor pesanan yang disimpan di memori server hilang saat server dimulai ulang. Data di perangkat Anda terhapus saat Anda menghapus aplikasi. Kami tidak menyimpan informasi pribadi di atas kertas, dan tidak ada yang disimpan terpisah berdasarkan undang-undang lain; catatan pembelian disimpan oleh Apple dan Google sesuai undang-undang yang berlaku dan kebijakan mereka sendiri.</p>
 
-<h2>9. Anak di bawah 14 tahun</h2>
-<p>Kami tidak dengan sengaja mengumpulkan informasi pribadi dari anak-anak. Jika pelacakan dimatikan, ID iklan tidak digunakan untuk iklan yang dipersonalisasi.</p>
+<h2>9. Langkah keamanan</h2>
+<ul>
+<li><strong>Administratif</strong> — Hanya satu orang, petugas privasi, yang dapat menangani informasi pribadi, dan kami hanya mengumpulkan apa yang dibutuhkan aplikasi agar berfungsi.</li>
+<li><strong>Teknis</strong> — Setiap permintaan aplikasi dikirim melalui HTTPS terenkripsi. Server kami tidak memiliki database informasi pribadi pengguna. Titik akses pemberitahuan pembelian menolak permintaan tanpa kuncinya dan membatasi jumlah permintaan per IP, dan lognya hanya menyimpan awal nomor pesanan dan dua bagian pertama alamat IP.</li>
+<li><strong>Fisik</strong> — Kami tidak memiliki ruang server maupun arsip kertas sendiri; server berjalan di fasilitas para pemroses di bagian 7.</li>
+</ul>
 
-<h2>10. Sumber lukisan dan foto</h2>
+<h2>10. Anak di bawah 14 tahun</h2>
+<p>Kami tidak dengan sengaja mengumpulkan informasi pribadi dari anak-anak. Jika pelacakan dimatikan, ID iklan tidak digunakan untuk iklan yang dipersonalisasi. Wali sah anak di bawah 14 tahun dapat menjalankan hak-hak di bagian 12 atas nama anak.</p>
+
+<h2>11. Sumber lukisan dan foto</h2>
 <p>Lukisan di aplikasi adalah karya yang hak ciptanya telah berakhir (domain publik), dalam versi yang dipublikasikan di Wikimedia Commons. Foto lokasi dalam tur museum berlisensi bebas (CC BY dan sejenisnya), dengan kredit yang ditampilkan di layar.</p>
 
-<h2>11. Hak Anda</h2>
+<h2>12. Hak Anda</h2>
 <p>Berdasarkan undang-undang privasi yang berlaku, Anda dapat meminta akses, perbaikan, penghapusan, atau penghentian pemrosesan informasi pribadi Anda. Karena kami tidak memiliki informasi pribadi apa pun, tidak ada yang dapat diminta, dan Anda dapat menghapus data di perangkat Anda kapan saja dengan menghapus aplikasi.</p>
+<p><strong>Cara menjalankan hak Anda</strong> — Kirim email kepada kami di alamat pada bagian 14. Wali sah atau orang yang Anda beri kuasa juga dapat mengajukan atas nama Anda dengan melampirkan surat kuasa. Kami bertindak dalam 10 hari setelah menerima permintaan dan memberi tahu hasilnya lewat email; jika kami menolak atau menunda, kami menjelaskan alasannya dan cara mengajukan keberatan. Untuk email dukungan yang pernah Anda kirim, mintalah lewat email dan kami akan segera menunjukkan, memperbaiki, atau menghapusnya.</p>
+<p><strong>Menolak penggunaan ID iklan</strong> — iPhone: Pengaturan → Privasi &amp; Keamanan → Pelacakan, lalu matikan aplikasi ini (atau "Izinkan Aplikasi Meminta untuk Melacak"). Anda juga dapat mematikan Iklan Personalisasi di Pengaturan → Privasi &amp; Keamanan → Iklan Apple. Android: Setelan → Privasi (atau Google) → Iklan → Hapus ID iklan. Di EEA, Inggris, dan Swiss, Anda juga dapat mengubahnya di Setelan → Iklan yang dipersonalisasi dalam aplikasi. Aplikasi pelanggan tidak terhubung ke jaringan iklan.</p>
+<p><strong>Portabilitas data</strong> — Kami tidak menyimpan data pengguna, jadi tidak ada yang dapat dipindahkan ke tempat lain.</p>
+<p><strong>Keputusan otomatis</strong> — Kami tidak membuat keputusan yang memengaruhi Anda dengan cara yang sepenuhnya otomatis (Pasal 37-2 Undang-Undang Perlindungan Informasi Pribadi Korea). Iklan mana yang ditampilkan jaringan iklan mengikuti kebijakan jaringan tersebut.</p>
 
-<h2>12. Perubahan kebijakan ini</h2>
+<h2>13. Perubahan kebijakan ini</h2>
 <p>Jika kebijakan ini berubah, kami akan memperbarui tanggal berlaku di halaman ini. Kebijakan yang diubah berlaku sejak hari diunggah di sini.</p>
+<p>Tanggal berlaku sebelumnya: 18 November 2026. Versi sebelumnya dapat dilihat di riwayat repositori publik tempat kebijakan ini dihosting (github.com/wingoblin/policy).</p>
 
-<h2>13. Petugas privasi dan kontak</h2>
-<p>Pengembang: Nemo Factory<br />Petugas privasi: pengembang aplikasi sendiri<br />Kontak: contact@nemofactory.co.kr</p>
+<h2>14. Petugas privasi dan kontak</h2>
+<p>Pengembang: Nemo Factory<br />Petugas privasi: Nemo Factory<br />Permintaan akses dan pengaduan: tidak ada departemen terpisah; petugas privasi menerima dan menanganinya langsung melalui email di bawah<br />Kontak: contact@nemofactory.co.kr</p>
 
-<h2>14. Upaya pemulihan</h2>
+<h2>15. Upaya pemulihan</h2>
 <p>Jika Anda memerlukan konsultasi atau ingin melaporkan pelanggaran privasi, Anda dapat menghubungi lembaga Korea berikut.</p>
 <ul>
 <li>Pusat Pelaporan Pelanggaran Informasi Pribadi (KISA) — privacy.kisa.or.kr / 118</li>

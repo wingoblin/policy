@@ -1,8 +1,18 @@
 <h1>ArtStory Privacy Policy</h1>
 
-<p><strong>Effective date:</strong> November 18, 2026<br /><strong>Contact:</strong> contact@nemofactory.co.kr</p>
+<p><strong>Effective date:</strong> December 17, 2026<br /><strong>Contact:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>In short</strong><br />ArtStory (formerly Weather Museum) has no sign-up or log-in, and we don't collect personal information such as your name or contact details. The app doesn't access your location, photos or contacts. Users without a subscription see ads; section 4 explains what the ad network reads. There are no analytics tools.</p>
+
+<h2>At a glance</h2>
+<table>
+<tr><th>Data</th><th>Purpose</th><th>When and how</th><th>Kept</th></tr>
+<tr><td>Support email (your email address and what you write)</td><td>Replying to you</td><td>Only when you send us an email</td><td>Deleted once we have replied (section 8)</td></tr>
+<tr><td>Advertising identifier, device information, approximate region guessed from IP, ads viewed or tapped (on Android, also installed-app information)</td><td>Showing ads, measuring them, preventing ad fraud</td><td>Read directly from the device of users without a subscription by the ad network (section 4)</td><td>Under each ad network's policy</td></tr>
+<tr><td>Purchase notice: product ID, price, store order number; in the server log, the start of the order number, the app's user agent and the first two parts of the IP address</td><td>Sales notice, removing duplicate notices, spotting abusive requests</td><td>Automatically when a purchase completes on Android (section 5)</td><td>Deleted automatically when the server log retention period ends</td></tr>
+<tr><td>IP address and access time (server logs)</td><td>Delivering painting and update files</td><td>Automatically when the app downloads files (section 5)</td><td>Under each provider's policy</td></tr>
+</table>
+<p>We process support emails to answer your request, and purchase notices and access logs because they are needed to provide the service and the purchases you asked for (Korean Personal Information Protection Act, Article 15(1)(4)). The advertising identifier is used for personalized ads only if you allow tracking (iPhone) or accept personalized ads (Europe). We do not process sensitive data or unique identifiers such as national ID numbers.</p>
 
 <h2>1. Personal information we collect</h2>
 <p>None. No personal information — name, contact details, email, photos or anything else — ever reaches us. There are no accounts, so there is no sign-up or log-in.</p>
@@ -39,19 +49,19 @@
 <h2>5. Every request the app sends</h2>
 <ul>
 <li><strong>Paintings and stories (Cloudflare)</strong> — The app downloads the painting and story list, translations for your chosen language, and image files from our art host (museum-art.art-cdn.workers.dev, Cloudflare static files). These are downloads only; none of your data is sent. One request to the same host asks only for the current time, so subscription coins are given on the right date.</li>
-<li><strong>Version check</strong> — When the app starts, it reads one small file stating whether the current version may keep running and the ad settings (used to switch ads off in an emergency). It only reads; none of your data is sent.</li>
+<li><strong>Version check (Netlify)</strong> — When the app starts, it reads one small file stating whether the current version may keep running and the ad settings (used to switch ads off in an emergency). It only reads; none of your data is sent.</li>
 <li><strong>App update check (Expo)</strong> — When the app starts, it asks Expo's update server whether a new screen update is available. No personal information is included.</li>
 <li><strong>Ad requests</strong> — Users without a subscription connect to the ad network to receive ads (section 4). After you subscribe, the app no longer connects to the ad network.</li>
 <li><strong>Store payments</strong> — The app talks to the App Store or Google Play on your device to show prices, make purchases and check your subscription.</li>
-<li><strong>Purchase notice (Android only)</strong> — When a purchase completes on Android, the app sends one request to our server (gwansang-server.onrender.com, hosted on Render) to tell the developer "one sold". It contains only the app name, platform, product ID, price and store order number — never your name, contact details or device identifiers. The server forwards it as one line to the developer's messenger (Telegram) and uses the order number only briefly to avoid duplicate notices, without storing it. iPhone never sends this request.</li>
+<li><strong>Purchase notice (Android only)</strong> — When a purchase completes on Android, the app sends one request to our server (gwansang-server.onrender.com, hosted on Render) to tell the developer "one sold". It contains only the app name, platform, purchase type, product ID, price and store order number — never your name, contact details or device identifiers. The server forwards only the app name, product and price as one line to the developer's messenger (Telegram); the order number is not sent to the messenger. The order number is held briefly in the server's memory to avoid duplicate notices and is not stored in any database. However, to spot abusive requests, the server's access log keeps one line with the first 24 characters of the order number, the app's user agent and the first two parts of the IP address (e.g. 1.2.x.x); it is deleted automatically when Render's log retention period ends. iPhone never sends this request.</li>
 </ul>
 <p>The servers these requests reach may log your IP address and access time; each provider handles those logs under its own policy. Sharing a painting only hands the image and an app link to your device's share sheet when you tap Share; the app sends nothing else.</p>
 
 <h2>6. Data stored only on your device</h2>
-<p>The downloaded painting list and image files, your coin ledger (purchased coins, subscription coins, unlocked stories), subscription tier, favorites, free reads, resume positions, chosen language, caption size, music and notification settings, and the Painting of the Day for the home screen widget. These stay on your device and are deleted when you delete the app. None of them identifies you.</p>
+<p>The downloaded painting list and image files, your coin ledger (purchased coins, subscription coins, unlocked stories), subscription tier, favorites, free reads, resume positions, chosen language, caption size, music and notification settings, the Painting of the Day for the home screen widget, the last server time received (so subscription coins arrive on the right date), a record of when we asked you to rate the app (first launch date, number of asks, last time), a record of ad taps kept to prevent ad fraud, and a copy of the downloaded ad settings. These stay on your device and are deleted when you delete the app. None of them identifies you.</p>
 <p>In the EEA, the UK and Switzerland, whether you accepted or declined personalized ads (section 4) is also stored on your device.</p>
 
-<h2>7. Sharing, international transfer and sale</h2>
+<h2>7. Sharing, processors, international transfer and sale</h2>
 <p>We do not share or sell any information to third parties. Payments are processed by Apple and Google under their own policies. However, the values the ad network reads directly from your device (section 4) are transferred to that provider's servers abroad.</p>
 <table>
 <tr><th>Recipient</th><th>Data</th><th>Purpose</th></tr>
@@ -60,26 +70,51 @@
 <tr><td>Meta Platforms, Inc. (Meta Audience Network)</td><td>Advertising identifier, device/OS/app version, approximate country and language, ad interactions</td><td>Showing ads and measuring their performance</td></tr>
 </table>
 <p>If you prefer, turn off tracking to stop the advertising identifier from being shared.</p>
+<p><strong>Processors</strong> — The app runs on the servers of the companies below. We do not hand them any user data ourselves, but when the app connects, your IP address and access time are recorded in their logs, and the purchase notice server receives the values in section 5, so we list them as processors. They do not use these values outside running the service and protect them under their own terms and policies.</p>
+<table>
+<tr><th>Processor (country)</th><th>Task</th><th>Data</th><th>Period</th></tr>
+<tr><td>Cloudflare, Inc. (USA)</td><td>Delivering painting and story files, answering the server time</td><td>IP address, access time</td><td>Provider's log retention period</td></tr>
+<tr><td>Netlify, Inc. (USA)</td><td>Delivering the version check file</td><td>IP address, access time</td><td>Provider's log retention period</td></tr>
+<tr><td>650 Industries, Inc. (Expo, USA)</td><td>Delivering app updates</td><td>IP address, access time, app version, device type</td><td>Provider's log retention period</td></tr>
+<tr><td>Render Services, Inc. (USA)</td><td>Running the purchase notice server (Android)</td><td>The purchase notice values and server log in section 5</td><td>Provider's log retention period</td></tr>
+</table>
+<p><strong>International transfer</strong> — The companies above and the ad networks in section 4 have servers abroad, including in the USA. While you use the app, the data listed is sent over the internet (encrypted HTTPS) as needed, and kept for the periods shown above. These transfers rely on Article 28-8(1)(3) of the Korean Personal Information Protection Act (outsourcing and storage needed to perform the service, disclosed in this policy); the advertising identifier is used for personalized ads only with your tracking permission or consent. If you do not want this, turn off tracking or delete your advertising ID; when you are not using the app, nothing is sent. Without downloads, however, you cannot see new paintings. Each company's contact details are in its privacy policy.</p>
+
 
 <h2>8. Retention and deletion</h2>
 <p>We keep no user data, so there is nothing to request deletion of. Values read by the ad network are kept and deleted under that provider's policy. Data on your device is deleted when you delete the app. Emails we receive are kept only as long as needed to reply, then deleted.</p>
+<p><strong>How we destroy data</strong> — Data is deleted without delay once its purpose is fulfilled. Support emails are deleted from the mailbox once we have replied, and the trash is emptied so they cannot be recovered. The purchase notice server log is deleted automatically when Render's log retention period ends, and order numbers held in server memory disappear when the server restarts. Data on your device is deleted when you delete the app. We keep no personal information on paper, and none is kept separately under other laws; purchase records are kept by Apple and Google under the applicable laws and their own policies.</p>
 
-<h2>9. Children</h2>
-<p>We do not knowingly collect personal information from children. If tracking is turned off, the advertising identifier is not used for personalized ads.</p>
+<h2>9. Security measures</h2>
+<ul>
+<li><strong>Administrative</strong> — Only one person, the privacy officer, can handle personal information, and we collect only what the app needs to work.</li>
+<li><strong>Technical</strong> — Every request the app sends travels over encrypted HTTPS. Our servers have no database of users' personal information. The purchase notice endpoint rejects requests without its key and limits the number of requests per IP, and its log keeps only the start of the order number and the first two parts of the IP address.</li>
+<li><strong>Physical</strong> — We have no server room or paper records of our own; servers run in the facilities of the processors in section 7.</li>
+</ul>
 
-<h2>10. Sources of paintings and photos</h2>
+
+<h2>10. Children</h2>
+<p>We do not knowingly collect personal information from children. If tracking is turned off, the advertising identifier is not used for personalized ads. The legal guardian of a child under 14 may exercise the rights in section 12 on the child's behalf.</p>
+
+<h2>11. Sources of paintings and photos</h2>
 <p>The paintings in the app are works whose copyright has expired (public domain), in versions published on Wikimedia Commons. Venue photos in museum tours are freely licensed (CC BY and similar), with credits shown on screen.</p>
 
-<h2>11. Your rights</h2>
+<h2>12. Your rights</h2>
 <p>You may request access, correction, deletion or suspension of processing of your personal information. Since we hold no personal information, there is nothing to request, and you can delete the data on your device at any time by deleting the app.</p>
+<p><strong>How to exercise your rights</strong> — Email us at the address in section 14. A legal guardian or someone you authorize may also ask on your behalf by attaching a letter of authorization. We act within 10 days of receiving the request and tell you the result by email; if we refuse or delay, we explain why and how to object. For a support email you sent us, ask by email and we will show, correct or delete it right away.</p>
+<p><strong>Opting out of the advertising identifier</strong> — iPhone: Settings → Privacy &amp; Security → Tracking, then turn off this app (or "Allow Apps to Request to Track"). You can also turn off Personalized Ads under Settings → Privacy &amp; Security → Apple Advertising. Android: Settings → Privacy (or Google) → Ads → Delete advertising ID. In the EEA, the UK and Switzerland you can also change this under the app's Settings → Personalized ads. Subscribers' apps do not connect to ad networks.</p>
+<p><strong>Data portability</strong> — We keep no user data, so there is nothing to transfer elsewhere.</p>
+<p><strong>Automated decisions</strong> — We make no decisions affecting you by fully automated means (Article 37-2 of the Korean Personal Information Protection Act). Which ad an ad network shows follows that network's policy.</p>
 
-<h2>12. Changes to this policy</h2>
+
+<h2>13. Changes to this policy</h2>
 <p>If this policy changes, we will update the effective date on this page. The revised policy takes effect on the day it is posted here.</p>
+<p>Previous effective date: November 18, 2026. Earlier versions can be seen in the history of the public repository that hosts this policy (github.com/wingoblin/policy).</p>
 
-<h2>13. Contact</h2>
-<p>Developer: Nemo Factory<br />Privacy officer: the app developer<br />Contact: contact@nemofactory.co.kr</p>
+<h2>14. Contact</h2>
+<p>Developer: Nemo Factory<br />Privacy officer: Nemo Factory<br />Access requests and complaints: contact@nemofactory.co.kr<br />Contact: contact@nemofactory.co.kr</p>
 
-<h2>14. Remedies</h2>
+<h2>15. Remedies</h2>
 <p>If you need advice or wish to report a privacy violation, you may contact the following Korean authorities.</p>
 <ul>
 <li>Personal Information Infringement Report Center (KISA) — privacy.kisa.or.kr / 118</li>

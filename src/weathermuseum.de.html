@@ -1,8 +1,18 @@
 <h1>ArtStory — Datenschutzerklärung</h1>
 
-<p><strong>Gültig ab:</strong> 18. November 2026<br /><strong>Kontakt:</strong> contact@nemofactory.co.kr</p>
+<p><strong>Gültig ab:</strong> 17. Dezember 2026<br /><strong>Kontakt:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>In Kürze</strong><br />ArtStory (früher Weather Museum) hat keine Registrierung und keine Anmeldung, und wir erheben keine personenbezogenen Daten wie Ihren Namen oder Ihre Kontaktdaten. Die App greift nicht auf Ihren Standort, Ihre Fotos oder Ihre Kontakte zu. Nutzer ohne Abonnement sehen Werbung; Abschnitt 4 erklärt, was das Werbenetzwerk ausliest. Es gibt keine Analysetools.</p>
+
+<h2>Auf einen Blick</h2>
+<table>
+<tr><th>Daten</th><th>Zweck</th><th>Wann und wie</th><th>Aufbewahrung</th></tr>
+<tr><td>Support-E-Mail (Ihre E-Mail-Adresse und was Sie schreiben)</td><td>Antwort an Sie</td><td>Nur, wenn Sie uns eine E-Mail senden</td><td>Wird gelöscht, sobald wir geantwortet haben (Abschnitt 8)</td></tr>
+<tr><td>Werbe-ID, Geräteinformationen, aus der IP geschätzte ungefähre Region, angesehene oder angetippte Werbung (unter Android auch Informationen zu installierten Apps)</td><td>Werbung anzeigen, messen und Werbebetrug verhindern</td><td>Wird bei Nutzern ohne Abonnement direkt vom Werbenetzwerk vom Gerät gelesen (Abschnitt 4)</td><td>Nach der Erklärung des jeweiligen Werbenetzwerks</td></tr>
+<tr><td>Kaufmeldung: Produkt-ID, Preis, Bestellnummer des Stores; im Serverprotokoll der Anfang der Bestellnummer, der User-Agent der App und die ersten zwei Teile der IP-Adresse</td><td>Verkaufsmeldung, Entfernen doppelter Meldungen, Erkennen missbräuchlicher Anfragen</td><td>Automatisch, wenn unter Android ein Kauf abgeschlossen wird (Abschnitt 5)</td><td>Wird automatisch gelöscht, wenn die Aufbewahrungsfrist des Serverprotokolls endet</td></tr>
+<tr><td>IP-Adresse und Zugriffszeit (Serverprotokolle)</td><td>Auslieferung von Gemälde- und Update-Dateien</td><td>Automatisch, wenn die App Dateien herunterlädt (Abschnitt 5)</td><td>Nach der Erklärung des jeweiligen Anbieters</td></tr>
+</table>
+<p>Wir verarbeiten Support-E-Mails, um Ihre Anfrage zu beantworten, sowie Kaufmeldungen und Zugriffsprotokolle, weil sie zur Bereitstellung des Dienstes und der von Ihnen gewünschten Käufe erforderlich sind (Art. 15 Abs. 1 Nr. 4 des koreanischen Gesetzes zum Schutz personenbezogener Daten). Die Werbe-ID wird nur dann für personalisierte Werbung verwendet, wenn Sie Tracking erlauben (iPhone) oder personalisierte Werbung akzeptieren (Europa). Wir verarbeiten keine sensiblen Daten und keine eindeutigen Kennungen wie Personalausweisnummern.</p>
 
 <h2>1. Welche personenbezogenen Daten wir erheben</h2>
 <p>Keine. Keinerlei personenbezogene Daten — Name, Kontaktdaten, E-Mail-Adresse, Fotos oder sonst etwas — erreichen uns jemals. Es gibt keine Konten, daher gibt es auch keine Registrierung oder Anmeldung.</p>
@@ -39,19 +49,19 @@
 <h2>5. Alle Anfragen, die die App sendet</h2>
 <ul>
 <li><strong>Gemälde und Geschichten (Cloudflare)</strong> — Die App lädt die Liste der Gemälde und Geschichten, die Übersetzungen für Ihre gewählte Sprache und Bilddateien von unserem Kunst-Host (museum-art.art-cdn.workers.dev, statische Dateien bei Cloudflare) herunter. Es handelt sich ausschließlich um Downloads; keine Ihrer Daten wird gesendet. Eine Anfrage an denselben Host fragt nur die aktuelle Uhrzeit ab, damit Abonnement-Münzen am richtigen Tag vergeben werden.</li>
-<li><strong>Versionsprüfung</strong> — Beim Start liest die App eine kleine Datei, die angibt, ob die aktuelle Version weiterlaufen darf, sowie die Werbeeinstellungen (mit denen Werbung im Notfall abgeschaltet werden kann). Sie wird nur gelesen; keine Ihrer Daten wird gesendet.</li>
+<li><strong>Versionsprüfung (Netlify)</strong> — Beim Start liest die App eine kleine Datei, die angibt, ob die aktuelle Version weiterlaufen darf, sowie die Werbeeinstellungen (mit denen Werbung im Notfall abgeschaltet werden kann). Sie wird nur gelesen; keine Ihrer Daten wird gesendet.</li>
 <li><strong>Prüfung auf App-Updates (Expo)</strong> — Beim Start fragt die App beim Update-Server von Expo nach, ob ein neues Bildschirm-Update verfügbar ist. Personenbezogene Daten sind nicht enthalten.</li>
 <li><strong>Anzeigenanfragen</strong> — Nutzer ohne Abonnement verbinden sich mit dem Werbenetzwerk, um Anzeigen zu erhalten (Abschnitt 4). Nach dem Abschluss eines Abonnements verbindet sich die App nicht mehr mit dem Werbenetzwerk.</li>
 <li><strong>Zahlungen im Store</strong> — Die App kommuniziert auf Ihrem Gerät mit dem App Store oder Google Play, um Preise anzuzeigen, Käufe abzuwickeln und Ihr Abonnement zu prüfen.</li>
-<li><strong>Kaufmeldung (nur Android)</strong> — Wenn unter Android ein Kauf abgeschlossen ist, sendet die App eine Anfrage an unseren Server (gwansang-server.onrender.com, gehostet bei Render), um dem Entwickler „einer verkauft“ mitzuteilen. Sie enthält nur den App-Namen, die Plattform, die Produkt-ID, den Preis und die Bestellnummer des Stores — niemals Ihren Namen, Ihre Kontaktdaten oder Gerätekennungen. Der Server leitet sie als eine Zeile an den Messenger (Telegram) des Entwicklers weiter und verwendet die Bestellnummer nur kurz, um doppelte Meldungen zu vermeiden, ohne sie zu speichern. Auf dem iPhone wird diese Anfrage nie gesendet.</li>
+<li><strong>Kaufmeldung (nur Android)</strong> — Wenn unter Android ein Kauf abgeschlossen ist, sendet die App eine Anfrage an unseren Server (gwansang-server.onrender.com, gehostet bei Render), um dem Entwickler „einer verkauft“ mitzuteilen. Sie enthält nur den App-Namen, die Plattform, die Art des Kaufs, die Produkt-ID, den Preis und die Bestellnummer des Stores — niemals Ihren Namen, Ihre Kontaktdaten oder Gerätekennungen. Der Server leitet nur den App-Namen, das Produkt und den Preis als eine Zeile an den Messenger (Telegram) des Entwicklers weiter; die Bestellnummer wird nicht an den Messenger gesendet. Die Bestellnummer wird nur kurz im Arbeitsspeicher des Servers gehalten, um doppelte Meldungen zu vermeiden, und in keiner Datenbank gespeichert. Um missbräuchliche Anfragen zu erkennen, behält das Zugriffsprotokoll des Servers jedoch eine Zeile mit den ersten 24 Zeichen der Bestellnummer, dem User-Agent der App und den ersten zwei Teilen der IP-Adresse (z. B. 1.2.x.x); sie wird automatisch gelöscht, wenn die Aufbewahrungsfrist des Protokolls bei Render endet. Auf dem iPhone wird diese Anfrage nie gesendet.</li>
 </ul>
 <p>Die Server, die diese Anfragen erreichen, können Ihre IP-Adresse und den Zugriffszeitpunkt protokollieren; jeder Anbieter verarbeitet diese Protokolle nach seiner eigenen Erklärung. Beim Teilen eines Gemäldes werden nur das Bild und ein App-Link an das Teilen-Menü Ihres Geräts übergeben, wenn Sie auf „Teilen“ tippen; die App sendet sonst nichts.</p>
 
 <h2>6. Ausschließlich auf Ihrem Gerät gespeicherte Daten</h2>
-<p>Die heruntergeladene Gemäldeliste und die Bilddateien, Ihr Münzkonto (gekaufte Münzen, Abonnement-Münzen, freigeschaltete Geschichten), Ihre Abonnementstufe, Favoriten, kostenlose Lesevorgänge, Fortsetzungspositionen, die gewählte Sprache, die Untertitelgröße, Musik- und Mitteilungseinstellungen sowie das Gemälde des Tages für das Widget auf dem Home-Bildschirm. Diese Daten bleiben auf Ihrem Gerät und werden gelöscht, wenn Sie die App löschen. Keine davon identifiziert Sie.</p>
+<p>Die heruntergeladene Gemäldeliste und die Bilddateien, Ihr Münzkonto (gekaufte Münzen, Abonnement-Münzen, freigeschaltete Geschichten), Ihre Abonnementstufe, Favoriten, kostenlose Lesevorgänge, Fortsetzungspositionen, die gewählte Sprache, die Untertitelgröße, Musik- und Mitteilungseinstellungen, das Gemälde des Tages für das Widget auf dem Home-Bildschirm, die zuletzt empfangene Serverzeit (damit Abonnement-Münzen am richtigen Datum eintreffen), ein Vermerk, wann wir Sie um eine Bewertung der App gebeten haben (Datum des ersten Starts, Anzahl der Bitten, letztes Mal), ein Vermerk über Werbe-Tipper zur Verhinderung von Werbebetrug sowie eine Kopie der heruntergeladenen Werbeeinstellungen. Diese Daten bleiben auf Ihrem Gerät und werden gelöscht, wenn Sie die App löschen. Keine davon identifiziert Sie.</p>
 <p>Im EWR, im Vereinigten Königreich und in der Schweiz wird außerdem auf Ihrem Gerät gespeichert, ob Sie personalisierter Werbung (Abschnitt 4) zugestimmt oder sie abgelehnt haben.</p>
 
-<h2>7. Weitergabe, Übermittlung ins Ausland und Verkauf</h2>
+<h2>7. Weitergabe, Auftragsverarbeiter, Übermittlung ins Ausland und Verkauf</h2>
 <p>Wir geben keinerlei Daten an Dritte weiter und verkaufen keine. Zahlungen werden von Apple und Google nach deren eigenen Erklärungen verarbeitet. Die Werte, die das Werbenetzwerk unmittelbar von Ihrem Gerät ausliest (Abschnitt 4), werden jedoch an die Server dieses Anbieters im Ausland übermittelt.</p>
 <table>
 <tr><th>Empfänger</th><th>Daten</th><th>Zweck</th></tr>
@@ -60,26 +70,48 @@
 <tr><td>Meta Platforms, Inc. (Meta Audience Network)</td><td>Werbe-ID, Gerät/Betriebssystem/App-Version, ungefähres Land und Sprache, Interaktionen mit Anzeigen</td><td>Anzeige von Werbung und Messung ihrer Leistung</td></tr>
 </table>
 <p>Wenn Sie möchten, deaktivieren Sie das Tracking, damit die Werbe-ID nicht weitergegeben wird.</p>
+<p><strong>Auftragsverarbeiter</strong> — Die App läuft auf den Servern der unten genannten Unternehmen. Wir geben ihnen selbst keine Nutzerdaten, aber wenn die App eine Verbindung herstellt, werden Ihre IP-Adresse und Zugriffszeit in deren Protokollen erfasst, und der Server für Kaufmeldungen erhält die Werte aus Abschnitt 5; deshalb nennen wir sie als Auftragsverarbeiter. Sie verwenden diese Werte nicht außerhalb des Dienstbetriebs und schützen sie nach ihren eigenen Bedingungen und Erklärungen.</p>
+<table>
+<tr><th>Auftragsverarbeiter (Land)</th><th>Aufgabe</th><th>Daten</th><th>Dauer</th></tr>
+<tr><td>Cloudflare, Inc. (USA)</td><td>Auslieferung von Gemälde- und Geschichtendateien, Beantwortung der Serverzeit</td><td>IP-Adresse, Zugriffszeit</td><td>Aufbewahrungsfrist der Protokolle des Anbieters</td></tr>
+<tr><td>Netlify, Inc. (USA)</td><td>Auslieferung der Datei zur Versionsprüfung</td><td>IP-Adresse, Zugriffszeit</td><td>Aufbewahrungsfrist der Protokolle des Anbieters</td></tr>
+<tr><td>650 Industries, Inc. (Expo, USA)</td><td>Auslieferung von App-Updates</td><td>IP-Adresse, Zugriffszeit, App-Version, Gerätetyp</td><td>Aufbewahrungsfrist der Protokolle des Anbieters</td></tr>
+<tr><td>Render Services, Inc. (USA)</td><td>Betrieb des Servers für Kaufmeldungen (Android)</td><td>Die Werte der Kaufmeldung und das Serverprotokoll aus Abschnitt 5</td><td>Aufbewahrungsfrist der Protokolle des Anbieters</td></tr>
+</table>
+<p><strong>Übermittlung ins Ausland</strong> — Die oben genannten Unternehmen und die Werbenetzwerke aus Abschnitt 4 haben Server im Ausland, unter anderem in den USA. Während Sie die App nutzen, werden die genannten Daten bei Bedarf über das Internet (verschlüsseltes HTTPS) gesendet und für die oben angegebenen Zeiträume gespeichert. Diese Übermittlungen stützen sich auf Art. 28-8 Abs. 1 Nr. 3 des koreanischen Gesetzes zum Schutz personenbezogener Daten (Auftragsverarbeitung und Speicherung, die zur Erbringung des Dienstes erforderlich sind, in dieser Erklärung offengelegt); die Werbe-ID wird nur mit Ihrer Tracking-Erlaubnis oder Einwilligung für personalisierte Werbung verwendet. Wenn Sie das nicht möchten, deaktivieren Sie das Tracking oder löschen Sie Ihre Werbe-ID; wenn Sie die App nicht verwenden, wird nichts gesendet. Ohne Downloads können Sie jedoch keine neuen Gemälde sehen. Die Kontaktdaten der einzelnen Unternehmen finden Sie in deren Datenschutzerklärungen.</p>
 
 <h2>8. Speicherdauer und Löschung</h2>
 <p>Wir speichern keine Nutzerdaten, daher gibt es nichts, dessen Löschung Sie beantragen müssten. Vom Werbenetzwerk ausgelesene Werte werden nach der Erklärung dieses Anbieters gespeichert und gelöscht. Daten auf Ihrem Gerät werden gelöscht, wenn Sie die App löschen. E-Mails, die wir erhalten, werden nur so lange aufbewahrt, wie es für die Antwort nötig ist, und dann gelöscht.</p>
+<p><strong>Wie wir Daten vernichten</strong> — Daten werden ohne Verzögerung gelöscht, sobald ihr Zweck erfüllt ist. Support-E-Mails werden aus dem Postfach gelöscht, sobald wir geantwortet haben, und der Papierkorb wird geleert, sodass sie nicht wiederhergestellt werden können. Das Serverprotokoll der Kaufmeldungen wird automatisch gelöscht, wenn die Aufbewahrungsfrist des Protokolls bei Render endet, und im Serverspeicher gehaltene Bestellnummern verschwinden, wenn der Server neu startet. Daten auf Ihrem Gerät werden gelöscht, wenn Sie die App löschen. Wir bewahren keine personenbezogenen Daten auf Papier auf, und nach anderen Gesetzen wird nichts gesondert aufbewahrt; Kaufbelege werden von Apple und Google nach den geltenden Gesetzen und ihren eigenen Erklärungen aufbewahrt.</p>
 
-<h2>9. Kinder</h2>
-<p>Wir erheben nicht wissentlich personenbezogene Daten von Kindern. Ist das Tracking deaktiviert, wird die Werbe-ID nicht für personalisierte Werbung verwendet.</p>
+<h2>9. Sicherheitsmaßnahmen</h2>
+<ul>
+<li><strong>Organisatorisch</strong> — Nur eine Person, der Datenschutzverantwortliche, kann mit personenbezogenen Daten umgehen, und wir erheben nur, was die App zum Funktionieren braucht.</li>
+<li><strong>Technisch</strong> — Jede Anfrage der App läuft über verschlüsseltes HTTPS. Unsere Server haben keine Datenbank mit personenbezogenen Daten von Nutzern. Der Endpunkt für Kaufmeldungen lehnt Anfragen ohne seinen Schlüssel ab und begrenzt die Anzahl der Anfragen pro IP; sein Protokoll behält nur den Anfang der Bestellnummer und die ersten zwei Teile der IP-Adresse.</li>
+<li><strong>Physisch</strong> — Wir haben keinen eigenen Serverraum und keine Papierunterlagen; die Server laufen in den Einrichtungen der Auftragsverarbeiter aus Abschnitt 7.</li>
+</ul>
 
-<h2>10. Herkunft der Gemälde und Fotos</h2>
+<h2>10. Kinder</h2>
+<p>Wir erheben nicht wissentlich personenbezogene Daten von Kindern. Ist das Tracking deaktiviert, wird die Werbe-ID nicht für personalisierte Werbung verwendet. Der gesetzliche Vertreter eines Kindes unter 14 Jahren kann die Rechte aus Abschnitt 12 im Namen des Kindes ausüben.</p>
+
+<h2>11. Herkunft der Gemälde und Fotos</h2>
 <p>Die Gemälde in der App sind Werke, deren Urheberrecht abgelaufen ist (gemeinfrei), in den auf Wikimedia Commons veröffentlichten Fassungen. Fotos der Ausstellungsorte in den Museumstouren stehen unter freien Lizenzen (CC BY und ähnliche); die Urheberangaben werden auf dem Bildschirm angezeigt.</p>
 
-<h2>11. Ihre Rechte</h2>
+<h2>12. Ihre Rechte</h2>
 <p>Sie können Auskunft über Ihre personenbezogenen Daten sowie deren Berichtigung, Löschung oder die Aussetzung ihrer Verarbeitung verlangen. Da wir keine personenbezogenen Daten besitzen, gibt es nichts zu beantragen, und Sie können die Daten auf Ihrem Gerät jederzeit löschen, indem Sie die App löschen.</p>
+<p><strong>So üben Sie Ihre Rechte aus</strong> — Schreiben Sie uns an die E-Mail-Adresse in Abschnitt 14. Ein gesetzlicher Vertreter oder eine von Ihnen bevollmächtigte Person kann die Anfrage auch in Ihrem Namen stellen, indem eine Vollmacht beigefügt wird. Wir handeln innerhalb von 10 Tagen nach Eingang der Anfrage und teilen Ihnen das Ergebnis per E-Mail mit; lehnen wir ab oder verzögern wir, erklären wir den Grund und wie Sie Widerspruch einlegen können. Für eine Support-E-Mail, die Sie uns geschickt haben, bitten Sie per E-Mail, und wir zeigen sie Ihnen, berichtigen oder löschen sie sofort.</p>
+<p><strong>Werbe-ID abschalten</strong> — iPhone: Einstellungen → Datenschutz &amp; Sicherheit → Tracking, dann diese App ausschalten (oder „Apps erlauben, Tracking anzufordern“). Sie können auch „Personalisierte Werbung“ unter Einstellungen → Datenschutz &amp; Sicherheit → Apple-Werbung ausschalten. Android: Einstellungen → Datenschutz (oder Google) → Werbung → Werbe-ID löschen. Im EWR, im Vereinigten Königreich und in der Schweiz können Sie dies auch in den Einstellungen der App unter Einstellungen → Personalisierte Werbung ändern. Bei Abonnenten stellt die App keine Verbindung zu Werbenetzwerken her.</p>
+<p><strong>Datenübertragbarkeit</strong> — Wir speichern keine Nutzerdaten, daher gibt es nichts, was an anderer Stelle übertragen werden könnte.</p>
+<p><strong>Automatisierte Entscheidungen</strong> — Wir treffen keine Entscheidungen, die Sie betreffen, mit vollautomatisierten Mitteln (Art. 37-2 des koreanischen Gesetzes zum Schutz personenbezogener Daten). Welche Werbung ein Werbenetzwerk zeigt, richtet sich nach der Erklärung dieses Netzwerks.</p>
 
-<h2>12. Änderungen dieser Erklärung</h2>
+<h2>13. Änderungen dieser Erklärung</h2>
 <p>Wenn sich diese Erklärung ändert, aktualisieren wir das Gültigkeitsdatum auf dieser Seite. Die geänderte Erklärung gilt ab dem Tag, an dem sie hier veröffentlicht wird.</p>
+<p>Vorheriges Gültigkeitsdatum: 18. November 2026. Frühere Fassungen finden Sie im Verlauf des öffentlichen Repositorys, in dem diese Erklärung geführt wird (github.com/wingoblin/policy).</p>
 
-<h2>13. Kontakt</h2>
-<p>Entwickler: Nemo Factory<br />Zuständig für den Datenschutz: der App-Entwickler<br />Kontakt: contact@nemofactory.co.kr</p>
+<h2>14. Kontakt</h2>
+<p>Entwickler: Nemo Factory<br />Zuständig für den Datenschutz: Nemo Factory<br />Auskunftsanfragen und Beschwerden: Es gibt keine eigene Abteilung; der Datenschutzverantwortliche nimmt sie direkt unter der folgenden E-Mail-Adresse entgegen und bearbeitet sie<br />Kontakt: contact@nemofactory.co.kr</p>
 
-<h2>14. Beschwerdestellen</h2>
+<h2>15. Beschwerdestellen</h2>
 <p>Wenn Sie Beratung benötigen oder eine Datenschutzverletzung melden möchten, können Sie sich an die folgenden koreanischen Behörden wenden.</p>
 <ul>
 <li>Meldezentrum für Datenschutzverletzungen (KISA) — privacy.kisa.or.kr / 118</li>

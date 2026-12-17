@@ -1,8 +1,18 @@
 <h1>ArtStory — Gizlilik Politikası</h1>
 
-<p><strong>Yürürlük tarihi:</strong> 18 Kasım 2026<br /><strong>İletişim:</strong> contact@nemofactory.co.kr</p>
+<p><strong>Yürürlük tarihi:</strong> 17 Aralık 2026<br /><strong>İletişim:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>Kısaca</strong><br />ArtStory’da (eski adıyla Weather Museum) kayıt veya oturum açma yoktur ve adınız ya da iletişim bilgileriniz gibi kişisel bilgileri toplamayız. Uygulama konumunuza, fotoğraflarınıza veya kişilerinize erişmez. Aboneliği olmayan kullanıcılar reklam görür; reklam ağının neleri okuduğu Bölüm 4’te açıklanır. Hiçbir analiz aracı yoktur.</p>
+
+<h2>Bir bakışta</h2>
+<table>
+<tr><th>Veri</th><th>Amaç</th><th>Ne zaman ve nasıl</th><th>Saklama</th></tr>
+<tr><td>Destek e-postası (e-posta adresiniz ve yazdıklarınız)</td><td>Size yanıt vermek</td><td>Yalnızca bize e-posta gönderdiğinizde</td><td>Yanıt verdikten sonra silinir (Bölüm 8)</td></tr>
+<tr><td>Reklam tanımlayıcısı, cihaz bilgileri, IP’den tahmin edilen yaklaşık bölge, görüntülenen veya dokunulan reklamlar (Android’de ayrıca yüklü uygulama bilgileri)</td><td>Reklam göstermek, ölçmek, reklam sahtekârlığını önlemek</td><td>Aboneliği olmayan kullanıcıların cihazından reklam ağı tarafından doğrudan okunur (Bölüm 4)</td><td>Her reklam ağının politikasına göre</td></tr>
+<tr><td>Satın alma bildirimi: ürün kimliği, fiyat, mağaza sipariş numarası; sunucu günlüğünde sipariş numarasının başı, uygulamanın kullanıcı aracısı ve IP adresinin ilk iki bölümü</td><td>Satış bildirimi, yinelenen bildirimlerin giderilmesi, kötüye kullanım amaçlı isteklerin fark edilmesi</td><td>Android’de bir satın alma tamamlandığında otomatik olarak (Bölüm 5)</td><td>Sunucu günlüğünün saklama süresi dolunca otomatik olarak silinir</td></tr>
+<tr><td>IP adresi ve erişim zamanı (sunucu günlükleri)</td><td>Tablo ve güncelleme dosyalarını iletmek</td><td>Uygulama dosya indirdiğinde otomatik olarak (Bölüm 5)</td><td>Her sağlayıcının politikasına göre</td></tr>
+</table>
+<p>Destek e-postalarını talebinize yanıt vermek için; satın alma bildirimlerini ve erişim günlüklerini ise hizmeti ve talep ettiğiniz satın almaları sunmak için gerekli olduğundan işleriz (Kore Kişisel Verilerin Korunması Kanunu, madde 15(1)(4)). Reklam tanımlayıcısı, yalnızca izlemeye izin verirseniz (iPhone) veya kişiselleştirilmiş reklamları kabul ederseniz (Avrupa) kişiselleştirilmiş reklamlar için kullanılır. Hassas verileri veya ulusal kimlik numarası gibi benzersiz tanımlayıcıları işlemeyiz.</p>
 
 <h2>1. Topladığımız kişisel bilgiler</h2>
 <p>Hiçbiri. Adınız, iletişim bilgileriniz, e-posta adresiniz, fotoğraflarınız veya başka herhangi bir kişisel bilgi hiçbir zaman bize ulaşmaz. Hesap olmadığı için kayıt veya oturum açma da yoktur.</p>
@@ -39,19 +49,19 @@
 <h2>5. Uygulamanın gönderdiği tüm istekler</h2>
 <ul>
 <li><strong>Tablolar ve hikâyeler (Cloudflare)</strong> — Uygulama, tablo ve hikâye listesini, seçtiğiniz dilin çevirilerini ve görsel dosyalarını sanat sunucumuzdan (museum-art.art-cdn.workers.dev, Cloudflare statik dosyaları) indirir. Bunlar yalnızca indirmedir; verilerinizin hiçbiri gönderilmez. Aynı sunucuya giden bir istek yalnızca güncel saati sorar; böylece abonelik altınları doğru tarihte verilir.</li>
-<li><strong>Sürüm denetimi</strong> — Uygulama başladığında, mevcut sürümün çalışmaya devam edip edemeyeceğini ve reklam ayarlarını (acil durumda reklamları kapatmak için kullanılır) belirten küçük bir dosyayı okur. Yalnızca okur; verilerinizin hiçbiri gönderilmez.</li>
+<li><strong>Sürüm denetimi (Netlify)</strong> — Uygulama başladığında, mevcut sürümün çalışmaya devam edip edemeyeceğini ve reklam ayarlarını (acil durumda reklamları kapatmak için kullanılır) belirten küçük bir dosyayı okur. Yalnızca okur; verilerinizin hiçbiri gönderilmez.</li>
 <li><strong>Uygulama güncelleme denetimi (Expo)</strong> — Uygulama başladığında Expo’nun güncelleme sunucusuna yeni bir ekran güncellemesi olup olmadığını sorar. Hiçbir kişisel bilgi eklenmez.</li>
 <li><strong>Reklam istekleri</strong> — Aboneliği olmayan kullanıcılar reklam almak için reklam ağına bağlanır (Bölüm 4). Abone olduktan sonra uygulama artık reklam ağına bağlanmaz.</li>
 <li><strong>Mağaza ödemeleri</strong> — Uygulama, fiyatları göstermek, satın alma yapmak ve aboneliğinizi kontrol etmek için cihazınızda App Store veya Google Play ile iletişim kurar.</li>
-<li><strong>Satın alma bildirimi (yalnızca Android)</strong> — Android’de bir satın alma tamamlandığında uygulama, geliştiriciye “bir satış yapıldı” demek için sunucumuza (gwansang-server.onrender.com, Render’da barındırılır) bir istek gönderir. Bu istek yalnızca uygulama adını, platformu, ürün kimliğini, fiyatı ve mağaza sipariş numarasını içerir — adınızı, iletişim bilgilerinizi veya cihaz tanımlayıcılarını asla içermez. Sunucu bunu tek satır olarak geliştiricinin mesajlaşma uygulamasına (Telegram) iletir ve sipariş numarasını yalnızca yinelenen bildirimleri önlemek için kısa bir süre kullanır, saklamaz. iPhone bu isteği hiçbir zaman göndermez.</li>
+<li><strong>Satın alma bildirimi (yalnızca Android)</strong> — Android’de bir satın alma tamamlandığında uygulama, geliştiriciye “bir satış yapıldı” demek için sunucumuza (gwansang-server.onrender.com, Render’da barındırılır) bir istek gönderir. Bu istek yalnızca uygulama adını, platformu, satın alma türünü, ürün kimliğini, fiyatı ve mağaza sipariş numarasını içerir — adınızı, iletişim bilgilerinizi veya cihaz tanımlayıcılarını asla içermez. Sunucu yalnızca uygulama adını, ürünü ve fiyatı tek satır olarak geliştiricinin mesajlaşma uygulamasına (Telegram) iletir; sipariş numarası mesajlaşma uygulamasına gönderilmez. Sipariş numarası, yinelenen bildirimleri önlemek için sunucunun belleğinde kısa bir süre tutulur ve hiçbir veri tabanında saklanmaz. Ancak kötüye kullanım amaçlı istekleri fark edebilmek için sunucunun erişim günlüğü, sipariş numarasının ilk 24 karakterini, uygulamanın kullanıcı aracısını (user agent) ve IP adresinin ilk iki bölümünü (örn. 1.2.x.x) içeren tek bir satır tutar; bu satır Render’ın günlük saklama süresi dolduğunda otomatik olarak silinir. iPhone bu isteği hiçbir zaman göndermez.</li>
 </ul>
 <p>Bu isteklerin ulaştığı sunucular IP adresinizi ve erişim zamanını kaydedebilir; her sağlayıcı bu kayıtları kendi politikasına göre işler. Bir tabloyu paylaşmak, “Paylaş”a dokunduğunuzda yalnızca görseli ve bir uygulama bağlantısını cihazınızın paylaşım sayfasına verir; uygulama başka hiçbir şey göndermez.</p>
 
 <h2>6. Yalnızca cihazınızda saklanan veriler</h2>
-<p>İndirilen tablo listesi ve görsel dosyaları, altın kayıtlarınız (satın alınan altınlar, abonelik altınları, açılan hikâyeler), abonelik düzeyi, favoriler, ücretsiz okumalar, kaldığınız yerler, seçtiğiniz dil, altyazı boyutu, müzik ve bildirim ayarları ve ana ekran widget’ı için Bugünün Tablosu. Bunlar cihazınızda kalır ve uygulamayı sildiğinizde silinir. Hiçbiri sizi tanımlamaz.</p>
+<p>İndirilen tablo listesi ve görsel dosyaları, altın kayıtlarınız (satın alınan altınlar, abonelik altınları, açılan hikâyeler), abonelik düzeyi, favoriler, ücretsiz okumalar, kaldığınız yerler, seçtiğiniz dil, altyazı boyutu, müzik ve bildirim ayarları ve ana ekran widget’ı için Bugünün Tablosu, alınan son sunucu saati (abonelik altınlarının doğru tarihte verilmesi için), sizden uygulamayı puanlamanızı ne zaman istediğimize dair kayıt (ilk açılış tarihi, istek sayısı, son zaman), reklam sahtekârlığını önlemek için tutulan reklam dokunuşu kaydı ve indirilen reklam ayarlarının bir kopyası. Bunlar cihazınızda kalır ve uygulamayı sildiğinizde silinir. Hiçbiri sizi tanımlamaz.</p>
 <p>AEA, Birleşik Krallık ve İsviçre’de kişiselleştirilmiş reklamları kabul edip etmediğiniz (Bölüm 4) de cihazınızda saklanır.</p>
 
-<h2>7. Paylaşım, yurt dışına aktarım ve satış</h2>
+<h2>7. Paylaşım, veri işleyenler, yurt dışına aktarım ve satış</h2>
 <p>Hiçbir bilgiyi üçüncü taraflarla paylaşmayız veya satmayız. Ödemeler Apple ve Google tarafından kendi politikalarına göre işlenir. Ancak reklam ağının doğrudan cihazınızdan okuduğu değerler (Bölüm 4) o sağlayıcının yurt dışındaki sunucularına aktarılır.</p>
 <table>
 <tr><th>Alıcı</th><th>Veri</th><th>Amaç</th></tr>
@@ -60,26 +70,48 @@
 <tr><td>Meta Platforms, Inc. (Meta Audience Network)</td><td>Reklam tanımlayıcısı, cihaz/işletim sistemi/uygulama sürümü, yaklaşık ülke ve dil, reklam etkileşimleri</td><td>Reklam göstermek ve performanslarını ölçmek</td></tr>
 </table>
 <p>İsterseniz reklam tanımlayıcısının paylaşılmasını durdurmak için izlemeyi kapatabilirsiniz.</p>
+<p><strong>Veri işleyenler</strong> — Uygulama aşağıdaki şirketlerin sunucularında çalışır. Onlara kendimiz hiçbir kullanıcı verisi vermeyiz, ancak uygulama bağlandığında IP adresiniz ve erişim zamanınız onların günlüklerine kaydedilir ve satın alma bildirimi sunucusu Bölüm 5’teki değerleri alır; bu nedenle onları veri işleyen olarak listeliyoruz. Bu değerleri hizmetin işletilmesi dışında kullanmazlar ve kendi koşulları ile politikaları kapsamında korurlar.</p>
+<table>
+<tr><th>Veri işleyen (ülke)</th><th>Görev</th><th>Veri</th><th>Süre</th></tr>
+<tr><td>Cloudflare, Inc. (ABD)</td><td>Tablo ve hikâye dosyalarını iletmek, sunucu saatini yanıtlamak</td><td>IP adresi, erişim zamanı</td><td>Sağlayıcının günlük saklama süresi</td></tr>
+<tr><td>Netlify, Inc. (ABD)</td><td>Sürüm denetimi dosyasını iletmek</td><td>IP adresi, erişim zamanı</td><td>Sağlayıcının günlük saklama süresi</td></tr>
+<tr><td>650 Industries, Inc. (Expo, ABD)</td><td>Uygulama güncellemelerini iletmek</td><td>IP adresi, erişim zamanı, uygulama sürümü, cihaz türü</td><td>Sağlayıcının günlük saklama süresi</td></tr>
+<tr><td>Render Services, Inc. (ABD)</td><td>Satın alma bildirimi sunucusunu çalıştırmak (Android)</td><td>Bölüm 5’teki satın alma bildirimi değerleri ve sunucu günlüğü</td><td>Sağlayıcının günlük saklama süresi</td></tr>
+</table>
+<p><strong>Yurt dışına aktarım</strong> — Yukarıdaki şirketlerin ve Bölüm 4’teki reklam ağlarının ABD dahil yurt dışında sunucuları vardır. Uygulamayı kullanırken listelenen veriler gerektiğinde internet üzerinden (şifreli HTTPS) gönderilir ve yukarıda gösterilen sürelerce saklanır. Bu aktarımlar Kore Kişisel Verilerin Korunması Kanunu’nun 28-8(1)(3) maddesine (hizmetin yerine getirilmesi için gerekli, bu politikada açıklanan işleme ve saklama) dayanır; reklam tanımlayıcısı yalnızca izleme izniniz veya onayınızla kişiselleştirilmiş reklamlar için kullanılır. Bunu istemiyorsanız izlemeyi kapatın veya reklam kimliğinizi silin; uygulamayı kullanmadığınızda hiçbir şey gönderilmez. Ancak indirme olmadan yeni tabloları göremezsiniz. Her şirketin iletişim bilgileri kendi gizlilik politikasında bulunur.</p>
+
 
 <h2>8. Saklama ve silme</h2>
 <p>Hiçbir kullanıcı verisi tutmadığımız için silinmesini talep edebileceğiniz bir şey yoktur. Reklam ağının okuduğu değerler o sağlayıcının politikasına göre saklanır ve silinir. Cihazınızdaki veriler uygulamayı sildiğinizde silinir. Aldığımız e-postalar yalnızca yanıt vermek için gerektiği sürece saklanır, ardından silinir.</p>
+<p><strong>Verileri nasıl yok ediyoruz</strong> — Veriler, amacı gerçekleştikten sonra gecikmeden silinir. Destek e-postaları, yanıt verdikten sonra posta kutusundan silinir ve geri alınamaması için çöp kutusu boşaltılır. Satın alma bildirimi sunucusunun günlüğü Render’ın günlük saklama süresi dolunca otomatik olarak silinir; sunucu belleğinde tutulan sipariş numaraları sunucu yeniden başladığında kaybolur. Cihazınızdaki veriler uygulamayı sildiğinizde silinir. Kâğıt üzerinde hiçbir kişisel bilgi tutmayız ve başka kanunlar gereği ayrıca saklanan bir şey yoktur; satın alma kayıtları geçerli kanunlar ve kendi politikaları uyarınca Apple ve Google tarafından tutulur.</p>
 
-<h2>9. Çocuklar</h2>
-<p>Çocuklardan bilerek kişisel bilgi toplamayız. İzleme kapalıysa reklam tanımlayıcısı kişiselleştirilmiş reklamlar için kullanılmaz.</p>
+<h2>9. Güvenlik önlemleri</h2>
+<ul>
+<li><strong>İdari</strong> — Kişisel bilgileri yalnızca bir kişi, yani gizlilik sorumlusu işleyebilir ve yalnızca uygulamanın çalışması için gereken bilgileri toplarız.</li>
+<li><strong>Teknik</strong> — Uygulamanın gönderdiği her istek şifreli HTTPS üzerinden iletilir. Sunucularımızda kullanıcıların kişisel bilgilerini içeren bir veri tabanı yoktur. Satın alma bildirimi uç noktası anahtarı olmayan istekleri reddeder ve IP başına istek sayısını sınırlar; günlüğü yalnızca sipariş numarasının başını ve IP adresinin ilk iki bölümünü tutar.</li>
+<li><strong>Fiziksel</strong> — Kendimize ait bir sunucu odamız veya kâğıt kayıtlarımız yoktur; sunucular Bölüm 7’deki veri işleyenlerin tesislerinde çalışır.</li>
+</ul>
 
-<h2>10. Tabloların ve fotoğrafların kaynakları</h2>
+<h2>10. Çocuklar</h2>
+<p>Çocuklardan bilerek kişisel bilgi toplamayız. İzleme kapalıysa reklam tanımlayıcısı kişiselleştirilmiş reklamlar için kullanılmaz. 14 yaşından küçük bir çocuğun yasal vasisi, Bölüm 12’deki hakları çocuk adına kullanabilir.</p>
+
+<h2>11. Tabloların ve fotoğrafların kaynakları</h2>
 <p>Uygulamadaki tablolar, telif hakkı süresi dolmuş (kamu malı) eserlerin Wikimedia Commons’ta yayımlanmış sürümleridir. Müze turlarındaki mekân fotoğrafları serbest lisanslıdır (CC BY ve benzerleri) ve emeği geçenler ekranda gösterilir.</p>
 
-<h2>11. Haklarınız</h2>
+<h2>12. Haklarınız</h2>
 <p>Kişisel bilgilerinize erişim, bunların düzeltilmesi, silinmesi veya işlenmesinin durdurulmasını talep edebilirsiniz. Hiçbir kişisel bilgi tutmadığımız için talep edilecek bir şey yoktur ve cihazınızdaki verileri uygulamayı silerek istediğiniz zaman silebilirsiniz.</p>
+<p><strong>Haklarınızı nasıl kullanırsınız</strong> — Bölüm 14’teki adrese e-posta gönderin. Yasal vasi veya yetkilendirdiğiniz bir kişi de yetki mektubu ekleyerek sizin adınıza talepte bulunabilir. Talebi aldıktan sonra 10 gün içinde işlem yapar ve sonucu e-postayla bildiririz; reddeder veya geciktirirsek nedenini ve itiraz yolunu açıklarız. Bize gönderdiğiniz bir destek e-postası için e-postayla talepte bulunun; hemen gösterir, düzeltir veya sileriz.</p>
+<p><strong>Reklam tanımlayıcısından çıkma</strong> — iPhone: Ayarlar → Gizlilik ve Güvenlik → İzleme, ardından bu uygulamayı kapatın (veya “Uygulamaların İzleme İsteğinde Bulunmasına İzin Ver” seçeneğini kapatın). Ayrıca Ayarlar → Gizlilik ve Güvenlik → Apple Reklamcılığı altında Kişiselleştirilmiş Reklamlar’ı kapatabilirsiniz. Android: Ayarlar → Gizlilik (veya Google) → Reklamlar → Reklam kimliğini sil. AEA, Birleşik Krallık ve İsviçre’de bunu uygulamanın Ayarlar → Kişiselleştirilmiş reklamlar bölümünden de değiştirebilirsiniz. Abonelerin uygulaması reklam ağlarına bağlanmaz.</p>
+<p><strong>Veri taşınabilirliği</strong> — Hiçbir kullanıcı verisi tutmadığımız için başka bir yere aktarılacak bir şey yoktur.</p>
+<p><strong>Otomatik kararlar</strong> — Sizi etkileyen hiçbir kararı tamamen otomatik yollarla vermeyiz (Kore Kişisel Verilerin Korunması Kanunu madde 37-2). Bir reklam ağının hangi reklamı göstereceği o ağın politikasına bağlıdır.</p>
 
-<h2>12. Değişiklikler</h2>
-<p>Bu politika değişirse bu sayfadaki yürürlük tarihini güncelleriz. Değiştirilen politika burada yayımlandığı gün yürürlüğe girer.</p>
+<h2>13. Değişiklikler</h2>
+<p>Bu politika değişirse bu sayfadaki yürürlük tarihini güncelleriz. Değiştirilen politika burada yayımlandığı gün yürürlüğe girer. Önceki yürürlük tarihi: 18 Kasım 2026. Önceki sürümler, bu politikayı barındıran herkese açık deponun geçmişinde görülebilir (github.com/wingoblin/policy).</p>
 
-<h2>13. İletişim</h2>
-<p>Geliştirici: Nemo Factory<br />Gizlilik sorumlusu: uygulama geliştiricisi<br />İletişim: contact@nemofactory.co.kr</p>
+<h2>14. İletişim</h2>
+<p>Geliştirici: Nemo Factory<br />Gizlilik sorumlusu: Nemo Factory<br />Erişim talepleri ve şikâyetler: ayrı bir birim yoktur; bunları gizlilik sorumlusu aşağıdaki e-posta adresinden doğrudan alır ve ele alır<br />İletişim: contact@nemofactory.co.kr</p>
 
-<h2>14. Şikâyet başvuru yerleri</h2>
+<h2>15. Şikâyet başvuru yerleri</h2>
 <p>Danışmaya ihtiyaç duyarsanız veya bir gizlilik ihlalini bildirmek isterseniz aşağıdaki Kore kurumlarına başvurabilirsiniz.</p>
 <ul>
 <li>Gizlilik İhlali Bildirim Merkezi (KISA) — privacy.kisa.or.kr / 118</li>
