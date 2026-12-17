@@ -1,12 +1,12 @@
 <h1>Deep Galaxy — Privacy Policy</h1>
 
-<p><strong>Effective:</strong> November 28, 2026<br /><strong>Contact:</strong> contact@nemofactory.co.kr</p>
+<p><strong>Effective:</strong> December 17, 2026<br /><strong>Contact:</strong> contact@nemofactory.co.kr</p>
 
 <h2>1. Personal information we collect</h2>
 <p>Deep Galaxy is operated by Nemo Factory (네모팩토리), Republic of Korea; representative and privacy contact: Nemo Factory (contact@nemofactory.co.kr). There are no accounts, sign-in or separate usage analytics tools. We process Android purchase notifications and request logs (section 5), and your email address, message and attachments when you contact us. Ad SDKs collect identifiers, device information, approximate location, ad interactions and diagnostics (section 4). We do not receive card numbers or passwords.</p>
 
 <h2>2. What is stored on your device only</h2>
-<p>The device stores language, music, viewing mode, vehicle, Pro status, ad consent, misuse protection, remote settings, first launch and tutorial flags, and launch days, visited celestial-body IDs and app version for rating requests. These usage records are not sent to our server. Clear them in Android Settings → Apps → Deep Galaxy → Storage → Clear data. Uninstalling removes local data, but OS backup restoration may restore settings. Store purchase history remains separate.</p>
+<p>The device stores language, music, viewing mode, vehicle, Pro status, ad consent, misuse protection, remote settings, first launch and tutorial flags, and for timing rating requests, the total time spent at certain celestial bodies and the date of the last request. These usage records are not sent to our server. Clear them in Android Settings → Apps → Deep Galaxy → Storage → Clear data. Uninstalling removes local data, but OS backup restoration may restore settings. Store purchase history remains separate.</p>
 
 <h2>3. Permissions</h2>
 <table>
@@ -19,7 +19,7 @@
 
 <h2>4. Ads and payments</h2>
 <ul>
-<li><strong>Ads appear in one place only</strong> — a <strong>rewarded video ad</strong> that plays <strong>only when you choose "Watch an ad"</strong> yourself on the way to a free destination (the Sun, Mercury, Venus, Earth, the Moon, Mars, Jupiter and Jupiter's moons). If you watch it to the end, you go there. There are no ads that pop up by themselves when you open the app or move between screens, and no banner ads.</li>
+<li><strong>There are two kinds of ads</strong> — (1) <strong>Rewarded video ads</strong>: played <strong>only when you choose "Watch an ad"</strong> to visit a free body (the Sun, the Moon, Mercury, Venus, Mars, Jupiter and Saturn); watch to the end and you fly there. (2) <strong>Interstitial ads</strong>: for users who have not bought Space Pro, when you open a body's cross-section or tap the button that switches between observation mode and flight mode, a full-screen ad shows once if one has already been loaded, and then the app moves on. If none is loaded, the app moves on right away without waiting. There are no banner ads.</li>
 <li><strong>Ad network</strong> — ads are shown through Unity's <strong>LevelPlay (formerly ironSource)</strong>; the ad partners are <strong>Unity Ads</strong>, <strong>Liftoff</strong> and <strong>Meta Audience Network</strong>.</li>
 <li><strong>What they read</strong> — the advertising identifier (IDFA, IDFV / Android Advertising ID, App Set ID), device information such as device, OS, app version and language, approximate country and city inferred from your IP address, records of ads viewed and tapped, and logs of the ad code's behavior. <strong>Ad networks read these directly from your device; we never receive or keep them.</strong></li>
 <li><strong>Installed apps</strong> (Android) — the advertising providers' code can check which apps are installed on the device, to count whether an ad led to an install and to avoid showing ads for apps you already have.</li>
@@ -33,8 +33,8 @@
 
 <h2>5. Every request the app sends out</h2>
 <ul>
-<li><strong>App status file</strong> — when the app starts, it reads one small file on our website (hosted on Netlify) to check whether your version must be updated, along with ad settings (a value used when ads must be switched off urgently). The request <strong>only downloads the file and carries no values about you.</strong> As with any web page, the hosting server's logs may record the connecting IP address. Without a connection the check is skipped.</li>
-<li><strong>Ad requests</strong> — for users who have not bought Space Pro, the app connects to the ad network when it opens and loads an ad in advance when the window where you can choose an ad opens (section 4). After you buy Space Pro, the app no longer connects to the ad network.</li>
+<li><strong>App status file</strong> — when the app starts, it reads one small file on our website (hosted on Netlify) to check whether your version must be updated, along with ad settings (a value used when ads must be switched off urgently). The request <strong>only downloads the file and carries no values about you.</strong> As with any web page, the hosting server's logs may record the connecting IP address. Without a connection the check is skipped. Just before an ad spot opens, the app may also send a short check to the same file to see whether the internet is reachable; this carries no values about you either.</li>
+<li><strong>Ad requests</strong> — for users who have not bought Space Pro, the app connects to the ad network when it opens and loads the next rewarded and interstitial ads in advance while you use the app (section 4). After you buy Space Pro, the app no longer connects to the ad network.</li>
 <li><strong>Store payments</strong> — the app talks to the App Store or Google Play on your device to show prices, make purchases and restore them.</li>
 <li><strong>Purchase notification (Android only)</strong> — on Android, the moment a payment completes, the app sends one request to our server to tell the developer "one was sold." It carries only the <strong>app name, platform, product (name and ID), amount, time of payment and purchase token</strong> (the value Google Play attaches to this payment); no name, contact details or device identifier. The server forwards this as one line to the developer's messenger. The purchase token is used only briefly to avoid sending the same notification twice and is not stored separately. The server's logs may record part of the connecting IP address, information about the connecting software and the beginning of the purchase token. This request is not sent on iPhone.</li>
 <li><strong>Links you tap yourself</strong> — "Rate the app" (the App Store or Google Play), "Privacy Policy" (this page, GitHub Pages) and "Contact" (your mail app) open on your device; from there that service's own policy applies.</li>
@@ -48,9 +48,12 @@
 <tr><td>Unity Technologies (LevelPlay / ironSource · Unity Ads), Liftoff, Meta Platforms, Inc. (Meta Audience Network)</td><td>Advertising identifier, device / OS / app version, approximate country and language, ad interactions, installed apps (Android)</td><td>Showing ads, measuring performance and preventing ad fraud</td></tr>
 </table>
 <p>If you do not want this, turn off tracking on iPhone, or delete your Advertising ID on Android, to stop the advertising identifier from being provided (section 4).</p>
+<p><strong>Processors and transfers abroad</strong> — Render (purchase-notification server), Netlify (app status file) and GitHub Pages (this policy) run servers on our behalf as processors, on servers outside Korea such as in the United States. Purchase notifications are sent over HTTPS when an Android payment completes and are relayed through the developer's messenger (Telegram). If you do not want this transfer, do not make purchases on Android.</p>
 
 <h2>7. Retention and deletion</h2>
 <p>Local data remains until cleared. Contact emails are kept while needed to answer and resolve the issue, then deleted. Purchase-token deduplication uses server memory, with up to 500 entries, evicted oldest-first or cleared on restart. This does not delete server logs or messenger notifications. Logs serve operations and security; notifications serve purchase checks and support while needed. Provider records also follow their retention and deletion policies. Legally required records remain for the required period. Email us to request deletion of data we hold. Resetting an ad ID, uninstalling or buying Pro does not erase transmitted data. Request ad-data deletion from ad providers; we can help direct your request. App-status and purchase-notification requests use HTTPS.</p>
+<p><strong>How data is destroyed</strong> — information whose retention period has ended or whose purpose has been met is deleted without delay. Contact emails are permanently deleted from the mailbox, and purchase tokens in server memory disappear when replaced or when the server restarts. We do not create paper records. Information that the law requires us to keep is stored separately from other data only for that period and then deleted.</p>
+<p><strong>Security measures</strong> — we keep the information we handle to a minimum, encrypt every transfer with HTTPS, and only the operator can access the mail and server accounts. The purchase-notification server accepts only requests carrying the app's secret value. If we learn that personal information has been leaked, forged, altered or damaged, or may have been, we will notify the affected users without delay of the items, circumstances, ways to reduce harm, how to seek remedies (including compensation and dispute mediation) and whom to contact, and report it as the law requires.</p>
 
 <h2>8. Images and data</h2>
 <p>Planet and moon maps and star data come from Solar System Scope (CC BY 4.0), NASA and USGS (public domain) and the HYG Database (CC BY-SA 4.0). Full credits are in the app under Settings › Credits.</p>
@@ -60,12 +63,13 @@
 
 <h2>10. Your rights</h2>
 <p>Email us below to request access, correction, deletion, restriction, consent withdrawal, portability or objection as provided by applicable law. We request only the minimum information needed to locate records and explain any legal retention exception. No accounts are created, so there is no account-deletion procedure.</p>
+<p>Requests are received at the email below. We act on them within 10 days of receipt or tell you why it will take longer. If we refuse or limit a request under the law, we tell you why and how to object. A legal representative or someone you authorize may also make a request with a power of attorney, and the legal guardian of a child under 14 has the same rights over the child's information. We do not make automated decisions, do not process sensitive, unique identification or pseudonymized information, and hold no information subject to data-transfer (portability) requests under Korean law.</p>
 
 <h2>11. Changes to this policy</h2>
 <p>If this policy changes, we will update the effective date on this page. The revised policy takes effect on the day it is posted on this page.</p>
 
 <h2>12. Contact</h2>
-<p>Nemo Factory (네모팩토리) · Republic of Korea</p>
+<p>Privacy officer and access-request desk: Nemo Factory (네모팩토리), Republic of Korea. As the business owner, Nemo Factory bears final responsibility for protecting personal information.</p>
 <p><a href="mailto:contact@nemofactory.co.kr">contact@nemofactory.co.kr</a></p>
 
 <h2>13. Remedies</h2>
