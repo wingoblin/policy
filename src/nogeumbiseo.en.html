@@ -1,11 +1,19 @@
 <h1>Tovo — Privacy Policy</h1>
 
-<p><strong>Effective date:</strong> November 18, 2026 (revised)<br />
-<strong>Previous effective date:</strong> October 21, 2026<br />
+<p><strong>Effective date:</strong> December 17, 2026<br />
 <strong>Contact:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>In one line</strong><br />
 Tovo collects no personal data. There is no account and no sign-in, and <strong>recording, transcription and summarisation all happen entirely on your device.</strong> Neither the audio you record nor the text it produces <strong>ever reaches us</strong> (your own device backup is the one exception — see section 2).</p>
+
+<h2>At a glance</h2>
+<table>
+<tr><th>Data</th><th>Purpose</th><th>When and how</th><th>Kept</th></tr>
+<tr><td>Support email (your email address and what you write, plus the app version and OS in the subject)</td><td>Replying to you, improving the app</td><td>Only when you send us an email (section 10)</td><td>Up to 3 years after the reply (section 11)</td></tr>
+<tr><td>Advertising identifier (if you allow tracking), device information, approximate region guessed from IP, ads viewed or tapped</td><td>Showing ads, measuring them, preventing ad fraud</td><td>Read directly from your device by the ad providers in builds with ads (section 5)</td><td>Under each ad provider's policy</td></tr>
+<tr><td>IP address and access time (server logs)</td><td>Delivering AI model files and the app status file</td><td>Automatically when the app downloads files (section 3)</td><td>Under each provider's policy</td></tr>
+</table>
+<p>Recordings, transcripts, summaries, notes and photos are not in this table — they never leave your device, so we do not process them (section 2). We process support emails to answer your request, and access logs because they are needed to provide the features you ask for (model download, running the app) (Korean Personal Information Protection Act, Article 15(1)(4)). The advertising identifier is used for personalised ads only if you allow tracking (iPhone) or accept personalised ads (Europe). We do not process sensitive data or unique identifiers such as national ID numbers.</p>
 
 <h2>1. Personal data we collect</h2>
 
@@ -28,6 +36,7 @@ Tovo collects no personal data. There is no account and no sign-in, and <strong>
 <li><strong>Time last confirmed</strong> — the server time that comes back with the app status file in section 3. It is used to count when your weekly allowance refills; it says nothing about you.</li>
 <li><strong>Ad-protection record</strong> — the time an ad was accidentally tapped, and the times and counts of ads shown. These are used to briefly hide an ad after a mis-tap and to avoid showing ads too often (section 5).</li>
 <li><strong>Copy of the ad settings</strong> — the ad configuration received from the app status file in section 3 (which ad slots to use, whether to turn ads off) is written to the device so the app still works from the last known settings when offline. It contains nothing about you.</li>
+<li><strong>Record of rating requests</strong> — the first launch date, how many times the rating prompt was shown, and when it was last shown. This keeps us from asking too often.</li>
 <li><strong>Ad consent choice</strong> — in the EEA, the UK and Switzerland, whether you accepted or declined personalised ads (section 5).</li>
 </ul>
 
@@ -120,16 +129,25 @@ Tovo collects no personal data. There is no account and no sign-in, and <strong>
 
 <p><strong>Exporting a recording needs no permission.</strong> You pick the destination app yourself in the system share sheet; the app never sends it anywhere on your behalf (section 3).</p>
 
-<h2>8. International transfers</h2>
+<h2>8. Processors and international transfers</h2>
 
-<p>We do not transfer your data abroad ourselves. In the following cases, however, your device communicates <strong>directly</strong> with servers outside your country, so some data is processed abroad at that moment:</p>
+<p><strong>Processors</strong> — The app uses the servers of the companies below. We do not hand them any user data ourselves, but when the app connects, your IP address and access time are recorded in their logs, so we list them as processors. They do not use these values outside running the service and protect them under their own terms and policies.</p>
+
+<table>
+<tr><th>Processor (country)</th><th>Task</th><th>Data</th><th>Period</th></tr>
+<tr><td>Hugging Face, Inc. (USA)</td><td>Delivering AI model files</td><td>IP address, access time</td><td>Provider's log retention period</td></tr>
+<tr><td>Netlify, Inc. (USA)</td><td>Delivering the app status file</td><td>IP address, access time</td><td>Provider's log retention period</td></tr>
+</table>
+
+<p><strong>International transfers</strong> — We do not transfer your data abroad ourselves. In the following cases, however, your device communicates <strong>directly</strong> with servers outside your country, so some data is processed abroad at that moment:</p>
 
 <ul>
 <li><strong>Recipients and data</strong> — Hugging Face, Inc. (AI model file hosting): connection IP. Unity Technologies, Liftoff Mobile, Inc. and Meta Platforms, Inc. (advertising): the values in section 5. Netlify, Inc. (app status file hosting): connection IP. Apple Inc. (App Store payment and purchase restore): the exchange goes through your store account and Apple decides what it carries; we neither receive nor see it. <strong>Your recordings, transcripts, summaries, and any personal details are included in none of these.</strong></li>
 <li><strong>Countries</strong> — the United States and wherever each provider operates its servers.</li>
 <li><strong>When and how</strong> — over the network when a model is downloaded, when the app launches (status file), when an ad is shown, and when you pay or restore a purchase or the app checks which paid option to show you.</li>
 <li><strong>Purpose and retention</strong> — file delivery, ad serving and measurement. Retention follows each provider's own policy (links in section 5).</li>
-<li><strong>How to refuse</strong> — decline tracking or reset the advertising identifier and it is not passed on; purchase Pro and no banner request is made at all; delete the app and every transfer stops.</li>
+<li><strong>How to refuse</strong> — decline tracking or reset the advertising identifier and it is not passed on; purchase Pro and no banner request is made at all; delete the app and every transfer stops. Without the models, however, transcription and summaries cannot be used.</li>
+<li><strong>Legal basis</strong> — Article 28-8(1)(3) of the Korean Personal Information Protection Act (outsourcing and storage needed to provide the service, disclosed in this policy); the advertising identifier is used for personalised ads only with your tracking permission or consent. Everything is sent over encrypted HTTPS. Each company's contact details are in its privacy policy.</li>
 </ul>
 
 <h2>9. Sharing</h2>
@@ -144,21 +162,39 @@ Tovo collects no personal data. There is no account and no sign-in, and <strong>
 
 <p>We collect no personal data, so there is no retention period. Everything in section 2 stays on your device and disappears the moment you delete the app. Contact emails (section 10) are kept for at most 3 years after the reply, then deleted.</p>
 
-<h2>12. Security</h2>
+<p><strong>How we destroy data</strong> — When the retention period ends, contact emails are deleted from the mailbox without delay and the trash is emptied so they cannot be recovered. Data on your device is deleted when you remove it in the app or delete the app. We keep no personal information on paper, and none is kept separately under other laws; purchase records are kept by Apple under the applicable laws and its own policies.</p>
 
-<p>This app has no server that receives your data. <strong>Not creating a place for a leak to happen</strong> is this app's security measure. Every request the app makes (section 3) goes over an encrypted connection (HTTPS).</p>
+<h2>12. Security measures</h2>
+
+<p>This app has no server that receives your data. <strong>Not creating a place for a leak to happen</strong> is this app's security measure.</p>
+
+<ul>
+<li><strong>Administrative</strong> — Only the privacy officer can handle contact emails, and the app handles only what its features need.</li>
+<li><strong>Technical</strong> — Recordings, transcripts and summaries are processed only on your device. Every request the app makes (section 3) goes over an encrypted connection (HTTPS). We have no server or database holding users' personal information.</li>
+<li><strong>Physical</strong> — We have no server room or paper records of our own; file delivery runs in the facilities of the companies in section 8.</li>
+</ul>
 
 <h2>13. Your rights</h2>
 
 <p>Recordings, transcripts and summaries — along with <strong>notes, photos and labels</strong> — can be deleted one by one inside the app, and deleting the app removes everything. No separate deletion request is needed. <strong>Microphone, photo library, camera and tracking</strong> permissions can be withdrawn at any time in your device settings; withdrawing them leaves anything you already saved untouched.</p>
 
+<p>The only data we hold is any email you send us; under the Korean Personal Information Protection Act you can ask to see, correct or delete it, or to stop its processing.</p>
+
+<p><strong>How to exercise your rights</strong> — Email us at the address in section 15. A legal guardian or someone you authorise may also ask on your behalf by attaching a letter of authorisation. We act within 10 days of receiving the request and tell you the result by email; if we refuse or delay, we explain why and how to object.</p>
+
+<p><strong>Opting out of the advertising identifier</strong> — Settings → Privacy &amp; Security → Tracking, then turn off this app (or "Allow Apps to Request to Track"). You can also turn off Personalised Ads under Settings → Privacy &amp; Security → Apple Advertising. In the EEA, the UK and Switzerland you can also change this under the app's Settings &gt; Ad privacy.</p>
+
+<p><strong>Data portability</strong> — We keep no user data, so there is nothing to transfer elsewhere. You can take your recordings out yourself with ⋯ &gt; Share in the list (section 3).</p>
+
+<p><strong>Automated decisions</strong> — We make no decisions affecting you by fully automated means (Article 37-2 of the Korean Personal Information Protection Act). The on-device AI only transcribes and summarises recordings you choose; which ad an ad provider shows follows that provider's policy.</p>
+
 <h2>14. Children</h2>
 
-<p>The app is not directed at children under 14, and we do not knowingly collect their data.</p>
+<p>The app is not directed at children under 14, and we do not knowingly collect their data. The legal guardian of a child under 14 may exercise the rights in section 13 on the child's behalf.</p>
 
 <h2>15. Data protection contact</h2>
 
-<p>Nemo Factory (independent developer)<br />contact@nemofactory.co.kr</p>
+<p>Developer: Nemo Factory<br />Privacy officer: Nemo Factory<br />Access requests and complaints: contact@nemofactory.co.kr<br />Contact: contact@nemofactory.co.kr</p>
 
 <p>Questions or complaints about privacy sent to that address are answered without delay.</p>
 
@@ -168,7 +204,9 @@ Tovo collects no personal data. There is no account and no sign-in, and <strong>
 
 <h2>17. Changes</h2>
 
-<p>If this policy changes, this page is updated together with a new effective date.</p>
+<p>If this policy changes, we will update the effective date on this page. The revised policy takes effect from the day it is posted here.</p>
+
+<p>Previous effective dates: November 18, 2026; October 21, 2026. Earlier versions can be seen in the history of the public repository that hosts this policy (github.com/wingoblin/policy).</p>
 
 <p>Nemo Factory</p>
 
@@ -176,11 +214,11 @@ Tovo collects no personal data. There is no account and no sign-in, and <strong>
 <p>This section applies if you are in the European Economic Area, the United Kingdom or Switzerland. It adds to the sections above.</p>
 <ul>
 <li><strong>Who is responsible</strong> — Nemo Factory (Republic of Korea) is the controller for the little we process ourselves. Contact: <a href="mailto:contact@nemofactory.co.kr">contact@nemofactory.co.kr</a>. The Republic of Korea is covered by adequacy decisions of the European Commission and the United Kingdom.</li>
-<li><strong>What we process and on what basis</strong> — data kept only on your device is not processed by us. If you email us, we use your message only to answer you (our legitimate interest, Art. 6(1)(f) GDPR) and keep it only as long as described above. Purchases are handled by Apple and Google as separate controllers; the app checks your purchase with the store to unlock what you bought (performance of a contract, Art. 6(1)(b)).</li>
+<li><strong>What we process and on what basis</strong> — data kept only on your device is not processed by us. If you email us, we use your message only to answer you (our legitimate interest, Art. 6(1)(f) GDPR) and keep it only as long as described above. Purchases are handled by Apple as a separate controller; the app checks your purchase with the store to unlock what you bought (performance of a contract, Art. 6(1)(b)).</li>
 <li><strong>Ads</strong> — personalised ads are shown only with your consent (Art. 6(1)(a)); non-personalised ads and protection against ad fraud rely on our legitimate interest (Art. 6(1)(f)). The ad networks named above process this data as independent controllers under their own policies. You can withdraw your consent at any time with the ad privacy option in the app described above; withdrawal does not affect processing before it.</li>
 <li><strong>Your rights</strong> — you can ask for access, rectification, erasure, restriction of processing and data portability, and you can object to processing based on our legitimate interest. Email us and we will reply within one month. Because we hold almost nothing that identifies you, we may not be able to find data linked to you. For advertising data, reset your device's advertising identifier or contact the ad networks directly.</li>
 <li><strong>No automated decisions</strong> — we make no decisions with legal or similarly significant effects based solely on automated processing.</li>
 <li><strong>Children</strong> — if you are under the age at which your country requires a parent's consent for online services (between 13 and 16 in the EEA, 13 in the UK), do not accept personalised ads without a parent's permission. If we learn that we hold a child's data without such consent, we delete it.</li>
-<li><strong>Transfers</strong> — the ad networks, Apple and Google may transfer data outside your country, including to the United States, under their own safeguards such as the EU–US Data Privacy Framework or Standard Contractual Clauses.</li>
+<li><strong>Transfers</strong> — the ad networks and Apple may transfer data outside your country, including to the United States, under their own safeguards such as the EU–US Data Privacy Framework or Standard Contractual Clauses.</li>
 <li><strong>Complaints</strong> — you can complain to the data protection authority of the country where you live or work.</li>
 </ul>
