@@ -1,8 +1,18 @@
 <h1>Tingle — Gizlilik Politikası</h1>
 
-<p><strong>Yürürlük tarihi:</strong> 25 Kasım 2026<br /><strong>İletişim:</strong> contact@nemofactory.co.kr</p>
+<p><strong>Yürürlük tarihi:</strong> 17 Aralık 2026<br /><strong>İletişim:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>Tek satırda</strong><br />Tingle’da üyelik ve giriş yoktur; adınız veya iletişim bilgileriniz gibi kişisel bilgiler istenmez. <strong>Tingle klavyesiyle yazdığınız metin hiçbir zaman kaydedilmez ve hiçbir yere gönderilmez.</strong> <strong>Ödüllü reklam</strong> yalnızca ödeme ekranında kendiniz seçtiğinizde oynatılır; reklam ağının neleri okuduğu <strong>Bölüm 5</strong>’te açıklanmıştır. Analiz aracı yoktur.</p>
+
+<h2>Bir bakışta</h2>
+<table>
+<tr><th>Veri</th><th>Amaç</th><th>Ne zaman ve nasıl</th><th>Saklama</th></tr>
+<tr><td>Destek e-postası (e-posta adresiniz ve yazdıklarınız)</td><td>Size yanıt vermek</td><td>Yalnızca bize e-posta gönderdiğinizde</td><td>Yanıt verdikten sonra silinir (Bölüm 9)</td></tr>
+<tr><td>Reklam kimliği, cihaz bilgileri, IP adresinden tahmin edilen yaklaşık bölge, izlenen veya dokunulan reklamlar (Android’de ayrıca yüklü uygulama bilgileri)</td><td>Reklam göstermek, ölçmek ve reklam dolandırıcılığını önlemek</td><td>Satın alma yapmamış kullanıcıların cihazından reklam ağı tarafından doğrudan okunur (Bölüm 5)</td><td>Her reklam ağının politikasına göre</td></tr>
+<tr><td>Satın alma bildirimi: satın alma türü, ürün kimliği, tutar, mağaza sipariş numarası; sunucu kaydında sipariş numarasının başı, uygulamanın kullanıcı aracısı (user agent) ve IP adresinin ilk iki bölümü</td><td>Satış bildirimi, yinelenen bildirimleri ayıklamak, kötüye kullanım amaçlı istekleri fark etmek</td><td>Android’de ödeme tamamlandığında otomatik olarak (Bölüm 6)</td><td>Sunucu kaydı saklama süresi dolunca otomatik silinir</td></tr>
+<tr><td>IP adresi ve erişim zamanı (sunucu kayıtları)</td><td>Sürüm kontrolü ve güncellemelerin sunulması</td><td>Uygulama dosya çektiğinde otomatik olarak (Bölüm 6)</td><td>Her sağlayıcının politikasına göre</td></tr>
+</table>
+<p>Destek e-postalarını talebinize yanıt vermek için; satın alma bildirimlerini ve erişim kayıtlarını ise hizmetin ve istediğiniz satın alımların sunulması için gerekli olduğundan işleriz (Kore Kişisel Verilerin Korunması Kanunu md. 15/1(4)). Reklam kimliği, kişiselleştirilmiş reklamlar için yalnızca izlemeye izin verirseniz (iPhone) veya kişiselleştirilmiş reklamları kabul ederseniz (Avrupa) kullanılır. Klavyeyle yazdığınız metni, hassas verileri veya kimlik numarası gibi benzersiz tanımlayıcıları hiçbir zaman işlemeyiz.</p>
 
 <h2>1. Topladığımız kişisel veriler</h2>
 <p><strong>Hiçbirini toplamıyoruz.</strong> Adınız, iletişim bilgileriniz, e-postanız veya fotoğraflarınız gibi hiçbir kişisel veri bize ulaşmaz. Hesap olmadığı için üyelik ve giriş de yoktur.</p>
@@ -44,43 +54,65 @@
 <li><strong>Uygulama güncelleme kontrolü (Expo):</strong> uygulama açıldığında Expo güncelleme sunucusuna yeni bir ekran güncellemesi olup olmadığını sorar. Kişisel bilgi içermez; IP adresiniz o sunucunun günlüklerinde kalabilir.</li>
 <li><strong>Reklam istekleri:</strong> düğmeye dokunur dokunmaz reklamın oynatılabilmesi için satın alma yapmamış kullanıcılar uygulama açıldığında reklam ağına bağlanır ve bir reklamı önceden yükler (Bölüm 5). Satın alma yaptıktan sonra uygulama artık reklam ağına bağlanmaz.</li>
 <li><strong>Mağaza ödemeleri:</strong> uygulama, fiyatları göstermek ve satın alma yapmak için cihazınızda App Store veya Google Play ile iletişim kurar.</li>
-<li><strong>Satın alma bildirimi (yalnızca Android):</strong> Android’de bir ödeme tamamlandığı anda uygulama, geliştiriciye “bir tane satıldı” bilgisini vermek için sunucumuza (<code>gwansang-server.onrender.com</code>, Render üzerinde barındırılır) bir istek gönderir. Bu istek yalnızca <strong>uygulama adı, platform, ürün kimliği, tutar ve mağaza sipariş numarasını</strong> içerir; ad, iletişim bilgisi, cihaz tanımlayıcısı veya yazılan metin içermez. Sunucu bunu geliştiricinin mesajlaşma uygulamasına (Telegram) tek satır olarak iletir, sipariş numarasını yalnızca aynı bildirimin iki kez gönderilmesini önlemek için kısa süre kullanır ve saklamaz. Bu istek iPhone’da gönderilmez.</li>
+<li><strong>Satın alma bildirimi (yalnızca Android):</strong> Android’de bir ödeme tamamlandığı anda uygulama, geliştiriciye “bir tane satıldı” bilgisini vermek için sunucumuza (<code>gwansang-server.onrender.com</code>, Render üzerinde barındırılır) bir istek gönderir. Bu istek yalnızca <strong>uygulama adı, platform, satın alma türü, ürün kimliği, tutar ve mağaza sipariş numarasını</strong> içerir; ad, iletişim bilgisi, cihaz tanımlayıcısı veya yazılan metin içermez. Sunucu yalnızca uygulama adını, ürünü ve tutarı geliştiricinin mesajlaşma uygulamasına (Telegram) tek satır olarak iletir; sipariş numarası mesajlaşma uygulamasına gönderilmez. Sipariş numarası, aynı bildirimin iki kez gönderilmesini önlemek için sunucunun belleğinde kısa süre tutulur ve hiçbir veri tabanında saklanmaz. Ancak kötüye kullanım amaçlı istekleri fark etmek için sunucunun erişim kaydında sipariş numarasının ilk 24 karakteri, uygulamanın kullanıcı aracısı (user agent) ve IP adresinin ilk iki bölümü (ör. 1.2.x.x) tek satır olarak tutulur; Render’ın kayıt saklama süresi dolunca otomatik silinir. Bu istek iPhone’da gönderilmez.</li>
 </ul>
 
 <h2>7. Yalnızca cihazınızda saklananlar</h2>
-<p>Seçtiğiniz ses, tuş başlığı rengi ve şekli, klavye düzeni (Korece Dubeolsik, Cheonjiin, Danmoeum), titreşim ve tuşu bırakma sesinin açık/kapalı durumu, seçtiğiniz dil, erişim durumu (abonelik, ömür boyu erişim veya ücretsiz kullanımın ne zaman bittiği), kişiselleştirilmiş reklam onayı tercihiniz (AEA, Birleşik Krallık ve İsviçre’de kabul edip etmediğiniz) ve reklamların kötüye kullanımına karşı koruma kaydı (kısa sürede art arda dokunulduğunda reklamları kısa bir süre duraklatmak için kullanılan birkaç zaman damgası). Bunlar yalnızca cihazda (uygulama ile klavyenin paylaştığı depolama alanında) kalır ve <strong>uygulamayı sildiğinizde silinir.</strong> Hiçbiri sizi tanımlamaz. Ses düzeyi ve boşluk tuşuna yazılan metin (uygulama ayarlarında kendiniz yazdığınız tek satır) da yalnızca aynı yerde saklanır; reklam ağlarına veya bize gönderilmez.</p>
+<p>Seçtiğiniz ses, tuş başlığı rengi ve şekli, klavye düzeni (Korece Dubeolsik, Cheonjiin, Danmoeum), titreşim ve tuşu bırakma sesinin açık/kapalı durumu, seçtiğiniz dil, erişim durumu (abonelik, ömür boyu erişim veya ücretsiz kullanımın ne zaman bittiği), kişiselleştirilmiş reklam onayı tercihiniz (AEA, Birleşik Krallık ve İsviçre’de kabul edip etmediğiniz) ve reklamların kötüye kullanımına karşı koruma kaydı (kısa sürede art arda dokunulduğunda reklamları kısa bir süre duraklatmak için kullanılan birkaç zaman damgası), indirilen reklam ayarlarının bir kopyası ve uygulamayı değerlendirmenizi istediğimiz zamanların kaydı (ilk açılış tarihi, istek sayısı, son istek zamanı). Bunlar yalnızca cihazda (uygulama ile klavyenin paylaştığı depolama alanında) kalır ve <strong>uygulamayı sildiğinizde silinir.</strong> Hiçbiri sizi tanımlamaz. Ses düzeyi ve boşluk tuşuna yazılan metin (uygulama ayarlarında kendiniz yazdığınız tek satır) da yalnızca aynı yerde saklanır; reklam ağlarına veya bize gönderilmez.</p>
 
-<h2>8. Paylaşım, yurt dışına aktarım, satış</h2>
+<h2>8. Paylaşım, işleyenler, yurt dışına aktarım, satış</h2>
 <p>Hiçbir bilgiyi üçüncü taraflara aktarmaz veya satmayız. Ödemeler, kendi politikaları çerçevesinde doğrudan Apple ve Google tarafından işlenir. Ancak reklam ağlarının doğrudan cihazınızdan okuduğu değerler (Bölüm 5) bu şirketlerin yurt dışındaki sunucularına gönderilir.</p>
 <table>
 <tr><th>Alıcı</th><th>Veriler</th><th>Amaç</th></tr>
 <tr><td>Unity Technologies (LevelPlay / ironSource · Unity Ads), Liftoff (Vungle), Meta Platforms, Inc. (Meta Audience Network) ve aracılık edilen reklam ağları</td><td>Reklam kimliği, cihaz / işletim sistemi / uygulama sürümü, yaklaşık ülke ve dil, reklam etkileşimleri</td><td>Reklam göstermek ve performansı ölçmek</td></tr>
 </table>
 <p>Bunu istemiyorsanız, reklam kimliğinin sağlanmasını durdurmak için izlemeyi kapatın.</p>
+<p><strong>İşleyenler</strong> — Uygulama aşağıdaki şirketlerin sunucularında çalışır. Onlara kendimiz hiçbir kullanıcı verisi vermeyiz; ancak uygulama bağlandığında IP adresiniz ve erişim zamanınız onların kayıtlarına düşer ve satın alma bildirimi sunucusu Bölüm 6’daki değerleri alır; bu yüzden onları işleyen olarak listeliyoruz. Bu değerleri hizmetin yürütülmesi dışında kullanmazlar ve kendi koşulları ve politikaları çerçevesinde korurlar.</p>
+<table>
+<tr><th>İşleyen (ülke)</th><th>Görev</th><th>Veriler</th><th>Süre</th></tr>
+<tr><td>Netlify, Inc. (ABD)</td><td>Sürüm kontrol dosyasının sunulması</td><td>IP adresi, erişim zamanı</td><td>Sağlayıcının kayıt saklama süresi</td></tr>
+<tr><td>650 Industries, Inc. (Expo, ABD)</td><td>Uygulama güncellemelerinin sunulması</td><td>IP adresi, erişim zamanı, uygulama sürümü, cihaz türü</td><td>Sağlayıcının kayıt saklama süresi</td></tr>
+<tr><td>Render Services, Inc. (ABD)</td><td>Satın alma bildirimi sunucusunun işletilmesi (Android)</td><td>Bölüm 6’daki satın alma bildirimi değerleri ve sunucu kaydı</td><td>Sağlayıcının kayıt saklama süresi</td></tr>
+</table>
+<p><strong>Yurt dışına aktarım</strong> — Yukarıdaki şirketlerin ve Bölüm 5’teki reklam ağlarının ABD dahil yurt dışında sunucuları vardır. Uygulamayı kullanırken listelenen veriler gerektiğinde internet üzerinden (şifreli HTTPS) gönderilir ve yukarıda belirtilen sürelerce saklanır. Bu aktarımlar Kore Kişisel Verilerin Korunması Kanunu md. 28-8/1(3)’e (hizmetin yerine getirilmesi için gerekli, bu politikada açıklanan işleme ve saklama) dayanır; reklam kimliği kişiselleştirilmiş reklamlar için yalnızca izleme izniniz veya onayınızla kullanılır. İstemiyorsanız izlemeyi kapatın veya reklam kimliğinizi silin. Klavye hiçbir zaman internete bağlanmaz; bu nedenle yalnızca klavyeyi kullanırken hiçbir şey gönderilmez. Her şirketin iletişim bilgileri kendi gizlilik politikasında yer alır.</p>
 
 <h2>9. Saklama ve silme</h2>
 <p>Hiçbir kullanıcı verisi saklamadığımız için bizden silmemizi isteyeceğiniz bir şey yoktur. Reklam ağlarının okuduğu değerler kendi politikalarına göre saklanır ve silinir. Cihazınızdaki değerler uygulamayı sildiğinizde silinir. İletişim yoluyla alınan e-postalar yalnızca yanıt vermek için gereken süre boyunca saklanır, ardından silinir.</p>
+<p><strong>Verileri nasıl yok ediyoruz</strong> — Veriler amacı yerine getirildiğinde gecikmeden silinir. Destek e-postaları yanıt verdikten sonra posta kutusundan silinir ve çöp kutusu boşaltılarak geri getirilemez hâle gelir. Satın alma bildirimi sunucu kaydı, Render’ın kayıt saklama süresi dolunca otomatik silinir; sunucu belleğindeki sipariş numaraları sunucu yeniden başladığında yok olur. Cihazınızdaki değerler uygulamayı sildiğinizde silinir. Kâğıt üzerinde kişisel bilgi tutmayız ve başka yasalar gereği ayrıca saklanan hiçbir şey yoktur; satın alma kayıtları ilgili yasalar ve kendi politikaları çerçevesinde Apple ve Google tarafından tutulur.</p>
 
-<h2>10. 14 yaş altı çocuklar</h2>
-<p>Çocukların kişisel verilerini bilerek toplamayız. İzleme kapalıysa reklam kimliği kişiselleştirilmiş reklamlar için kullanılmaz.</p>
+<h2>10. Güvenlik önlemleri</h2>
+<ul>
+<li><strong>İdari</strong> — Kişisel bilgileri yalnızca gizlilik sorumlusu olan tek kişi ele alabilir ve yalnızca uygulamanın çalışması için gerekeni toplarız.</li>
+<li><strong>Teknik</strong> — Uygulamanın gönderdiği her istek şifreli HTTPS üzerinden iletilir. Klavye hiçbir zaman internete bağlanmaz ve yazdıklarınızı kaydetmez. Sunucularımızda kullanıcıların kişisel bilgilerini içeren bir veri tabanı yoktur. Satın alma bildirimi uç noktası anahtarı olmayan istekleri reddeder ve IP başına istek sayısını sınırlar; kaydında yalnızca sipariş numarasının başı ve IP adresinin ilk iki bölümü tutulur.</li>
+<li><strong>Fiziksel</strong> — Kendimize ait bir sunucu odamız veya kâğıt kayıtlarımız yoktur; sunucular Bölüm 8’deki işleyenlerin tesislerinde çalışır.</li>
+</ul>
 
-<h2>11. Seslerin ve görsellerin kaynakları</h2>
+<h2>11. 14 yaş altı çocuklar</h2>
+<p>Çocukların kişisel verilerini bilerek toplamayız. İzleme kapalıysa reklam kimliği kişiselleştirilmiş reklamlar için kullanılmaz. 14 yaş altındaki bir çocuğun yasal vasisi, çocuk adına kullanıcı haklarını kullanabilir.</p>
+
+<h2>12. Seslerin ve görsellerin kaynakları</h2>
 <p>Klavye sesleri serbest lisanslı kayıtlar (CC0, CC BY) ve kendi sentezlediğimiz seslerdir; kaynakları uygulamadaki “Ses kaynakları” ekranında listelenmiştir.</p>
 
-<h2>12. Haklarınız</h2>
+<h2>13. Haklarınız</h2>
 <p>Yürürlükteki gizlilik yasaları kapsamında kişisel verilerinize erişim, bunların düzeltilmesi, silinmesi veya işlenmesinin durdurulmasını talep edebilirsiniz. Ancak hiçbir kişisel veri tutmadığımız için talep edilecek bir şey yoktur; cihazınızdaki değerleri uygulamayı silerek istediğiniz zaman kendiniz silebilirsiniz.</p>
+<p><strong>Haklarınızı nasıl kullanırsınız</strong> — Aşağıdaki adresten gizlilik sorumlusuna e-posta gönderin. Yasal vasi veya yetkilendirdiğiniz kişi, yetki mektubunu ekleyerek sizin adınıza da talepte bulunabilir. Talebi aldıktan sonra 10 gün içinde işlem yapar ve sonucu e-postayla bildiririz; reddedersek veya geciktirirsek nedenini ve itiraz yolunu açıklarız. Bize gönderdiğiniz bir destek e-postası için e-postayla isteyin; hemen gösterir, düzeltir veya sileriz.</p>
+<p><strong>Reklam kimliğinden çıkma</strong> — iPhone: <em>Ayarlar → Gizlilik ve Güvenlik → İzleme</em> bölümünden bu uygulamayı kapatın (veya “Uygulamaların İzleme İsteğinde Bulunmasına İzin Ver”i kapatın). Ayrıca <em>Ayarlar → Gizlilik ve Güvenlik → Apple Reklamcılığı</em> altında Kişiselleştirilmiş Reklamlar’ı kapatabilirsiniz. Android: <em>Ayarlar → Gizlilik (veya Google) → Reklamlar → Reklam kimliğini sil</em>. AEA, Birleşik Krallık ve İsviçre’de bunu Menü (☰) &gt; Reklam gizliliği bölümünden de değiştirebilirsiniz. Satın alma yaptıktan sonra uygulama artık reklam ağlarına bağlanmaz.</p>
+<p><strong>Veri taşınabilirliği</strong> — Hiçbir kullanıcı verisi saklamadığımız için başka bir yere aktarılacak bir şey yoktur.</p>
+<p><strong>Otomatik kararlar</strong> — Sizi etkileyen hiçbir kararı tamamen otomatik yollarla vermeyiz (Kore Kişisel Verilerin Korunması Kanunu md. 37-2). Bir reklam ağının hangi reklamı gösterdiği o ağın politikasına bağlıdır.</p>
 
-<h2>13. Bu politikadaki değişiklikler</h2>
+<h2>14. Bu politikadaki değişiklikler</h2>
 <p>Bu politika değişirse bu sayfadaki yürürlük tarihini güncelleriz. Değişen politika bu sayfada yayımlandığı gün yürürlüğe girer.</p>
+<p>Önceki yürürlük tarihi: 25 Kasım 2026. Önceki sürümler, bu politikayı barındıran herkese açık deponun geçmişinden görülebilir (github.com/wingoblin/policy).</p>
 
-<h2>14. Gizlilik sorumlusu ve iletişim</h2>
+<h2>15. Gizlilik sorumlusu ve iletişim</h2>
 <ul>
-<li><strong>Geliştirici:</strong> Nemo Factory (네모팩토리)</li>
-<li><strong>Gizlilik sorumlusu:</strong> uygulamanın geliştiricisi</li>
+<li><strong>Geliştirici:</strong> Nemo Factory</li>
+<li><strong>Gizlilik sorumlusu:</strong> Nemo Factory</li>
+<li><strong>Erişim talepleri ve şikâyetler:</strong> ayrı bir birim yoktur; gizlilik sorumlusu bunları doğrudan aşağıdaki e-postadan alır ve ele alır</li>
 <li><strong>İletişim:</strong> <a href="mailto:contact@nemofactory.co.kr">contact@nemofactory.co.kr</a></li>
 </ul>
 
-<h2>15. Başvuru yolları</h2>
+<h2>16. Başvuru yolları</h2>
 <p>Danışmanlığa ihtiyacınız varsa veya bir gizlilik ihlalini bildirmek istiyorsanız aşağıdaki Kore kurumlarına başvurabilirsiniz.</p>
 <ul>
 <li>Gizlilik İhlali Bildirim Merkezi (KISA) — <a href="https://privacy.kisa.or.kr">privacy.kisa.or.kr</a> / 118</li>

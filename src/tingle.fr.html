@@ -1,8 +1,18 @@
 <h1>Politique de confidentialité de Tingle</h1>
 
-<p><strong>Date d’entrée en vigueur :</strong> 25 novembre 2026<br /><strong>Contact :</strong> contact@nemofactory.co.kr</p>
+<p><strong>Date d’entrée en vigueur :</strong> 17 décembre 2026<br /><strong>Contact :</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>En une ligne</strong><br />Tingle n’a ni inscription ni connexion, et ne demande aucune donnée personnelle comme votre nom ou vos coordonnées. <strong>Ce que vous tapez avec le clavier Tingle n’est jamais enregistré ni envoyé nulle part.</strong> Une <strong>publicité avec récompense</strong> n’est diffusée que lorsque vous la choisissez vous-même sur l’écran de paiement ; ce que lit le réseau publicitaire est décrit à la <strong>section 5</strong>. Il n’y a aucun outil d’analyse.</p>
+
+<h2>En un coup d’œil</h2>
+<table>
+<tr><th>Données</th><th>Finalité</th><th>Quand et comment</th><th>Conservation</th></tr>
+<tr><td>E-mail d’assistance (votre adresse e-mail et ce que vous écrivez)</td><td>Vous répondre</td><td>Uniquement quand vous nous envoyez un e-mail</td><td>Supprimé une fois que nous vous avons répondu (section 9)</td></tr>
+<tr><td>Identifiant publicitaire, informations sur l’appareil, région approximative déduite de l’IP, publicités vues ou touchées (sur Android, aussi les informations sur les apps installées)</td><td>Afficher et mesurer les publicités, prévenir la fraude publicitaire</td><td>Lues directement sur l’appareil par le réseau publicitaire, pour les utilisateurs qui n’ont pas acheté (section 5)</td><td>Selon la politique de chaque réseau publicitaire</td></tr>
+<tr><td>Notification d’achat : type d’achat, identifiant du produit, montant, numéro de commande de la boutique ; dans le journal du serveur, le début du numéro de commande, le user agent de l’app et les deux premières parties de l’adresse IP</td><td>Notification des ventes, éviter les notifications en double, repérer les requêtes abusives</td><td>Automatiquement quand un paiement aboutit sur Android (section 6)</td><td>Supprimé automatiquement à la fin de la durée de conservation du journal du serveur</td></tr>
+<tr><td>Adresse IP et heure d’accès (journaux des serveurs)</td><td>Vérification de version et diffusion des mises à jour</td><td>Automatiquement quand l’app récupère des fichiers (section 6)</td><td>Selon la politique de chaque prestataire</td></tr>
+</table>
+<p>Nous traitons les e-mails d’assistance pour répondre à votre demande, ainsi que les notifications d’achat et les journaux d’accès parce qu’ils sont nécessaires pour fournir le service et les achats que vous avez demandés (loi coréenne sur la protection des informations personnelles, article 15, alinéa 1, point 4). L’identifiant publicitaire n’est utilisé pour des publicités personnalisées que si vous autorisez le suivi (iPhone) ou acceptez les publicités personnalisées (Europe). Nous ne traitons jamais le texte que vous saisissez avec le clavier, ni de données sensibles, ni d’identifiants uniques tels que les numéros de pièce d’identité.</p>
 
 <h2>1. Données personnelles que nous collectons</h2>
 <p><strong>Nous n’en collectons aucune.</strong> Aucune donnée personnelle, comme votre nom, vos coordonnées, votre adresse e-mail ou vos photos, ne nous parvient. Il n’y a pas de compte, donc ni inscription ni connexion.</p>
@@ -44,43 +54,65 @@
 <li><strong>Vérification des mises à jour (Expo) :</strong> à l’ouverture, l’app demande au serveur de mises à jour d’Expo si une nouvelle mise à jour des écrans est disponible. Aucune donnée personnelle n’est incluse ; votre adresse IP peut rester dans les journaux de ce serveur.</li>
 <li><strong>Requêtes publicitaires :</strong> pour que la publicité démarre dès que vous touchez le bouton, les utilisateurs n’ayant rien acheté se connectent au réseau publicitaire à l’ouverture de l’app et préchargent une publicité (section 5). Après un achat, l’app ne se connecte plus au réseau publicitaire.</li>
 <li><strong>Paiements en boutique :</strong> l’app communique avec l’App Store ou Google Play sur votre appareil pour afficher les prix et effectuer les achats.</li>
-<li><strong>Notification d’achat (Android uniquement) :</strong> sur Android, au moment où un paiement aboutit, l’app envoie une requête à notre serveur (<code>gwansang-server.onrender.com</code>, hébergé chez Render) pour signaler au développeur qu’« une vente a eu lieu ». Elle ne contient que <strong>le nom de l’app, la plateforme, l’identifiant du produit, le montant et le numéro de commande de la boutique</strong> ; ni nom, ni coordonnées, ni identifiant de l’appareil, ni texte saisi. Le serveur transmet ces informations en une ligne à la messagerie du développeur (Telegram), n’utilise le numéro de commande que brièvement pour éviter d’envoyer deux fois la même notification et ne le conserve pas. Cette requête n’est pas envoyée sur iPhone.</li>
+<li><strong>Notification d’achat (Android uniquement) :</strong> sur Android, au moment où un paiement aboutit, l’app envoie une requête à notre serveur (<code>gwansang-server.onrender.com</code>, hébergé chez Render) pour signaler au développeur qu’« une vente a eu lieu ». Elle ne contient que <strong>le nom de l’app, la plateforme, le type d’achat, l’identifiant du produit, le montant et le numéro de commande de la boutique</strong> ; ni nom, ni coordonnées, ni identifiant de l’appareil, ni texte saisi. Le serveur ne transmet que le nom de l’app, le produit et le montant, en une ligne, à la messagerie du développeur (Telegram) ; le numéro de commande n’est pas envoyé à la messagerie. Le numéro de commande est conservé brièvement dans la mémoire du serveur pour éviter les notifications en double et n’est enregistré dans aucune base de données. Toutefois, pour repérer les requêtes abusives, le journal d’accès du serveur conserve une ligne contenant les 24 premiers caractères du numéro de commande, le user agent de l’app et les deux premières parties de l’adresse IP (par ex. 1.2.x.x) ; elle est supprimée automatiquement à la fin de la durée de conservation des journaux de Render. Cette requête n’est pas envoyée sur iPhone.</li>
 </ul>
 
 <h2>7. Ce qui est enregistré uniquement sur votre appareil</h2>
-<p>Le son choisi, la couleur et la forme des touches, la disposition du clavier (coréen Dubeolsik, Cheonjiin, Danmoeum), la vibration et le son au relâchement de la touche (activés ou non), la langue choisie, vos droits d’accès (date de fin de l’abonnement, de l’accès à vie ou de l’utilisation gratuite), votre choix concernant les publicités personnalisées (acceptées ou refusées, dans l’EEE, au Royaume-Uni et en Suisse) et un registre de protection contre les abus publicitaires (quelques horodatages servant à mettre les publicités en pause un moment si elles sont touchées de façon répétée en peu de temps). Tout cela reste uniquement sur l’appareil (dans un espace de stockage partagé par l’app et le clavier) et <strong>est supprimé quand vous supprimez l’app.</strong> Rien de tout cela ne permet de vous identifier. Le volume et le texte gravé sur la barre d’espace (la ligne saisie dans les réglages de l’app) sont eux aussi stockés uniquement à cet endroit et ne sont jamais envoyés aux régies publicitaires ni à nous.</p>
+<p>Le son choisi, la couleur et la forme des touches, la disposition du clavier (coréen Dubeolsik, Cheonjiin, Danmoeum), la vibration et le son au relâchement de la touche (activés ou non), la langue choisie, vos droits d’accès (date de fin de l’abonnement, de l’accès à vie ou de l’utilisation gratuite), votre choix concernant les publicités personnalisées (acceptées ou refusées, dans l’EEE, au Royaume-Uni et en Suisse) et un registre de protection contre les abus publicitaires (quelques horodatages servant à mettre les publicités en pause un moment si elles sont touchées de façon répétée en peu de temps). Tout cela reste uniquement sur l’appareil (dans un espace de stockage partagé par l’app et le clavier), une copie des réglages publicitaires téléchargés et un enregistrement du moment où nous vous avons demandé de noter l’app (date du premier lancement, nombre de demandes, dernière fois) et <strong>est supprimé quand vous supprimez l’app.</strong> Rien de tout cela ne permet de vous identifier. Le volume et le texte gravé sur la barre d’espace (la ligne saisie dans les réglages de l’app) sont eux aussi stockés uniquement à cet endroit et ne sont jamais envoyés aux régies publicitaires ni à nous.</p>
 
-<h2>8. Communication à des tiers, transfert international et vente</h2>
+<h2>8. Communication à des tiers, sous-traitants, transfert international et vente</h2>
 <p>Nous ne transmettons ni ne vendons aucune information à des tiers. Les paiements sont traités directement par Apple et Google selon leurs propres politiques. Toutefois, les valeurs que les réseaux publicitaires lisent directement depuis l’appareil (section 5) sont envoyées aux serveurs de ces entreprises à l’étranger.</p>
 <table>
 <tr><th>Destinataire</th><th>Données</th><th>Finalité</th></tr>
 <tr><td>Unity Technologies (LevelPlay / ironSource · Unity Ads), Liftoff (Vungle), Meta Platforms, Inc. (Meta Audience Network) et réseaux publicitaires en médiation</td><td>Identifiant publicitaire, appareil / système / version de l’app, pays et langue approximatifs, interactions avec les publicités</td><td>Affichage des publicités et mesure des performances</td></tr>
 </table>
 <p>Si vous ne le souhaitez pas, désactivez l’autorisation de suivi pour empêcher la transmission de l’identifiant publicitaire.</p>
+<p><strong>Sous-traitants</strong> — L’app fonctionne sur les serveurs des entreprises ci-dessous. Nous ne leur remettons nous-mêmes aucune donnée d’utilisateur, mais quand l’app se connecte, votre adresse IP et l’heure d’accès sont enregistrées dans leurs journaux, et le serveur de notification d’achat reçoit les valeurs de la section 6 ; nous les citons donc comme sous-traitants. Elles n’utilisent ces valeurs que pour faire fonctionner le service et les protègent selon leurs propres conditions et politiques.</p>
+<table>
+<tr><th>Sous-traitant (pays)</th><th>Tâche</th><th>Données</th><th>Durée</th></tr>
+<tr><td>Netlify, Inc. (États-Unis)</td><td>Diffusion du fichier de vérification de version</td><td>Adresse IP, heure d’accès</td><td>Durée de conservation des journaux du prestataire</td></tr>
+<tr><td>650 Industries, Inc. (Expo, États-Unis)</td><td>Diffusion des mises à jour de l’app</td><td>Adresse IP, heure d’accès, version de l’app, type d’appareil</td><td>Durée de conservation des journaux du prestataire</td></tr>
+<tr><td>Render Services, Inc. (États-Unis)</td><td>Exploitation du serveur de notification d’achat (Android)</td><td>Les valeurs de la notification d’achat et le journal du serveur de la section 6</td><td>Durée de conservation des journaux du prestataire</td></tr>
+</table>
+<p><strong>Transfert international</strong> — Les entreprises ci-dessus et les réseaux publicitaires de la section 5 ont des serveurs à l’étranger, notamment aux États-Unis. Pendant que vous utilisez l’app, les données indiquées sont envoyées par internet (HTTPS chiffré) selon les besoins et conservées pendant les durées indiquées ci-dessus. Ces transferts reposent sur l’article 28-8, alinéa 1, point 3 de la loi coréenne sur la protection des informations personnelles (sous-traitance et stockage nécessaires à l’exécution du service, indiqués dans cette politique) ; l’identifiant publicitaire n’est utilisé pour des publicités personnalisées qu’avec votre autorisation de suivi ou votre consentement. Si vous ne le souhaitez pas, désactivez le suivi ou supprimez votre identifiant publicitaire. Le clavier ne se connecte jamais à internet : rien n’est donc envoyé quand vous n’utilisez que le clavier. Les coordonnées de chaque entreprise figurent dans sa politique de confidentialité.</p>
 
 <h2>9. Conservation et suppression</h2>
 <p>Nous ne conservons aucune donnée utilisateur, il n’y a donc rien dont vous pourriez demander la suppression. Les valeurs lues par les réseaux publicitaires sont conservées et supprimées selon leurs propres politiques. Les valeurs de l’appareil sont supprimées avec l’app. Les e-mails reçus via Contact ne sont conservés que le temps nécessaire pour répondre, puis supprimés.</p>
+<p><strong>Comment nous détruisons les données</strong> — Les données sont supprimées sans délai une fois leur finalité atteinte. Les e-mails d’assistance sont supprimés de la boîte de réception dès que nous vous avons répondu, et la corbeille est vidée pour qu’ils ne puissent pas être récupérés. Le journal du serveur de notification d’achat est supprimé automatiquement à la fin de la durée de conservation des journaux de Render, et les numéros de commande conservés dans la mémoire du serveur disparaissent au redémarrage du serveur. Les valeurs de l’appareil sont supprimées avec l’app. Nous ne conservons aucune information personnelle sur papier, et rien n’est conservé à part en vertu d’autres lois ; les justificatifs d’achat sont conservés par Apple et Google selon les lois applicables et leurs propres politiques.</p>
 
-<h2>10. Enfants de moins de 14 ans</h2>
-<p>Nous ne collectons pas sciemment de données personnelles d’enfants. Si l’autorisation de suivi est désactivée, l’identifiant publicitaire n’est pas utilisé pour des publicités personnalisées.</p>
+<h2>10. Mesures de sécurité</h2>
+<ul>
+<li><strong>Organisationnelles</strong> — Une seule personne, le responsable de la protection des données, peut traiter les informations personnelles, et nous ne collectons que ce dont l’app a besoin pour fonctionner.</li>
+<li><strong>Techniques</strong> — Chaque requête envoyée par l’app passe par HTTPS chiffré. Le clavier ne se connecte jamais à internet et n’enregistre jamais ce que vous saisissez. Nos serveurs n’ont pas de base de données d’informations personnelles d’utilisateurs. Le point d’accès des notifications d’achat rejette les requêtes sans sa clé et limite le nombre de requêtes par adresse IP ; son journal ne conserve que le début du numéro de commande et les deux premières parties de l’adresse IP.</li>
+<li><strong>Physiques</strong> — Nous n’avons ni salle de serveurs ni archives papier propres ; les serveurs fonctionnent dans les installations des sous-traitants de la section 8.</li>
+</ul>
 
-<h2>11. Origine des sons et des images</h2>
+<h2>11. Enfants de moins de 14 ans</h2>
+<p>Nous ne collectons pas sciemment de données personnelles d’enfants. Si l’autorisation de suivi est désactivée, l’identifiant publicitaire n’est pas utilisé pour des publicités personnalisées. Le représentant légal d’un enfant de moins de 14 ans peut exercer les droits de l’utilisateur au nom de l’enfant.</p>
+
+<h2>12. Origine des sons et des images</h2>
 <p>Les sons du clavier sont des enregistrements sous licence libre (CC0, CC BY) et des sons que nous avons nous-mêmes synthétisés ; leurs sources figurent sur l’écran « Crédits sonores » de l’app.</p>
 
-<h2>12. Vos droits</h2>
+<h2>13. Vos droits</h2>
 <p>Conformément aux lois applicables en matière de protection des données, vous pouvez demander l’accès, la rectification, l’effacement ou la suspension du traitement de vos données personnelles. Toutefois, nous ne détenons aucune donnée personnelle, il n’y a donc rien à demander ; vous pouvez effacer vous-même à tout moment les valeurs de l’appareil en supprimant l’app.</p>
+<p><strong>Comment exercer vos droits</strong> — Écrivez au responsable de la protection des données à l’adresse indiquée ci-dessous. Un représentant légal ou une personne que vous autorisez peut aussi faire la demande en votre nom en joignant une lettre d’autorisation. Nous agissons dans les 10 jours suivant la réception de la demande et vous communiquons le résultat par e-mail ; si nous refusons ou différons, nous en expliquons le motif et la façon de contester. Pour un e-mail que vous nous avez envoyé à l’assistance, demandez-le par e-mail et nous vous le montrerons, le corrigerons ou le supprimerons immédiatement.</p>
+<p><strong>Refuser l’identifiant publicitaire</strong> — iPhone : <em>Réglages → Confidentialité et sécurité → Suivi</em>, puis désactivez cette app (ou « Autoriser les demandes de suivi des apps »). Vous pouvez aussi désactiver les publicités personnalisées dans <em>Réglages → Confidentialité et sécurité → Publicité Apple</em>. Android : <em>Paramètres → Confidentialité (ou Google) → Annonces → Supprimer l’ID de publicité</em>. Dans l’EEE, au Royaume-Uni et en Suisse, vous pouvez aussi le modifier dans Menu (☰) &gt; Confidentialité des annonces. Après un achat, l’app ne se connecte plus aux réseaux publicitaires.</p>
+<p><strong>Portabilité des données</strong> — Nous ne conservons aucune donnée d’utilisateur, il n’y a donc rien à transférer ailleurs.</p>
+<p><strong>Décisions automatisées</strong> — Nous ne prenons aucune décision vous concernant par des moyens entièrement automatisés (article 37-2 de la loi coréenne sur la protection des informations personnelles). La publicité affichée par un réseau publicitaire suit la politique de ce réseau.</p>
 
-<h2>13. Modifications de cette politique</h2>
+<h2>14. Modifications de cette politique</h2>
 <p>Si cette politique change, nous l’indiquerons en mettant à jour la date d’entrée en vigueur sur cette page. La politique modifiée prend effet le jour de sa publication sur cette page.</p>
+<p>Date d’entrée en vigueur précédente : 25 novembre 2026. Les versions antérieures peuvent être consultées dans l’historique du dépôt public qui héberge cette politique (github.com/wingoblin/policy).</p>
 
-<h2>14. Responsable de la protection des données et contact</h2>
+<h2>15. Responsable de la protection des données et contact</h2>
 <ul>
-<li><strong>Développeur :</strong> Nemo Factory (네모팩토리)</li>
-<li><strong>Responsable de la protection des données :</strong> le développeur de l’app lui-même</li>
+<li><strong>Développeur :</strong> Nemo Factory</li>
+<li><strong>Responsable de la protection des données :</strong> Nemo Factory</li>
+<li><strong>Demandes d’accès et réclamations :</strong> il n’existe pas de service distinct ; le responsable de la protection des données les reçoit et les traite directement à l’adresse e-mail ci-dessous</li>
 <li><strong>Contact :</strong> <a href="mailto:contact@nemofactory.co.kr">contact@nemofactory.co.kr</a></li>
 </ul>
 
-<h2>15. Voies de recours</h2>
+<h2>16. Voies de recours</h2>
 <p>Si vous avez besoin de conseils ou souhaitez signaler une atteinte à votre vie privée, vous pouvez contacter les organismes coréens suivants.</p>
 <ul>
 <li>Centre de signalement des atteintes aux données personnelles (KISA) — <a href="https://privacy.kisa.or.kr">privacy.kisa.or.kr</a> / 118</li>

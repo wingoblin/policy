@@ -1,8 +1,18 @@
 <h1>Chính sách quyền riêng tư của Tingle</h1>
 
-<p><strong>Ngày hiệu lực:</strong> 25 tháng 11 năm 2026<br /><strong>Liên hệ:</strong> contact@nemofactory.co.kr</p>
+<p><strong>Ngày hiệu lực:</strong> 17 tháng 12 năm 2026<br /><strong>Liên hệ:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>Tóm tắt một dòng</strong><br />Tingle không có đăng ký hay đăng nhập, và không yêu cầu thông tin cá nhân như tên hay thông tin liên hệ của bạn. <strong>Những gì bạn gõ bằng bàn phím Tingle không bao giờ được lưu lại và không bao giờ được gửi đi đâu cả.</strong> <strong>Quảng cáo có thưởng</strong> chỉ phát khi chính bạn chọn ở màn hình thanh toán; mạng quảng cáo đọc những gì được nêu ở <strong>mục 5</strong>. Không có công cụ phân tích.</p>
+
+<h2>Tóm lược</h2>
+<table>
+<tr><th>Dữ liệu</th><th>Mục đích</th><th>Khi nào và như thế nào</th><th>Thời gian lưu</th></tr>
+<tr><td>Email hỗ trợ (địa chỉ email của bạn và nội dung bạn viết)</td><td>Trả lời bạn</td><td>Chỉ khi bạn gửi email cho chúng tôi</td><td>Bị xoá sau khi chúng tôi đã trả lời (mục 9)</td></tr>
+<tr><td>Mã định danh quảng cáo, thông tin thiết bị, khu vực ước đoán từ IP, quảng cáo đã xem hoặc chạm (trên Android còn có thông tin ứng dụng đã cài đặt)</td><td>Hiển thị quảng cáo, đo lường, ngăn chặn gian lận quảng cáo</td><td>Mạng quảng cáo đọc trực tiếp từ thiết bị của người dùng chưa mua hàng (mục 5)</td><td>Theo chính sách của từng mạng quảng cáo</td></tr>
+<tr><td>Thông báo mua hàng: loại giao dịch, ID sản phẩm, số tiền, mã đơn hàng của cửa hàng; trong nhật ký máy chủ có phần đầu của mã đơn hàng, user agent của ứng dụng và hai phần đầu của địa chỉ IP</td><td>Thông báo doanh số, loại bỏ thông báo trùng, phát hiện yêu cầu lạm dụng</td><td>Tự động khi thanh toán hoàn tất trên Android (mục 6)</td><td>Tự động xoá khi hết thời hạn lưu nhật ký của máy chủ</td></tr>
+<tr><td>Địa chỉ IP và thời điểm truy cập (nhật ký máy chủ)</td><td>Kiểm tra phiên bản và cung cấp bản cập nhật</td><td>Tự động khi ứng dụng tải tệp (mục 6)</td><td>Theo chính sách của từng nhà cung cấp</td></tr>
+</table>
+<p>Chúng tôi xử lý email hỗ trợ để trả lời yêu cầu của bạn, và xử lý thông báo mua hàng cùng nhật ký truy cập vì chúng cần thiết để cung cấp dịch vụ và các giao dịch mua bạn yêu cầu (Luật Bảo vệ thông tin cá nhân của Hàn Quốc, Điều 15 khoản 1 điểm 4). Mã định danh quảng cáo chỉ được dùng cho quảng cáo cá nhân hoá nếu bạn cho phép theo dõi (iPhone) hoặc đồng ý quảng cáo cá nhân hoá (châu Âu). Chúng tôi không bao giờ xử lý chữ bạn gõ bằng bàn phím, dữ liệu nhạy cảm hay mã định danh duy nhất như số căn cước.</p>
 
 <h2>1. Thông tin cá nhân chúng tôi thu thập</h2>
 <p><strong>Chúng tôi không thu thập gì cả.</strong> Không có thông tin cá nhân nào như tên, thông tin liên hệ, email hay ảnh đến được chỗ chúng tôi. Không có tính năng tài khoản nên không có đăng ký hay đăng nhập.</p>
@@ -44,43 +54,65 @@
 <li><strong>Kiểm tra cập nhật ứng dụng (Expo):</strong> khi mở, ứng dụng hỏi máy chủ cập nhật của Expo xem có bản cập nhật màn hình mới không. Không kèm thông tin cá nhân; địa chỉ IP của bạn có thể còn lại trong nhật ký của máy chủ đó.</li>
 <li><strong>Yêu cầu quảng cáo:</strong> để quảng cáo phát ngay khi bạn chạm nút, người dùng chưa mua hàng sẽ kết nối với mạng quảng cáo khi mở ứng dụng và tải trước quảng cáo (mục 5). Sau khi mua, ứng dụng không còn kết nối với mạng quảng cáo.</li>
 <li><strong>Thanh toán qua cửa hàng:</strong> ứng dụng giao tiếp với App Store hoặc Google Play trên thiết bị để hiển thị giá và mua hàng.</li>
-<li><strong>Thông báo mua hàng (chỉ Android):</strong> trên Android, ngay khi thanh toán hoàn tất, ứng dụng gửi một yêu cầu đến máy chủ của chúng tôi (<code>gwansang-server.onrender.com</code>, lưu trữ trên Render) để báo cho nhà phát triển rằng "đã bán được một". Chỉ kèm <strong>tên ứng dụng, nền tảng, ID sản phẩm, số tiền và mã đơn hàng của cửa hàng</strong>; không có tên, thông tin liên hệ, mã định danh thiết bị hay chữ đã gõ. Máy chủ chuyển nội dung này thành một dòng tới ứng dụng nhắn tin của nhà phát triển (Telegram), chỉ dùng mã đơn hàng trong chốc lát để tránh gửi trùng thông báo và không lưu lại. Trên iPhone không gửi yêu cầu này.</li>
+<li><strong>Thông báo mua hàng (chỉ Android):</strong> trên Android, ngay khi thanh toán hoàn tất, ứng dụng gửi một yêu cầu đến máy chủ của chúng tôi (<code>gwansang-server.onrender.com</code>, lưu trữ trên Render) để báo cho nhà phát triển rằng "đã bán được một". Chỉ kèm <strong>tên ứng dụng, nền tảng, loại giao dịch, ID sản phẩm, số tiền và mã đơn hàng của cửa hàng</strong>; không có tên, thông tin liên hệ, mã định danh thiết bị hay chữ đã gõ. Máy chủ chỉ chuyển tên ứng dụng, sản phẩm và số tiền thành một dòng tới ứng dụng nhắn tin của nhà phát triển (Telegram); mã đơn hàng không được gửi tới ứng dụng nhắn tin. Mã đơn hàng chỉ được giữ chốc lát trong bộ nhớ của máy chủ để tránh gửi trùng thông báo và không được lưu trong bất kỳ cơ sở dữ liệu nào. Tuy nhiên, để phát hiện yêu cầu lạm dụng, nhật ký truy cập của máy chủ giữ một dòng gồm 24 ký tự đầu của mã đơn hàng, user agent của ứng dụng và hai phần đầu của địa chỉ IP (ví dụ 1.2.x.x); dòng này tự động bị xoá khi hết thời hạn lưu nhật ký của Render. Trên iPhone không gửi yêu cầu này.</li>
 </ul>
 
 <h2>7. Những gì chỉ lưu trên thiết bị</h2>
-<p>Âm thanh đã chọn, màu và hình dạng nút phím, bố cục bàn phím (tiếng Hàn Dubeolsik, Cheonjiin, Danmoeum), bật/tắt rung và âm thanh khi nhả phím, ngôn ngữ đã chọn, quyền sử dụng (thời điểm gói đăng ký, quyền trọn đời hoặc thời gian miễn phí kết thúc), lựa chọn đồng ý quảng cáo được cá nhân hoá (bạn đã đồng ý hay từ chối tại EEA, Vương quốc Anh và Thụy Sĩ), và bản ghi chống lạm dụng quảng cáo (vài mốc thời gian dùng để tạm dừng quảng cáo một lúc nếu bị chạm liên tục trong thời gian ngắn). Những dữ liệu này chỉ nằm trong thiết bị (vùng lưu trữ dùng chung giữa ứng dụng và bàn phím) và <strong>bị xoá cùng khi bạn xoá ứng dụng.</strong> Không có giá trị nào giúp nhận ra bạn. Âm lượng và dòng chữ khắc trên phím cách (một dòng tự viết trong phần cài đặt của ứng dụng) cũng chỉ được lưu tại đó, không gửi cho mạng quảng cáo hay cho chúng tôi.</p>
+<p>Âm thanh đã chọn, màu và hình dạng nút phím, bố cục bàn phím (tiếng Hàn Dubeolsik, Cheonjiin, Danmoeum), bật/tắt rung và âm thanh khi nhả phím, ngôn ngữ đã chọn, quyền sử dụng (thời điểm gói đăng ký, quyền trọn đời hoặc thời gian miễn phí kết thúc), lựa chọn đồng ý quảng cáo được cá nhân hoá (bạn đã đồng ý hay từ chối tại EEA, Vương quốc Anh và Thụy Sĩ), và bản ghi chống lạm dụng quảng cáo (vài mốc thời gian dùng để tạm dừng quảng cáo một lúc nếu bị chạm liên tục trong thời gian ngắn), bản sao cài đặt quảng cáo đã tải về, và bản ghi những lần chúng tôi nhờ bạn đánh giá ứng dụng (ngày mở lần đầu, số lần nhờ, lần gần nhất). Những dữ liệu này chỉ nằm trong thiết bị (vùng lưu trữ dùng chung giữa ứng dụng và bàn phím) và <strong>bị xoá cùng khi bạn xoá ứng dụng.</strong> Không có giá trị nào giúp nhận ra bạn. Âm lượng và dòng chữ khắc trên phím cách (một dòng tự viết trong phần cài đặt của ứng dụng) cũng chỉ được lưu tại đó, không gửi cho mạng quảng cáo hay cho chúng tôi.</p>
 
-<h2>8. Cung cấp cho bên thứ ba, chuyển ra nước ngoài, bán</h2>
+<h2>8. Cung cấp cho bên thứ ba, bên xử lý, chuyển ra nước ngoài, bán</h2>
 <p>Chúng tôi không chuyển giao hay bán thông tin nào cho bên thứ ba. Thanh toán do Apple và Google trực tiếp xử lý theo chính sách riêng của họ. Tuy nhiên, các giá trị mà mạng quảng cáo đọc trực tiếp từ thiết bị (mục 5) được gửi đến máy chủ ở nước ngoài của các công ty đó.</p>
 <table>
 <tr><th>Bên nhận</th><th>Hạng mục</th><th>Mục đích</th></tr>
 <tr><td>Unity Technologies (LevelPlay / ironSource · Unity Ads), Liftoff (Vungle), Meta Platforms, Inc. (Meta Audience Network) và các mạng quảng cáo trung gian</td><td>Mã định danh quảng cáo, thiết bị / hệ điều hành / phiên bản ứng dụng, quốc gia và ngôn ngữ ước đoán, tương tác với quảng cáo</td><td>Hiển thị quảng cáo và đo lường hiệu quả</td></tr>
 </table>
 <p>Nếu không muốn, bạn có thể tắt cho phép theo dõi để chặn việc cung cấp mã định danh quảng cáo.</p>
+<p><strong>Bên xử lý</strong> — Ứng dụng chạy trên máy chủ của các công ty dưới đây. Chúng tôi không tự giao cho họ dữ liệu người dùng nào, nhưng khi ứng dụng kết nối, địa chỉ IP và thời điểm truy cập của bạn được ghi vào nhật ký của họ, và máy chủ thông báo mua hàng nhận các giá trị ở mục 6, nên chúng tôi liệt kê họ là bên xử lý. Họ không dùng các giá trị này ngoài việc vận hành dịch vụ và bảo vệ chúng theo điều khoản và chính sách riêng của họ.</p>
+<table>
+<tr><th>Bên xử lý (quốc gia)</th><th>Công việc</th><th>Dữ liệu</th><th>Thời gian</th></tr>
+<tr><td>Netlify, Inc. (Hoa Kỳ)</td><td>Cung cấp tệp kiểm tra phiên bản</td><td>Địa chỉ IP, thời điểm truy cập</td><td>Thời hạn lưu nhật ký của nhà cung cấp</td></tr>
+<tr><td>650 Industries, Inc. (Expo, Hoa Kỳ)</td><td>Cung cấp bản cập nhật ứng dụng</td><td>Địa chỉ IP, thời điểm truy cập, phiên bản ứng dụng, loại thiết bị</td><td>Thời hạn lưu nhật ký của nhà cung cấp</td></tr>
+<tr><td>Render Services, Inc. (Hoa Kỳ)</td><td>Vận hành máy chủ thông báo mua hàng (Android)</td><td>Các giá trị thông báo mua hàng và nhật ký máy chủ ở mục 6</td><td>Thời hạn lưu nhật ký của nhà cung cấp</td></tr>
+</table>
+<p><strong>Chuyển ra nước ngoài</strong> — Các công ty nêu trên và các mạng quảng cáo ở mục 5 có máy chủ ở nước ngoài, kể cả Hoa Kỳ. Trong khi bạn dùng ứng dụng, các dữ liệu đã liệt kê được gửi qua Internet (HTTPS có mã hoá) khi cần và được lưu trong các khoảng thời gian nêu trên. Việc chuyển này dựa trên Điều 28-8 khoản 1 điểm 3 của Luật Bảo vệ thông tin cá nhân của Hàn Quốc (uỷ thác xử lý và lưu trữ cần thiết để thực hiện dịch vụ, được công khai trong chính sách này); mã định danh quảng cáo chỉ được dùng cho quảng cáo cá nhân hoá khi bạn cho phép theo dõi hoặc đồng ý. Nếu không muốn, hãy tắt theo dõi hoặc xoá mã định danh quảng cáo của bạn. Bàn phím không bao giờ kết nối Internet, nên khi bạn chỉ dùng bàn phím thì không có gì được gửi đi. Thông tin liên hệ của từng công ty có trong chính sách quyền riêng tư của họ.</p>
 
 <h2>9. Thời gian lưu giữ và xoá</h2>
 <p>Chúng tôi không lưu giữ dữ liệu người dùng nào nên cũng không có gì để bạn yêu cầu xoá. Các giá trị mạng quảng cáo đã đọc được lưu và xoá theo chính sách của họ. Giá trị trên thiết bị bị xoá cùng khi xoá ứng dụng. Email nhận được qua Liên hệ chỉ được giữ trong thời gian cần để trả lời, sau đó bị xoá.</p>
+<p><strong>Cách chúng tôi huỷ dữ liệu</strong> — Dữ liệu được xoá ngay khi mục đích đã hoàn thành. Email hỗ trợ bị xoá khỏi hộp thư sau khi chúng tôi đã trả lời, và thùng rác được dọn sạch để không thể khôi phục. Nhật ký máy chủ thông báo mua hàng tự động bị xoá khi hết thời hạn lưu nhật ký của Render, và các mã đơn hàng trong bộ nhớ máy chủ biến mất khi máy chủ khởi động lại. Giá trị trên thiết bị bị xoá khi bạn xoá ứng dụng. Chúng tôi không lưu thông tin cá nhân trên giấy, và không có gì được lưu riêng theo luật khác; hồ sơ mua hàng do Apple và Google lưu theo luật hiện hành và chính sách riêng của họ.</p>
 
-<h2>10. Trẻ em dưới 14 tuổi</h2>
-<p>Chúng tôi không cố ý thu thập thông tin cá nhân của trẻ em. Nếu tắt cho phép theo dõi, mã định danh quảng cáo sẽ không được dùng cho quảng cáo cá nhân hoá.</p>
+<h2>10. Biện pháp bảo mật</h2>
+<ul>
+<li><strong>Quản lý</strong> — Chỉ một người, là người phụ trách quyền riêng tư, được xử lý thông tin cá nhân, và chúng tôi chỉ thu thập những gì ứng dụng cần để hoạt động.</li>
+<li><strong>Kỹ thuật</strong> — Mọi yêu cầu ứng dụng gửi đi đều qua HTTPS có mã hoá. Bàn phím không bao giờ kết nối Internet và không bao giờ lưu những gì bạn gõ. Máy chủ của chúng tôi không có cơ sở dữ liệu thông tin cá nhân của người dùng. Điểm cuối thông báo mua hàng từ chối các yêu cầu không có khoá và giới hạn số yêu cầu theo từng IP; nhật ký của nó chỉ giữ phần đầu của mã đơn hàng và hai phần đầu của địa chỉ IP.</li>
+<li><strong>Vật lý</strong> — Chúng tôi không có phòng máy chủ hay hồ sơ giấy riêng; máy chủ chạy trong cơ sở của các bên xử lý ở mục 8.</li>
+</ul>
 
-<h2>11. Nguồn âm thanh và hình ảnh</h2>
+<h2>11. Trẻ em dưới 14 tuổi</h2>
+<p>Chúng tôi không cố ý thu thập thông tin cá nhân của trẻ em. Nếu tắt cho phép theo dõi, mã định danh quảng cáo sẽ không được dùng cho quảng cáo cá nhân hoá. Người giám hộ hợp pháp của trẻ dưới 14 tuổi có thể thay mặt trẻ thực hiện các quyền của người dùng.</p>
+
+<h2>12. Nguồn âm thanh và hình ảnh</h2>
 <p>Âm thanh bàn phím là các bản ghi âm được cấp phép tự do (CC0, CC BY) và âm thanh do chúng tôi tự tổng hợp; nguồn được ghi ở màn hình "Nguồn âm thanh" trong ứng dụng.</p>
 
-<h2>12. Quyền của bạn</h2>
+<h2>13. Quyền của bạn</h2>
 <p>Theo luật về quyền riêng tư hiện hành, bạn có thể yêu cầu xem, sửa, xoá hoặc ngừng xử lý thông tin cá nhân của mình. Tuy nhiên, chúng tôi không nắm giữ thông tin cá nhân nào nên không có gì để yêu cầu; giá trị trên thiết bị bạn có thể tự xoá bất cứ lúc nào bằng cách xoá ứng dụng.</p>
+<p><strong>Cách thực hiện quyền</strong> — Hãy gửi email cho người phụ trách quyền riêng tư theo địa chỉ dưới đây. Người giám hộ hợp pháp hoặc người bạn uỷ quyền cũng có thể yêu cầu thay bạn bằng cách đính kèm giấy uỷ quyền. Chúng tôi xử lý trong vòng 10 ngày kể từ khi nhận yêu cầu và báo kết quả qua email; nếu từ chối hoặc chậm trễ, chúng tôi sẽ giải thích lý do và cách phản đối. Với email hỗ trợ bạn đã gửi, hãy yêu cầu qua email và chúng tôi sẽ cho xem, sửa hoặc xoá ngay.</p>
+<p><strong>Từ chối mã định danh quảng cáo</strong> — iPhone: <em>Cài đặt → Quyền riêng tư &amp; Bảo mật → Theo dõi</em>, rồi tắt ứng dụng này (hoặc tắt "Cho phép ứng dụng yêu cầu theo dõi"). Bạn cũng có thể tắt Quảng cáo được cá nhân hoá tại <em>Cài đặt → Quyền riêng tư &amp; Bảo mật → Quảng cáo của Apple</em>. Android: <em>Cài đặt → Quyền riêng tư (hoặc Google) → Quảng cáo → Xoá ID quảng cáo</em>. Tại EEA, Vương quốc Anh và Thụy Sĩ, bạn cũng có thể thay đổi trong Menu (☰) &gt; Quyền riêng tư quảng cáo. Sau khi mua hàng, ứng dụng không còn kết nối với mạng quảng cáo.</p>
+<p><strong>Chuyển dữ liệu</strong> — Chúng tôi không lưu dữ liệu người dùng nào nên không có gì để chuyển sang nơi khác.</p>
+<p><strong>Quyết định tự động</strong> — Chúng tôi không đưa ra quyết định nào ảnh hưởng đến bạn bằng phương tiện hoàn toàn tự động (Điều 37-2 Luật Bảo vệ thông tin cá nhân của Hàn Quốc). Mạng quảng cáo hiển thị quảng cáo nào là theo chính sách của mạng đó.</p>
 
-<h2>13. Thay đổi chính sách này</h2>
+<h2>14. Thay đổi chính sách này</h2>
 <p>Nếu chính sách này thay đổi, chúng tôi sẽ thông báo bằng cách cập nhật ngày hiệu lực trên trang này. Chính sách đã thay đổi có hiệu lực kể từ ngày được đăng trên trang này.</p>
+<p>Ngày hiệu lực trước: 25 tháng 11 năm 2026. Có thể xem các phiên bản trước trong lịch sử của kho công khai lưu trữ chính sách này (github.com/wingoblin/policy).</p>
 
-<h2>14. Người phụ trách quyền riêng tư và liên hệ</h2>
+<h2>15. Người phụ trách quyền riêng tư và liên hệ</h2>
 <ul>
-<li><strong>Nhà phát triển:</strong> Nemo Factory (네모팩토리)</li>
-<li><strong>Người phụ trách quyền riêng tư:</strong> chính nhà phát triển ứng dụng</li>
+<li><strong>Nhà phát triển:</strong> Nemo Factory</li>
+<li><strong>Người phụ trách quyền riêng tư:</strong> Nemo Factory</li>
+<li><strong>Yêu cầu truy cập và khiếu nại:</strong> không có bộ phận riêng; người phụ trách quyền riêng tư trực tiếp tiếp nhận và xử lý qua email dưới đây</li>
 <li><strong>Liên hệ:</strong> <a href="mailto:contact@nemofactory.co.kr">contact@nemofactory.co.kr</a></li>
 </ul>
 
-<h2>15. Biện pháp khắc phục</h2>
+<h2>16. Biện pháp khắc phục</h2>
 <p>Nếu bạn cần tư vấn hoặc muốn báo cáo hành vi xâm phạm quyền riêng tư, bạn có thể liên hệ các cơ quan Hàn Quốc sau.</p>
 <ul>
 <li>Trung tâm tiếp nhận báo cáo xâm phạm thông tin cá nhân (KISA) — <a href="https://privacy.kisa.or.kr">privacy.kisa.or.kr</a> / 118</li>

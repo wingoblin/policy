@@ -1,8 +1,18 @@
 <h1>Tingle Privacy Policy</h1>
 
-<p><strong>Effective:</strong> November 25, 2026<br /><strong>Contact:</strong> contact@nemofactory.co.kr</p>
+<p><strong>Effective:</strong> December 17, 2026<br /><strong>Contact:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>In one line</strong><br />Tingle has no sign-up and no login, and does not ask for personal information such as your name or contact details. <strong>Text you type with the Tingle keyboard is never saved and never sent anywhere.</strong> A <strong>rewarded ad</strong> plays only when you choose it yourself on the payment screen; what the ad network reads is described in <strong>section 5</strong>. There are no analytics.</p>
+
+<h2>At a glance</h2>
+<table>
+<tr><th>Data</th><th>Purpose</th><th>When and how</th><th>Kept</th></tr>
+<tr><td>Support email (your email address and what you write)</td><td>Replying to you</td><td>Only when you send us an email</td><td>Deleted once we have replied (section 9)</td></tr>
+<tr><td>Advertising identifier, device information, approximate region guessed from IP, ads viewed or tapped (on Android, also installed-app information)</td><td>Showing ads, measuring them, preventing ad fraud</td><td>Read directly from the device of users who have not purchased by the ad network (section 5)</td><td>Under each ad network's policy</td></tr>
+<tr><td>Purchase notification: purchase type, product ID, amount, store order number; in the server log, the start of the order number, the app's user agent and the first two parts of the IP address</td><td>Sales notification, removing duplicate notifications, spotting abusive requests</td><td>Automatically when a payment completes on Android (section 6)</td><td>Deleted automatically when the server log retention period ends</td></tr>
+<tr><td>IP address and access time (server logs)</td><td>Version check and update delivery</td><td>Automatically when the app fetches files (section 6)</td><td>Under each provider's policy</td></tr>
+</table>
+<p>We process support emails to answer your request, and purchase notifications and access logs because they are needed to provide the service and the purchases you asked for (Korean Personal Information Protection Act, Article 15(1)(4)). The advertising identifier is used for personalized ads only if you allow tracking (iPhone) or accept personalized ads (Europe). We never process text you type with the keyboard, sensitive data, or unique identifiers such as national ID numbers.</p>
 
 <h2>1. Personal information we collect</h2>
 <p><strong>We collect none.</strong> No personal information such as your name, contact details, email or photos ever reaches us. There are no accounts, so there is no sign-up or login.</p>
@@ -44,43 +54,66 @@
 <li><strong>App update check (Expo):</strong> when the app opens, it asks the Expo update server whether a new screen update is available. No personal information is included; your IP address may remain in that server's logs.</li>
 <li><strong>Ad requests:</strong> so that an ad plays as soon as you tap the button, users who have not made a purchase connect to the ad network when the app opens and load an ad in advance (section 5). After you make a purchase, the app no longer connects to the ad network.</li>
 <li><strong>Store payments:</strong> the app talks to the App Store or Google Play on your device to show prices and make purchases.</li>
-<li><strong>Purchase notification (Android only):</strong> on Android, the moment a payment completes, the app sends one request to our server (<code>gwansang-server.onrender.com</code>, hosted on Render) to tell the developer "one was sold." It carries only the <strong>app name, platform, product ID, amount and store order number</strong>; no name, contact details, device identifier or typed text. The server forwards this as one line to the developer's messenger (Telegram), uses the order number only briefly to avoid sending the same notification twice, and does not store it. This request is not sent on iPhone.</li>
+<li><strong>Purchase notification (Android only):</strong> on Android, the moment a payment completes, the app sends one request to our server (<code>gwansang-server.onrender.com</code>, hosted on Render) to tell the developer "one was sold." It carries only the <strong>app name, platform, purchase type, product ID, amount and store order number</strong>; no name, contact details, device identifier or typed text. The server forwards only the app name, product and amount as one line to the developer's messenger (Telegram); the order number is not sent to the messenger. The order number is held briefly in the server's memory to avoid duplicate notifications and is not stored in any database. However, to spot abusive requests, the server's access log keeps one line with the first 24 characters of the order number, the app's user agent and the first two parts of the IP address (e.g. 1.2.x.x); it is deleted automatically when Render's log retention period ends. This request is not sent on iPhone.</li>
 </ul>
 
 <h2>7. What is stored on your device only</h2>
-<p>Your chosen sound, keycap color and shape, keyboard layout (Korean Dubeolsik, Cheonjiin, Danmoeum), vibration and key-release sound on/off, chosen language, access status (when a subscription, lifetime access or free use ends), your personalized-ads consent choice (whether you accepted or declined in the EEA, the UK and Switzerland), and an ad misuse guard record (a few timestamps used to pause ads briefly if they are tapped repeatedly in a short time). These stay only on the device (in storage shared by the app and the keyboard) and <strong>are deleted when you delete the app.</strong> None of them identifies you. Your sound volume and the spacebar label (the one line you write yourself in the app’s settings) are stored in the same place only, and are never sent to ad networks or to us.</p>
+<p>Your chosen sound, keycap color and shape, keyboard layout (Korean Dubeolsik, Cheonjiin, Danmoeum), vibration and key-release sound on/off, chosen language, access status (when a subscription, lifetime access or free use ends), your personalized-ads consent choice (whether you accepted or declined in the EEA, the UK and Switzerland), and an ad misuse guard record (a few timestamps used to pause ads briefly if they are tapped repeatedly in a short time), a copy of the downloaded ad settings, and a record of when we asked you to rate the app (first launch date, number of asks, last time). These stay only on the device (in storage shared by the app and the keyboard) and <strong>are deleted when you delete the app.</strong> None of them identifies you. Your sound volume and the spacebar label (the one line you write yourself in the app’s settings) are stored in the same place only, and are never sent to ad networks or to us.</p>
 
-<h2>8. Sharing, international transfer, sale</h2>
+<h2>8. Sharing, processors, international transfer, sale</h2>
 <p>We pass on or sell no information to third parties. Payments are processed directly by Apple and Google under their own policies. However, the values ad networks read directly from your device (section 5) are sent to those companies' servers abroad.</p>
 <table>
 <tr><th>Recipient</th><th>Items</th><th>Purpose</th></tr>
 <tr><td>Unity Technologies (LevelPlay / ironSource · Unity Ads), Liftoff (Vungle), Meta Platforms, Inc. (Meta Audience Network) and mediated ad networks</td><td>Advertising identifier, device / OS / app version, approximate country and language, ad interactions</td><td>Showing ads and measuring performance</td></tr>
 </table>
 <p>If you do not want this, turn off tracking to stop the advertising identifier from being provided.</p>
+<p><strong>Processors</strong> — The app runs on the servers of the companies below. We do not hand them any user data ourselves, but when the app connects, your IP address and access time are recorded in their logs, and the purchase notification server receives the values in section 6, so we list them as processors. They do not use these values outside running the service and protect them under their own terms and policies.</p>
+<table>
+<tr><th>Processor (country)</th><th>Task</th><th>Data</th><th>Period</th></tr>
+<tr><td>Netlify, Inc. (USA)</td><td>Delivering the version check file</td><td>IP address, access time</td><td>Provider's log retention period</td></tr>
+<tr><td>650 Industries, Inc. (Expo, USA)</td><td>Delivering app updates</td><td>IP address, access time, app version, device type</td><td>Provider's log retention period</td></tr>
+<tr><td>Render Services, Inc. (USA)</td><td>Running the purchase notification server (Android)</td><td>The purchase notification values and server log in section 6</td><td>Provider's log retention period</td></tr>
+</table>
+<p><strong>International transfer</strong> — The companies above and the ad networks in section 5 have servers abroad, including in the USA. While you use the app, the data listed is sent over the internet (encrypted HTTPS) as needed, and kept for the periods shown above. These transfers rely on Article 28-8(1)(3) of the Korean Personal Information Protection Act (outsourcing and storage needed to perform the service, disclosed in this policy); the advertising identifier is used for personalized ads only with your tracking permission or consent. If you do not want this, turn off tracking or delete your advertising ID. The keyboard never connects to the internet, so nothing is sent while you only use the keyboard. Each company's contact details are in its privacy policy.</p>
+
 
 <h2>9. Retention and deletion</h2>
 <p>We keep no user data, so there is nothing for you to ask us to delete. Values read by ad networks are kept and deleted under their own policies. Values on your device are deleted when you delete the app. Emails received through Contact are kept only as long as needed to reply, then deleted.</p>
+<p><strong>How we destroy data</strong> — Data is deleted without delay once its purpose is fulfilled. Support emails are deleted from the mailbox once we have replied, and the trash is emptied so they cannot be recovered. The purchase notification server log is deleted automatically when Render's log retention period ends, and order numbers held in server memory disappear when the server restarts. Values on your device are deleted when you delete the app. We keep no personal information on paper, and none is kept separately under other laws; purchase records are kept by Apple and Google under the applicable laws and their own policies.</p>
 
-<h2>10. Children under 14</h2>
-<p>We do not knowingly collect children's personal information. If tracking is turned off, the advertising identifier is not used for personalized ads.</p>
+<h2>10. Security measures</h2>
+<ul>
+<li><strong>Administrative</strong> — Only one person, the privacy officer, can handle personal information, and we collect only what the app needs to work.</li>
+<li><strong>Technical</strong> — Every request the app sends travels over encrypted HTTPS. The keyboard never connects to the internet and never saves what you type. Our servers have no database of users' personal information. The purchase notification endpoint rejects requests without its key and limits the number of requests per IP, and its log keeps only the start of the order number and the first two parts of the IP address.</li>
+<li><strong>Physical</strong> — We have no server room or paper records of our own; servers run in the facilities of the processors in section 8.</li>
+</ul>
 
-<h2>11. Sources of sounds and images</h2>
+<h2>11. Children under 14</h2>
+<p>We do not knowingly collect children's personal information. If tracking is turned off, the advertising identifier is not used for personalized ads. The legal guardian of a child under 14 may exercise the user's rights on the child's behalf.</p>
+
+<h2>12. Sources of sounds and images</h2>
 <p>Keyboard sounds are freely licensed recordings (CC0, CC BY) and sounds we synthesized ourselves; their sources are listed on the "Sound credits" screen in the app.</p>
 
-<h2>12. Your rights</h2>
+<h2>13. Your rights</h2>
 <p>Under applicable privacy laws you may request access, correction, deletion or suspension of processing of your personal information. However, we hold no personal information, so there is nothing to request; you can delete the values on your device yourself at any time by deleting the app.</p>
+<p><strong>How to exercise your rights</strong> — Email the privacy officer at the address below. A legal guardian or someone you authorize may also ask on your behalf by attaching a letter of authorization. We act within 10 days of receiving the request and tell you the result by email; if we refuse or delay, we explain why and how to object. For a support email you sent us, ask by email and we will show, correct or delete it right away.</p>
+<p><strong>Opting out of the advertising identifier</strong> — iPhone: <em>Settings → Privacy &amp; Security → Tracking</em>, then turn off this app (or "Allow Apps to Request to Track"). You can also turn off Personalized Ads under <em>Settings → Privacy &amp; Security → Apple Advertising</em>. Android: <em>Settings → Privacy (or Google) → Ads → Delete advertising ID</em>. In the EEA, the UK and Switzerland you can also change this under Menu (☰) &gt; Personalized ads. After you purchase, the app no longer connects to ad networks.</p>
+<p><strong>Data portability</strong> — We keep no user data, so there is nothing to transfer elsewhere.</p>
+<p><strong>Automated decisions</strong> — We make no decisions affecting you by fully automated means (Article 37-2 of the Korean Personal Information Protection Act). Which ad an ad network shows follows that network's policy.</p>
 
-<h2>13. Changes to this policy</h2>
+<h2>14. Changes to this policy</h2>
 <p>If this policy changes, we will update the effective date on this page. The revised policy takes effect on the day it is posted on this page.</p>
+<p>Previous effective date: November 25, 2026. Earlier versions can be seen in the history of the public repository that hosts this policy (github.com/wingoblin/policy).</p>
 
-<h2>14. Privacy officer and contact</h2>
+<h2>15. Privacy officer and contact</h2>
 <ul>
-<li><strong>Developer:</strong> Nemo Factory (네모팩토리)</li>
-<li><strong>Privacy officer:</strong> the app's developer</li>
+<li><strong>Developer:</strong> Nemo Factory</li>
+<li><strong>Privacy officer:</strong> Nemo Factory</li>
+<li><strong>Access requests and complaints:</strong> contact@nemofactory.co.kr</li>
 <li><strong>Contact:</strong> <a href="mailto:contact@nemofactory.co.kr">contact@nemofactory.co.kr</a></li>
 </ul>
 
-<h2>15. Remedies</h2>
+<h2>16. Remedies</h2>
 <p>If you need advice or wish to report a privacy violation, you may contact the following Korean authorities.</p>
 <ul>
 <li>Personal Information Infringement Report Center (KISA) — <a href="https://privacy.kisa.or.kr">privacy.kisa.or.kr</a> / 118</li>

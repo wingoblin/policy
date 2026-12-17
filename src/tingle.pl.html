@@ -1,8 +1,18 @@
 <h1>Tingle — Polityka prywatności</h1>
 
-<p><strong>Obowiązuje od:</strong> 25 listopada 2026 r.<br /><strong>Kontakt:</strong> contact@nemofactory.co.kr</p>
+<p><strong>Obowiązuje od:</strong> 17 grudnia 2026 r.<br /><strong>Kontakt:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>W jednym zdaniu</strong><br />Tingle nie wymaga rejestracji ani logowania i nie prosi o dane osobowe, takie jak imię i nazwisko czy dane kontaktowe. <strong>Tekst wpisywany klawiaturą Tingle nigdy nie jest zapisywany ani nigdzie wysyłany.</strong> <strong>Reklama z nagrodą</strong> jest odtwarzana tylko wtedy, gdy sam ją wybierzesz na ekranie płatności; to, co odczytuje sieć reklamowa, opisano w <strong>sekcji 5</strong>. Nie ma narzędzi analitycznych.</p>
+
+<h2>W skrócie</h2>
+<table>
+<tr><th>Dane</th><th>Cel</th><th>Kiedy i jak</th><th>Okres przechowywania</th></tr>
+<tr><td>E-mail do pomocy (Twój adres e-mail i treść wiadomości)</td><td>Odpowiedź do Ciebie</td><td>Tylko wtedy, gdy sam wyślesz nam e-mail</td><td>Usuwany po udzieleniu odpowiedzi (sekcja 9)</td></tr>
+<tr><td>Identyfikator wyświetlania reklam, informacje o urządzeniu, przybliżony region ustalony na podstawie adresu IP, obejrzane lub stuknięte reklamy (na Androidzie także informacje o zainstalowanych aplikacjach)</td><td>Wyświetlanie reklam, pomiar ich skuteczności, zapobieganie oszustwom reklamowym</td><td>Sieć reklamowa odczytuje je bezpośrednio z urządzenia użytkowników, którzy nie dokonali zakupu (sekcja 5)</td><td>Zgodnie z zasadami każdej sieci reklamowej</td></tr>
+<tr><td>Powiadomienie o zakupie: rodzaj zakupu, identyfikator produktu, kwota, numer zamówienia w sklepie; w logu serwera początek numeru zamówienia, user agent aplikacji i pierwsze dwie części adresu IP</td><td>Powiadomienie o sprzedaży, usuwanie zdublowanych powiadomień, wykrywanie nadużyć</td><td>Automatycznie po zakończeniu płatności na Androidzie (sekcja 6)</td><td>Usuwane automatycznie po upływie okresu przechowywania logów serwera</td></tr>
+<tr><td>Adres IP i czas dostępu (logi serwerów)</td><td>Sprawdzanie wersji i dostarczanie aktualizacji</td><td>Automatycznie, gdy aplikacja pobiera pliki (sekcja 6)</td><td>Zgodnie z zasadami każdego dostawcy</td></tr>
+</table>
+<p>Przetwarzamy e-maile do pomocy, aby odpowiedzieć na Twoją prośbę, a powiadomienia o zakupie i logi dostępu, ponieważ są potrzebne do świadczenia usługi i zakupów, o które prosisz (koreańska ustawa o ochronie danych osobowych, art. 15 ust. 1 pkt 4). Identyfikator wyświetlania reklam jest używany do reklam spersonalizowanych tylko wtedy, gdy zezwolisz na śledzenie (iPhone) lub zaakceptujesz reklamy spersonalizowane (Europa). Nigdy nie przetwarzamy tekstu wpisywanego klawiaturą, danych wrażliwych ani unikalnych identyfikatorów, takich jak numery dowodów osobistych.</p>
 
 <h2>1. Dane osobowe, które zbieramy</h2>
 <p><strong>Nie zbieramy żadnych.</strong> Żadne dane osobowe, takie jak imię i nazwisko, dane kontaktowe, e-mail czy zdjęcia, nigdy do nas nie trafiają. Nie ma kont, więc nie ma rejestracji ani logowania.</p>
@@ -44,13 +54,13 @@
 <li><strong>Sprawdzanie aktualizacji aplikacji (Expo):</strong> po otwarciu aplikacja pyta serwer aktualizacji Expo, czy dostępna jest nowa aktualizacja ekranów. Nie są przesyłane żadne dane osobowe; Twój adres IP może pozostać w logach tego serwera.</li>
 <li><strong>Żądania reklam:</strong> aby reklama ruszyła od razu po stuknięciu przycisku, użytkownicy, którzy niczego nie kupili, łączą się z siecią reklamową po otwarciu aplikacji i wczytują reklamę z wyprzedzeniem (sekcja 5). Po zakupie aplikacja nie łączy się już z siecią reklamową.</li>
 <li><strong>Płatności w sklepie:</strong> aplikacja komunikuje się na Twoim urządzeniu z App Store lub Google Play, aby wyświetlać ceny i realizować zakupy.</li>
-<li><strong>Powiadomienie o zakupie (tylko Android):</strong> na Androidzie w chwili zakończenia płatności aplikacja wysyła jedno żądanie do naszego serwera (<code>gwansang-server.onrender.com</code>, hostowanego w Render), aby poinformować dewelopera, że „sprzedano jedną sztukę”. Zawiera ono tylko <strong>nazwę aplikacji, platformę, identyfikator produktu, kwotę i numer zamówienia w sklepie</strong>; bez imienia i nazwiska, danych kontaktowych, identyfikatora urządzenia ani wpisanego tekstu. Serwer przekazuje to jako jedną linijkę do komunikatora dewelopera (Telegram), używa numeru zamówienia tylko przez chwilę, aby nie wysłać tego samego powiadomienia dwa razy, i go nie przechowuje. Na iPhonie to żądanie nie jest wysyłane.</li>
+<li><strong>Powiadomienie o zakupie (tylko Android):</strong> na Androidzie w chwili zakończenia płatności aplikacja wysyła jedno żądanie do naszego serwera (<code>gwansang-server.onrender.com</code>, hostowanego w Render), aby poinformować dewelopera, że „sprzedano jedną sztukę”. Zawiera ono tylko <strong>nazwę aplikacji, platformę, rodzaj zakupu, identyfikator produktu, kwotę i numer zamówienia w sklepie</strong>; bez imienia i nazwiska, danych kontaktowych, identyfikatora urządzenia ani wpisanego tekstu. Serwer przekazuje do komunikatora dewelopera (Telegram) jako jedną linijkę tylko nazwę aplikacji, produkt i kwotę; numer zamówienia nie jest wysyłany do komunikatora. Numer zamówienia jest przez chwilę przechowywany w pamięci serwera, aby uniknąć zdublowanych powiadomień, i nie jest zapisywany w żadnej bazie danych. Jednak aby wykrywać nadużycia, log dostępu serwera zachowuje jedną linijkę z pierwszymi 24 znakami numeru zamówienia, user agentem aplikacji i pierwszymi dwiema częściami adresu IP (np. 1.2.x.x); jest on usuwany automatycznie po upływie okresu przechowywania logów w Render. Na iPhonie to żądanie nie jest wysyłane.</li>
 </ul>
 
 <h2>7. Co jest przechowywane tylko na Twoim urządzeniu</h2>
-<p>Wybrany dźwięk, kolor i kształt klawiszy, układ klawiatury (koreański Dubeolsik, Cheonjiin, Danmoeum), włączenie lub wyłączenie wibracji i dźwięku przy puszczaniu klawisza, wybrany język, status dostępu (kiedy kończy się subskrypcja, dostęp dożywotni lub bezpłatne korzystanie), Twój wybór dotyczący reklam spersonalizowanych (czy w EOG, Wielkiej Brytanii i Szwajcarii zaakceptowano je, czy odrzucono) oraz zapis ochrony przed nadużyciami reklam (kilka znaczników czasu używanych do krótkiego wstrzymania reklam, jeśli są wielokrotnie stukane w krótkim czasie). Dane te pozostają tylko na urządzeniu (w pamięci współdzielonej przez aplikację i klawiaturę) i <strong>są usuwane po usunięciu aplikacji.</strong> Żadne z nich nie pozwala Cię zidentyfikować. Głośność oraz napis na spacji (jedna linijka wpisana w ustawieniach aplikacji) również są zapisywane tylko tam i nie trafiają do sieci reklamowych ani do nas.</p>
+<p>Wybrany dźwięk, kolor i kształt klawiszy, układ klawiatury (koreański Dubeolsik, Cheonjiin, Danmoeum), włączenie lub wyłączenie wibracji i dźwięku przy puszczaniu klawisza, wybrany język, status dostępu (kiedy kończy się subskrypcja, dostęp dożywotni lub bezpłatne korzystanie), Twój wybór dotyczący reklam spersonalizowanych (czy w EOG, Wielkiej Brytanii i Szwajcarii zaakceptowano je, czy odrzucono) oraz zapis ochrony przed nadużyciami reklam (kilka znaczników czasu używanych do krótkiego wstrzymania reklam, jeśli są wielokrotnie stukane w krótkim czasie), kopia pobranych ustawień reklam oraz zapis dotyczący tego, kiedy prosiliśmy o ocenę aplikacji (data pierwszego uruchomienia, liczba próśb, ostatni raz). Dane te pozostają tylko na urządzeniu (w pamięci współdzielonej przez aplikację i klawiaturę) i <strong>są usuwane po usunięciu aplikacji.</strong> Żadne z nich nie pozwala Cię zidentyfikować. Głośność oraz napis na spacji (jedna linijka wpisana w ustawieniach aplikacji) również są zapisywane tylko tam i nie trafiają do sieci reklamowych ani do nas.</p>
 
-<h2>8. Udostępnianie, przekazywanie za granicę, sprzedaż</h2>
+<h2>8. Udostępnianie, podmioty przetwarzające, przekazywanie za granicę, sprzedaż</h2>
 <p>Nie przekazujemy ani nie sprzedajemy żadnych informacji podmiotom trzecim. Płatności są przetwarzane bezpośrednio przez Apple i Google zgodnie z ich własnymi zasadami. Jednak wartości, które sieci reklamowe odczytują bezpośrednio z Twojego urządzenia (sekcja 5), są wysyłane na zagraniczne serwery tych firm.</p>
 <table>
 <tr><th>Odbiorca</th><th>Dane</th><th>Cel</th></tr>
@@ -58,29 +68,53 @@
 </table>
 <p>Jeśli tego nie chcesz, wyłącz śledzenie, aby identyfikator wyświetlania reklam nie był udostępniany.</p>
 
+<p><strong>Podmioty przetwarzające</strong> — Aplikacja działa na serwerach poniższych firm. Sami nie przekazujemy im żadnych danych użytkowników, ale gdy aplikacja się łączy, Twój adres IP i czas dostępu są zapisywane w ich logach, a serwer powiadomień o zakupie otrzymuje wartości z sekcji 6, dlatego wymieniamy je jako podmioty przetwarzające. Nie używają tych wartości poza prowadzeniem usługi i chronią je zgodnie z własnymi warunkami i zasadami.</p>
+<table>
+<tr><th>Podmiot przetwarzający (kraj)</th><th>Zadanie</th><th>Dane</th><th>Okres</th></tr>
+<tr><td>Netlify, Inc. (USA)</td><td>Dostarczanie pliku sprawdzania wersji</td><td>Adres IP, czas dostępu</td><td>Okres przechowywania logów u dostawcy</td></tr>
+<tr><td>650 Industries, Inc. (Expo, USA)</td><td>Dostarczanie aktualizacji aplikacji</td><td>Adres IP, czas dostępu, wersja aplikacji, typ urządzenia</td><td>Okres przechowywania logów u dostawcy</td></tr>
+<tr><td>Render Services, Inc. (USA)</td><td>Obsługa serwera powiadomień o zakupie (Android)</td><td>Wartości powiadomienia o zakupie i log serwera z sekcji 6</td><td>Okres przechowywania logów u dostawcy</td></tr>
+</table>
+<p><strong>Przekazywanie za granicę</strong> — Wymienione wyżej firmy oraz sieci reklamowe z sekcji 5 mają serwery za granicą, w tym w USA. Gdy korzystasz z aplikacji, wymienione dane są w razie potrzeby wysyłane przez internet (szyfrowane połączenie HTTPS) i przechowywane przez okresy podane wyżej. Przekazania te opierają się na art. 28-8 ust. 1 pkt 3 koreańskiej ustawy o ochronie danych osobowych (powierzenie i przechowywanie potrzebne do świadczenia usługi, ujawnione w niniejszej polityce); identyfikator wyświetlania reklam jest używany do reklam spersonalizowanych tylko za Twoim zezwoleniem na śledzenie lub zgodą. Jeśli tego nie chcesz, wyłącz śledzenie lub usuń swój identyfikator reklamowy. Klawiatura nigdy nie łączy się z internetem, więc podczas samego korzystania z klawiatury nic nie jest wysyłane. Dane kontaktowe każdej firmy znajdziesz w jej polityce prywatności.</p>
+
 <h2>9. Przechowywanie i usuwanie</h2>
 <p>Nie przechowujemy danych użytkowników, więc nie ma nic, o usunięcie czego musiałbyś nas prosić. Wartości odczytane przez sieci reklamowe są przechowywane i usuwane zgodnie z ich własnymi zasadami. Wartości na Twoim urządzeniu są usuwane po usunięciu aplikacji. E-maile otrzymane przez Kontakt przechowujemy tylko tak długo, jak to potrzebne do udzielenia odpowiedzi, a następnie je usuwamy.</p>
+<p><strong>Sposób niszczenia danych</strong> — Dane są usuwane bez zwłoki, gdy ich cel zostanie osiągnięty. E-maile do pomocy usuwamy ze skrzynki po udzieleniu odpowiedzi i opróżniamy kosz, aby nie dało się ich odzyskać. Log serwera powiadomień o zakupie jest usuwany automatycznie po upływie okresu przechowywania logów w Render, a numery zamówień w pamięci serwera znikają po jego ponownym uruchomieniu. Wartości na Twoim urządzeniu są usuwane po usunięciu aplikacji. Nie przechowujemy danych osobowych na papierze ani osobno na podstawie innych przepisów; zapisy zakupów przechowują Apple i Google zgodnie z obowiązującym prawem i własnymi zasadami.</p>
 
-<h2>10. Dzieci poniżej 14 roku życia</h2>
-<p>Nie zbieramy świadomie danych osobowych dzieci. Jeśli śledzenie jest wyłączone, identyfikator wyświetlania reklam nie jest używany do reklam spersonalizowanych.</p>
+<h2>10. Środki bezpieczeństwa</h2>
+<ul>
+<li><strong>Organizacyjne</strong> — Z danymi osobowymi może postępować tylko jedna osoba, osoba odpowiedzialna za prywatność, a zbieramy wyłącznie to, czego aplikacja potrzebuje do działania.</li>
+<li><strong>Techniczne</strong> — Każde żądanie wysyłane przez aplikację przechodzi przez szyfrowane połączenie HTTPS. Klawiatura nigdy nie łączy się z internetem i nigdy nie zapisuje tego, co wpisujesz. Nasze serwery nie mają bazy danych z danymi osobowymi użytkowników. Punkt końcowy powiadomień o zakupie odrzuca żądania bez swojego klucza i ogranicza liczbę żądań na adres IP, a jego log zachowuje tylko początek numeru zamówienia i pierwsze dwie części adresu IP.</li>
+<li><strong>Fizyczne</strong> — Nie mamy własnej serwerowni ani dokumentacji papierowej; serwery działają w obiektach podmiotów przetwarzających z sekcji 8.</li>
+</ul>
 
-<h2>11. Pochodzenie dźwięków i obrazów</h2>
+
+<h2>11. Dzieci poniżej 14 roku życia</h2>
+<p>Nie zbieramy świadomie danych osobowych dzieci. Jeśli śledzenie jest wyłączone, identyfikator wyświetlania reklam nie jest używany do reklam spersonalizowanych. Opiekun prawny dziecka poniżej 14 roku życia może wykonywać prawa użytkownika w jego imieniu.</p>
+
+<h2>12. Pochodzenie dźwięków i obrazów</h2>
 <p>Dźwięki klawiatury to nagrania na wolnych licencjach (CC0, CC BY) oraz dźwięki, które sami zsyntezowaliśmy; ich źródła są wymienione na ekranie „Autorzy dźwięków” w aplikacji.</p>
 
-<h2>12. Twoje prawa</h2>
+<h2>13. Twoje prawa</h2>
 <p>Zgodnie z obowiązującymi przepisami o ochronie prywatności możesz żądać dostępu do swoich danych osobowych, ich sprostowania, usunięcia lub ograniczenia przetwarzania. Nie przechowujemy jednak żadnych danych osobowych, więc nie ma czego żądać; wartości na swoim urządzeniu możesz w każdej chwili sam usunąć, usuwając aplikację.</p>
+<p><strong>Jak skorzystać z praw</strong> — Napisz e-mail do osoby odpowiedzialnej za prywatność na adres podany poniżej. Opiekun prawny lub osoba przez Ciebie upoważniona może także złożyć wniosek w Twoim imieniu, dołączając pisemne upoważnienie. Działamy w ciągu 10 dni od otrzymania wniosku i informujemy o wyniku e-mailem; jeśli odmawiamy lub zwlekamy, wyjaśniamy powód i sposób wniesienia sprzeciwu. W sprawie e-maila do pomocy, który nam wysłałeś, napisz do nas, a od razu go pokażemy, poprawimy lub usuniemy.</p>
+<p><strong>Rezygnacja z identyfikatora wyświetlania reklam</strong> — iPhone: <em>Ustawienia → Prywatność i ochrona → Śledzenie</em>, a następnie wyłącz tę aplikację (lub „Zezwalaj aplikacjom na prośby o śledzenie”). Możesz też wyłączyć Reklamy spersonalizowane w <em>Ustawienia → Prywatność i ochrona → Reklamy Apple</em>. Android: <em>Ustawienia → Prywatność (lub Google) → Reklamy → Usuń identyfikator reklamowy</em>. W EOG, Wielkiej Brytanii i Szwajcarii możesz to zmienić także w Menu (☰) &gt; Prywatność reklam. Po zakupie aplikacja nie łączy się już z sieciami reklamowymi.</p>
+<p><strong>Przenoszenie danych</strong> — Nie przechowujemy danych użytkowników, więc nie ma czego przenosić gdzie indziej.</p>
+<p><strong>Zautomatyzowane decyzje</strong> — Nie podejmujemy wobec Ciebie decyzji w sposób w pełni zautomatyzowany (art. 37-2 koreańskiej ustawy o ochronie danych osobowych). To, którą reklamę wyświetli sieć reklamowa, zależy od zasad tej sieci.</p>
 
-<h2>13. Zmiany niniejszej polityki</h2>
+<h2>14. Zmiany niniejszej polityki</h2>
 <p>Jeśli niniejsza polityka się zmieni, zaktualizujemy datę wejścia w życie na tej stronie. Zmieniona polityka obowiązuje od dnia opublikowania na tej stronie.</p>
+<p>Poprzednia data wejścia w życie: 25 listopada 2026 r. Wcześniejsze wersje można zobaczyć w historii publicznego repozytorium, w którym znajduje się ta polityka (github.com/wingoblin/policy).</p>
 
-<h2>14. Osoba odpowiedzialna za prywatność i kontakt</h2>
+<h2>15. Osoba odpowiedzialna za prywatność i kontakt</h2>
 <ul>
-<li><strong>Deweloper:</strong> Nemo Factory (네모팩토리)</li>
-<li><strong>Osoba odpowiedzialna za prywatność:</strong> deweloper aplikacji</li>
+<li><strong>Deweloper:</strong> Nemo Factory</li>
+<li><strong>Osoba odpowiedzialna za prywatność:</strong> Nemo Factory</li>
+<li><strong>Wnioski o dostęp i skargi:</strong> nie ma osobnego działu; osoba odpowiedzialna za prywatność przyjmuje je i rozpatruje bezpośrednio pod poniższym adresem e-mail</li>
 <li><strong>Kontakt:</strong> <a href="mailto:contact@nemofactory.co.kr">contact@nemofactory.co.kr</a></li>
 </ul>
 
-<h2>15. Środki ochrony prawnej</h2>
+<h2>16. Środki ochrony prawnej</h2>
 <p>Jeśli potrzebujesz porady lub chcesz zgłosić naruszenie prywatności, możesz skontaktować się z następującymi koreańskimi organami.</p>
 <ul>
 <li>Centrum Zgłaszania Naruszeń Prywatności (KISA) — <a href="https://privacy.kisa.or.kr">privacy.kisa.or.kr</a> / 118</li>

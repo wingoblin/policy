@@ -1,8 +1,18 @@
 <h1>Dasar Privasi Tingle</h1>
 
-<p><strong>Berkuat kuasa:</strong> 25 November 2026<br /><strong>Hubungi:</strong> contact@nemofactory.co.kr</p>
+<p><strong>Berkuat kuasa:</strong> 17 Disember 2026<br /><strong>Hubungi:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>Secara ringkas</strong><br />Tingle tiada pendaftaran dan tiada log masuk, dan tidak meminta maklumat peribadi seperti nama atau butiran hubungan anda. <strong>Teks yang anda taip dengan papan kekunci Tingle tidak pernah disimpan dan tidak pernah dihantar ke mana-mana.</strong> <strong>Iklan berganjaran</strong> hanya dimainkan apabila anda sendiri memilihnya di skrin pembayaran; apa yang dibaca oleh rangkaian iklan diterangkan dalam <strong>seksyen 5</strong>. Tiada alat analitik.</p>
+
+<h2>Sepintas lalu</h2>
+<table>
+<tr><th>Data</th><th>Tujuan</th><th>Bila dan bagaimana</th><th>Disimpan</th></tr>
+<tr><td>E-mel sokongan (alamat e-mel anda dan apa yang anda tulis)</td><td>Membalas anda</td><td>Hanya apabila anda menghantar e-mel kepada kami</td><td>Dipadam selepas kami membalas (bahagian 9)</td></tr>
+<tr><td>ID pengiklanan, maklumat peranti, kawasan kasar yang dianggar daripada IP, iklan yang dilihat atau diketik (pada Android, juga maklumat apl yang dipasang)</td><td>Memaparkan iklan, mengukurnya, mencegah penipuan iklan</td><td>Dibaca terus daripada peranti pengguna yang belum membeli oleh rangkaian iklan (bahagian 5)</td><td>Mengikut dasar setiap rangkaian iklan</td></tr>
+<tr><td>Pemberitahuan pembelian: jenis pembelian, ID produk, jumlah, nombor pesanan kedai; dalam log pelayan, permulaan nombor pesanan, user agent apl dan dua bahagian pertama alamat IP</td><td>Pemberitahuan jualan, membuang pemberitahuan berganda, mengesan permintaan yang menyalahgunakan</td><td>Secara automatik apabila pembayaran selesai pada Android (bahagian 6)</td><td>Dipadam secara automatik apabila tempoh simpanan log pelayan tamat</td></tr>
+<tr><td>Alamat IP dan masa capaian (log pelayan)</td><td>Semakan versi dan penghantaran kemas kini</td><td>Secara automatik apabila apl mengambil fail (bahagian 6)</td><td>Mengikut dasar setiap penyedia</td></tr>
+</table>
+<p>Kami memproses e-mel sokongan untuk menjawab permintaan anda, serta pemberitahuan pembelian dan log capaian kerana ia diperlukan untuk menyediakan perkhidmatan dan pembelian yang anda minta (Akta Perlindungan Maklumat Peribadi Korea, Perkara 15(1)(4)). ID pengiklanan digunakan untuk iklan yang diperibadikan hanya jika anda membenarkan penjejakan (iPhone) atau menerima iklan yang diperibadikan (Eropah). Kami tidak pernah memproses teks yang anda taip dengan papan kekunci, data sensitif, atau pengecam unik seperti nombor kad pengenalan negara.</p>
 
 <h2>1. Maklumat peribadi yang kami kumpul</h2>
 <p><strong>Kami tidak mengumpul apa-apa.</strong> Tiada maklumat peribadi seperti nama, butiran hubungan, e-mel atau foto yang sampai kepada kami. Tiada fungsi akaun, jadi tiada pendaftaran atau log masuk.</p>
@@ -44,43 +54,67 @@
 <li><strong>Semakan kemas kini apl (Expo):</strong> apabila dibuka, apl bertanya kepada pelayan kemas kini Expo sama ada terdapat kemas kini skrin baharu. Tiada maklumat peribadi disertakan; alamat IP anda mungkin tercatat dalam log pelayan tersebut.</li>
 <li><strong>Permintaan iklan:</strong> supaya iklan terus dimainkan sebaik sahaja butang diketik, pengguna yang belum membuat pembelian bersambung ke rangkaian iklan apabila membuka apl dan memuatkan iklan terlebih dahulu (seksyen 5). Selepas membeli, apl tidak lagi bersambung ke rangkaian iklan.</li>
 <li><strong>Pembayaran kedai:</strong> apl berkomunikasi dengan App Store atau Google Play pada peranti anda untuk memaparkan harga dan membuat pembelian.</li>
-<li><strong>Pemberitahuan pembelian (Android sahaja):</strong> pada Android, sebaik sahaja pembayaran selesai, apl menghantar satu permintaan ke pelayan kami (<code>gwansang-server.onrender.com</code>, dihoskan di Render) untuk memberitahu pembangun bahawa "satu telah dijual". Ia hanya mengandungi <strong>nama apl, platform, ID produk, jumlah dan nombor pesanan kedai</strong>; tiada nama, butiran hubungan, pengecam peranti atau teks yang ditaip. Pelayan memanjangkannya dalam satu baris ke aplikasi pesanan pembangun (Telegram), menggunakan nombor pesanan hanya seketika supaya pemberitahuan yang sama tidak dihantar dua kali, dan tidak menyimpannya. Permintaan ini tidak dihantar pada iPhone.</li>
+<li><strong>Pemberitahuan pembelian (Android sahaja):</strong> pada Android, sebaik sahaja pembayaran selesai, apl menghantar satu permintaan ke pelayan kami (<code>gwansang-server.onrender.com</code>, dihoskan di Render) untuk memberitahu pembangun bahawa "satu telah dijual". Ia hanya mengandungi <strong>nama apl, platform, jenis pembelian, ID produk, jumlah dan nombor pesanan kedai</strong>; tiada nama, butiran hubungan, pengecam peranti atau teks yang ditaip. Pelayan hanya memanjangkan nama apl, produk dan jumlah dalam satu baris ke aplikasi pesanan pembangun (Telegram); nombor pesanan tidak dihantar ke aplikasi pesanan itu. Nombor pesanan disimpan seketika dalam memori pelayan supaya pemberitahuan tidak berganda dan tidak disimpan dalam mana-mana pangkalan data. Namun, untuk mengesan permintaan yang menyalahgunakan, log capaian pelayan menyimpan satu baris dengan 24 aksara pertama nombor pesanan, user agent apl dan dua bahagian pertama alamat IP (cth. 1.2.x.x); baris itu dipadam secara automatik apabila tempoh simpanan log Render tamat. Permintaan ini tidak dihantar pada iPhone.</li>
 </ul>
 
 <h2>7. Apa yang disimpan pada peranti anda sahaja</h2>
-<p>Bunyi yang dipilih, warna dan bentuk kekunci, susun atur papan kekunci (Korea Dubeolsik, Cheonjiin, Danmoeum), getaran dan bunyi semasa melepaskan kekunci (hidup atau mati), bahasa yang dipilih, status akses (bila langganan, akses seumur hidup atau penggunaan percuma tamat), pilihan persetujuan iklan yang diperibadikan (sama ada anda menerima atau menolaknya di EEA, UK dan Switzerland) dan rekod perlindungan penyalahgunaan iklan (beberapa cap masa untuk menjeda iklan seketika jika diketik berulang kali dalam masa singkat). Semua ini hanya berada dalam peranti (dalam storan yang dikongsi oleh apl dan papan kekunci) dan <strong>dipadam bersama apabila anda memadam apl.</strong> Tiada satu pun yang boleh mengenal pasti anda. Kelantangan bunyi dan tulisan pada kekunci ruang (satu baris yang ditulis sendiri dalam tetapan aplikasi) juga disimpan di tempat yang sama sahaja dan tidak dihantar kepada rangkaian iklan atau kepada kami.</p>
+<p>Bunyi yang dipilih, warna dan bentuk kekunci, susun atur papan kekunci (Korea Dubeolsik, Cheonjiin, Danmoeum), getaran dan bunyi semasa melepaskan kekunci (hidup atau mati), bahasa yang dipilih, status akses (bila langganan, akses seumur hidup atau penggunaan percuma tamat), pilihan persetujuan iklan yang diperibadikan (sama ada anda menerima atau menolaknya di EEA, UK dan Switzerland) dan rekod perlindungan penyalahgunaan iklan (beberapa cap masa untuk menjeda iklan seketika jika diketik berulang kali dalam masa singkat), salinan tetapan iklan yang dimuat turun, dan rekod bila kami meminta anda menilai apl (tarikh pelancaran pertama, bilangan permintaan, kali terakhir). Semua ini hanya berada dalam peranti (dalam storan yang dikongsi oleh apl dan papan kekunci) dan <strong>dipadam bersama apabila anda memadam apl.</strong> Tiada satu pun yang boleh mengenal pasti anda. Kelantangan bunyi dan tulisan pada kekunci ruang (satu baris yang ditulis sendiri dalam tetapan aplikasi) juga disimpan di tempat yang sama sahaja dan tidak dihantar kepada rangkaian iklan atau kepada kami.</p>
 
-<h2>8. Pemberian kepada pihak ketiga, pemindahan ke luar negara, penjualan</h2>
+<h2>8. Pemberian kepada pihak ketiga, pemproses, pemindahan ke luar negara, penjualan</h2>
 <p>Kami tidak memberikan atau menjual sebarang maklumat kepada pihak ketiga. Pembayaran diproses terus oleh Apple dan Google mengikut dasar mereka sendiri. Walau bagaimanapun, nilai yang dibaca oleh rangkaian iklan terus daripada peranti (seksyen 5) dihantar ke pelayan syarikat tersebut di luar negara.</p>
 <table>
 <tr><th>Penerima</th><th>Butiran</th><th>Tujuan</th></tr>
 <tr><td>Unity Technologies (LevelPlay / ironSource · Unity Ads), Liftoff (Vungle), Meta Platforms, Inc. (Meta Audience Network) dan rangkaian iklan yang diantara</td><td>Pengecam pengiklanan, peranti / OS / versi apl, anggaran negara dan bahasa, interaksi iklan</td><td>Memaparkan iklan dan mengukur prestasi</td></tr>
 </table>
 <p>Jika anda tidak mahu, matikan kebenaran penjejakan untuk menghalang pengecam pengiklanan daripada diberikan.</p>
+<p><strong>Pemproses</strong> — Apl ini berjalan pada pelayan syarikat berikut. Kami sendiri tidak menyerahkan sebarang data pengguna kepada mereka, tetapi apabila apl bersambung, alamat IP dan masa capaian anda direkodkan dalam log mereka, dan pelayan pemberitahuan pembelian menerima nilai dalam bahagian 6, jadi kami menyenaraikan mereka sebagai pemproses. Mereka tidak menggunakan nilai ini di luar menjalankan perkhidmatan dan melindunginya mengikut terma dan dasar mereka sendiri.</p>
+<table>
+<tr><th>Pemproses (negara)</th><th>Tugas</th><th>Data</th><th>Tempoh</th></tr>
+<tr><td>Netlify, Inc. (AS)</td><td>Menghantar fail semakan versi</td><td>Alamat IP, masa capaian</td><td>Tempoh simpanan log penyedia</td></tr>
+<tr><td>650 Industries, Inc. (Expo, AS)</td><td>Menghantar kemas kini apl</td><td>Alamat IP, masa capaian, versi apl, jenis peranti</td><td>Tempoh simpanan log penyedia</td></tr>
+<tr><td>Render Services, Inc. (AS)</td><td>Menjalankan pelayan pemberitahuan pembelian (Android)</td><td>Nilai pemberitahuan pembelian dan log pelayan dalam bahagian 6</td><td>Tempoh simpanan log penyedia</td></tr>
+</table>
+<p><strong>Pemindahan ke luar negara</strong> — Syarikat di atas dan rangkaian iklan dalam bahagian 5 mempunyai pelayan di luar negara, termasuk di AS. Semasa anda menggunakan apl, data yang disenaraikan dihantar melalui internet (HTTPS yang disulitkan) mengikut keperluan dan disimpan untuk tempoh yang ditunjukkan di atas. Pemindahan ini berdasarkan Perkara 28-8(1)(3) Akta Perlindungan Maklumat Peribadi Korea (penyumberan luar dan penyimpanan yang diperlukan untuk menjalankan perkhidmatan, didedahkan dalam dasar ini); ID pengiklanan digunakan untuk iklan yang diperibadikan hanya dengan kebenaran penjejakan atau persetujuan anda. Jika anda tidak mahu, matikan penjejakan atau padam ID pengiklanan anda. Papan kekunci tidak pernah bersambung ke internet, jadi tiada apa-apa dihantar semasa anda hanya menggunakan papan kekunci. Butiran hubungan setiap syarikat terdapat dalam dasar privasinya.</p>
+
+
 
 <h2>9. Tempoh penyimpanan dan pemadaman</h2>
 <p>Kami tidak menyimpan data pengguna, jadi tiada apa-apa untuk anda minta dipadam. Nilai yang dibaca oleh rangkaian iklan disimpan dan dipadam mengikut dasar mereka. Nilai pada peranti dipadam bersama apabila apl dipadam. E-mel yang diterima melalui Hubungi hanya disimpan selama diperlukan untuk membalas, kemudian dipadam.</p>
+<p><strong>Cara kami memusnahkan data</strong> — Data dipadam tanpa lengah sebaik sahaja tujuannya tercapai. E-mel sokongan dipadam daripada peti mel selepas kami membalas, dan tong sampah dikosongkan supaya tidak boleh dipulihkan. Log pelayan pemberitahuan pembelian dipadam secara automatik apabila tempoh simpanan log Render tamat, dan nombor pesanan dalam memori pelayan hilang apabila pelayan dimulakan semula. Nilai pada peranti dipadam apabila anda memadam apl. Kami tidak menyimpan maklumat peribadi di atas kertas, dan tiada apa-apa disimpan berasingan di bawah undang-undang lain; rekod pembelian disimpan oleh Apple dan Google mengikut undang-undang yang terpakai dan dasar mereka sendiri.</p>
 
-<h2>10. Kanak-kanak bawah 14 tahun</h2>
-<p>Kami tidak dengan sengaja mengumpul maklumat peribadi kanak-kanak. Jika kebenaran penjejakan dimatikan, pengecam pengiklanan tidak digunakan untuk iklan yang diperibadikan.</p>
+<h2>10. Langkah keselamatan</h2>
+<ul>
+<li><strong>Pentadbiran</strong> — Hanya seorang, pegawai privasi, yang boleh mengendalikan maklumat peribadi, dan kami hanya mengumpul apa yang diperlukan untuk apl berfungsi.</li>
+<li><strong>Teknikal</strong> — Setiap permintaan yang dihantar apl melalui HTTPS yang disulitkan. Papan kekunci tidak pernah bersambung ke internet dan tidak pernah menyimpan apa yang anda taip. Pelayan kami tidak mempunyai pangkalan data maklumat peribadi pengguna. Titik akhir pemberitahuan pembelian menolak permintaan tanpa kuncinya dan mengehadkan bilangan permintaan bagi setiap IP, dan lognya hanya menyimpan permulaan nombor pesanan dan dua bahagian pertama alamat IP.</li>
+<li><strong>Fizikal</strong> — Kami tidak mempunyai bilik pelayan atau rekod kertas sendiri; pelayan berjalan di kemudahan pemproses dalam bahagian 8.</li>
+</ul>
 
-<h2>11. Kredit bunyi dan imej</h2>
+<h2>11. Kanak-kanak bawah 14 tahun</h2>
+<p>Kami tidak dengan sengaja mengumpul maklumat peribadi kanak-kanak. Jika kebenaran penjejakan dimatikan, pengecam pengiklanan tidak digunakan untuk iklan yang diperibadikan. Penjaga sah kanak-kanak di bawah 14 tahun boleh menggunakan hak pengguna bagi pihak kanak-kanak itu.</p>
+
+<h2>12. Kredit bunyi dan imej</h2>
 <p>Bunyi papan kekunci ialah rakaman berlesen bebas (CC0, CC BY) dan bunyi yang kami sintesis sendiri; sumbernya disenaraikan pada skrin "Kredit bunyi" dalam apl.</p>
 
-<h2>12. Hak anda</h2>
+<h2>13. Hak anda</h2>
 <p>Di bawah undang-undang privasi yang terpakai, anda boleh meminta akses, pembetulan, pemadaman atau penghentian pemprosesan maklumat peribadi anda. Walau bagaimanapun, kami tidak memegang sebarang maklumat peribadi, jadi tiada apa-apa untuk diminta; nilai pada peranti boleh anda padam sendiri bila-bila masa dengan memadam apl.</p>
+<p><strong>Cara menggunakan hak anda</strong> — E-mel pegawai privasi di alamat di bawah. Penjaga sah atau seseorang yang anda beri kuasa juga boleh meminta bagi pihak anda dengan melampirkan surat kuasa. Kami bertindak dalam tempoh 10 hari selepas menerima permintaan dan memaklumkan hasilnya melalui e-mel; jika kami menolak atau menangguh, kami menerangkan sebabnya dan cara membantah. Bagi e-mel sokongan yang anda hantar kepada kami, mintalah melalui e-mel dan kami akan segera menunjukkan, membetulkan atau memadamnya.</p>
+<p><strong>Menolak ID pengiklanan</strong> — iPhone: <em>Tetapan → Privasi &amp; Keselamatan → Penjejakan</em>, kemudian matikan apl ini (atau "Benarkan Apl Meminta untuk Menjejak"). Anda juga boleh mematikan Iklan Peribadi di bawah <em>Tetapan → Privasi &amp; Keselamatan → Pengiklanan Apple</em>. Android: <em>Tetapan → Privasi (atau Google) → Iklan → Padam ID pengiklanan</em>. Di EEA, UK dan Switzerland anda juga boleh menukarnya di bawah Menu (☰) &gt; Iklan yang diperibadikan. Selepas anda membeli, apl tidak lagi bersambung ke rangkaian iklan.</p>
+<p><strong>Kebolehpindahan data</strong> — Kami tidak menyimpan data pengguna, jadi tiada apa-apa untuk dipindahkan ke tempat lain.</p>
+<p><strong>Keputusan automatik</strong> — Kami tidak membuat keputusan yang menjejaskan anda melalui cara automatik sepenuhnya (Perkara 37-2 Akta Perlindungan Maklumat Peribadi Korea). Iklan yang dipaparkan oleh rangkaian iklan mengikut dasar rangkaian itu.</p>
 
-<h2>13. Perubahan pada dasar ini</h2>
+<h2>14. Perubahan pada dasar ini</h2>
 <p>Jika dasar ini berubah, kami akan memaklumkannya dengan mengemas kini tarikh berkuat kuasa pada halaman ini. Dasar yang diubah berkuat kuasa mulai hari ia disiarkan pada halaman ini.</p>
+<p>Tarikh berkuat kuasa sebelumnya: 25 November 2026. Versi terdahulu boleh dilihat dalam sejarah repositori awam yang menghoskan dasar ini (github.com/wingoblin/policy).</p>
 
-<h2>14. Pegawai privasi dan hubungan</h2>
+<h2>15. Pegawai privasi dan hubungan</h2>
 <ul>
-<li><strong>Pembangun:</strong> Nemo Factory (네모팩토리)</li>
-<li><strong>Pegawai privasi:</strong> pembangun apl sendiri</li>
+<li><strong>Pembangun:</strong> Nemo Factory</li>
+<li><strong>Pegawai privasi:</strong> Nemo Factory</li>
+<li><strong>Permintaan capaian dan aduan:</strong> tiada jabatan berasingan; pegawai privasi menerima dan mengendalikannya terus melalui e-mel di bawah</li>
 <li><strong>Hubungi:</strong> <a href="mailto:contact@nemofactory.co.kr">contact@nemofactory.co.kr</a></li>
 </ul>
 
-<h2>15. Remedi</h2>
+<h2>16. Remedi</h2>
 <p>Jika anda memerlukan nasihat atau ingin melaporkan pelanggaran privasi, anda boleh menghubungi pihak berkuasa Korea berikut.</p>
 <ul>
 <li>Pusat Laporan Pelanggaran Maklumat Peribadi (KISA) — <a href="https://privacy.kisa.or.kr">privacy.kisa.or.kr</a> / 118</li>

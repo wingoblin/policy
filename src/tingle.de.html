@@ -1,8 +1,18 @@
 <h1>Tingle — Datenschutzerklärung</h1>
 
-<p><strong>Gültig ab:</strong> 25. November 2026<br /><strong>Kontakt:</strong> contact@nemofactory.co.kr</p>
+<p><strong>Gültig ab:</strong> 17. Dezember 2026<br /><strong>Kontakt:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>In einem Satz</strong><br />Tingle hat keine Registrierung und keine Anmeldung und fragt nicht nach personenbezogenen Daten wie Ihrem Namen oder Ihren Kontaktdaten. <strong>Text, den Sie mit der Tingle-Tastatur eingeben, wird weder gespeichert noch irgendwohin gesendet.</strong> Eine <strong>Werbung mit Belohnung</strong> wird nur abgespielt, wenn Sie sie auf dem Kaufbildschirm selbst auswählen; was das Werbenetzwerk dabei ausliest, ist in <strong>Abschnitt 5</strong> beschrieben. Es gibt keine Analysedienste.</p>
+
+<h2>Auf einen Blick</h2>
+<table>
+<tr><th>Daten</th><th>Zweck</th><th>Wann und wie</th><th>Aufbewahrung</th></tr>
+<tr><td>Support-E-Mail (Ihre E-Mail-Adresse und Ihr Text)</td><td>Antwort an Sie</td><td>Nur, wenn Sie uns eine E-Mail senden</td><td>Wird gelöscht, sobald wir geantwortet haben (Abschnitt 9)</td></tr>
+<tr><td>Werbe-ID, Geräteinformationen, aus der IP-Adresse abgeleitete ungefähre Region, angesehene oder angetippte Werbung (unter Android auch Informationen zu installierten Apps)</td><td>Anzeige und Messung von Werbung, Schutz vor Werbebetrug</td><td>Wird bei Nutzern, die nichts gekauft haben, vom Werbenetzwerk direkt vom Gerät ausgelesen (Abschnitt 5)</td><td>Nach der Richtlinie des jeweiligen Werbenetzwerks</td></tr>
+<tr><td>Kaufbenachrichtigung: Kaufart, Produkt-ID, Betrag, Store-Bestellnummer; im Server-Protokoll der Anfang der Bestellnummer, der User-Agent der App und die ersten beiden Teile der IP-Adresse</td><td>Verkaufsbenachrichtigung, Vermeidung doppelter Benachrichtigungen, Erkennung missbräuchlicher Anfragen</td><td>Automatisch, wenn unter Android eine Zahlung abgeschlossen wird (Abschnitt 6)</td><td>Automatisch gelöscht, wenn die Aufbewahrungsfrist des Server-Protokolls endet</td></tr>
+<tr><td>IP-Adresse und Zugriffszeit (Server-Protokolle)</td><td>Versionsprüfung und Auslieferung von Updates</td><td>Automatisch, wenn die App Dateien abruft (Abschnitt 6)</td><td>Nach der Richtlinie des jeweiligen Anbieters</td></tr>
+</table>
+<p>Wir verarbeiten Support-E-Mails, um Ihre Anfrage zu beantworten, sowie Kaufbenachrichtigungen und Zugriffsprotokolle, weil sie zur Bereitstellung des Dienstes und der von Ihnen gewünschten Käufe erforderlich sind (koreanisches Gesetz zum Schutz personenbezogener Daten, Art. 15 Abs. 1 Nr. 4). Die Werbe-ID wird nur dann für personalisierte Werbung verwendet, wenn Sie Tracking erlauben (iPhone) oder personalisierte Werbung akzeptieren (Europa). Wir verarbeiten niemals Text, den Sie mit der Tastatur eingeben, sensible Daten oder eindeutige Kennungen wie Personalausweisnummern.</p>
 
 <h2>1. Personenbezogene Daten, die wir erheben</h2>
 <p><strong>Wir erheben keine.</strong> Personenbezogene Daten wie Ihr Name, Ihre Kontaktdaten, Ihre E-Mail-Adresse oder Fotos gelangen niemals zu uns. Es gibt keine Konten, daher auch keine Registrierung oder Anmeldung.</p>
@@ -44,43 +54,65 @@
 <li><strong>Prüfung auf App-Updates (Expo):</strong> beim Öffnen fragt die App beim Expo-Update-Server nach, ob ein neues Bildschirm-Update verfügbar ist. Es sind keine personenbezogenen Daten enthalten; Ihre IP-Adresse kann in den Protokollen dieses Servers verbleiben.</li>
 <li><strong>Werbeanfragen:</strong> damit eine Werbung sofort abgespielt wird, wenn Sie auf die Schaltfläche tippen, verbinden sich Nutzer, die nichts gekauft haben, beim Öffnen der App mit dem Werbenetzwerk und laden vorab eine Werbung (Abschnitt 5). Nach einem Kauf verbindet sich die App nicht mehr mit dem Werbenetzwerk.</li>
 <li><strong>Store-Zahlungen:</strong> die App kommuniziert auf Ihrem Gerät mit dem App Store oder Google Play, um Preise anzuzeigen und Käufe abzuwickeln.</li>
-<li><strong>Kaufbenachrichtigung (nur Android):</strong> unter Android sendet die App in dem Moment, in dem eine Zahlung abgeschlossen ist, eine Anfrage an unseren Server (<code>gwansang-server.onrender.com</code>, gehostet bei Render), um dem Entwickler mitzuteilen, dass „eins verkauft wurde“. Sie enthält nur <strong>App-Name, Plattform, Produkt-ID, Betrag und Store-Bestellnummer</strong>; keinen Namen, keine Kontaktdaten, keine Gerätekennung und keinen eingegebenen Text. Der Server leitet dies als eine Zeile an den Messenger des Entwicklers (Telegram) weiter, verwendet die Bestellnummer nur kurz, um doppelte Benachrichtigungen zu vermeiden, und speichert sie nicht. Auf dem iPhone wird diese Anfrage nicht gesendet.</li>
+<li><strong>Kaufbenachrichtigung (nur Android):</strong> unter Android sendet die App in dem Moment, in dem eine Zahlung abgeschlossen ist, eine Anfrage an unseren Server (<code>gwansang-server.onrender.com</code>, gehostet bei Render), um dem Entwickler mitzuteilen, dass „eins verkauft wurde“. Sie enthält nur <strong>App-Name, Plattform, Kaufart, Produkt-ID, Betrag und Store-Bestellnummer</strong>; keinen Namen, keine Kontaktdaten, keine Gerätekennung und keinen eingegebenen Text. Der Server leitet nur App-Name, Produkt und Betrag als eine Zeile an den Messenger des Entwicklers (Telegram) weiter; die Bestellnummer wird nicht an den Messenger gesendet. Die Bestellnummer wird kurz im Arbeitsspeicher des Servers gehalten, um doppelte Benachrichtigungen zu vermeiden, und in keiner Datenbank gespeichert. Um missbräuchliche Anfragen zu erkennen, speichert das Zugriffsprotokoll des Servers jedoch eine Zeile mit den ersten 24 Zeichen der Bestellnummer, dem User-Agent der App und den ersten beiden Teilen der IP-Adresse (z. B. 1.2.x.x); sie wird automatisch gelöscht, wenn die Aufbewahrungsfrist der Protokolle bei Render endet. Auf dem iPhone wird diese Anfrage nicht gesendet.</li>
 </ul>
 
 <h2>7. Was nur auf Ihrem Gerät gespeichert wird</h2>
-<p>Ihr gewählter Ton, Farbe und Form der Tastenkappen, das Tastaturlayout (Koreanisch Dubeolsik, Cheonjiin, Danmoeum), Vibration und Ton beim Loslassen der Taste ein/aus, die gewählte Sprache, der Zugriffsstatus (wann ein Abo, der dauerhafte Zugang oder die kostenlose Nutzung endet), Ihre Wahl zur personalisierten Werbung (ob Sie im EWR, im Vereinigten Königreich und in der Schweiz zugestimmt oder abgelehnt haben) und ein Protokoll zum Schutz vor Werbemissbrauch (einige Zeitstempel, mit denen Werbung kurz pausiert wird, wenn sie in kurzer Zeit wiederholt angetippt wird). Diese Werte bleiben nur auf dem Gerät (in einem Speicher, den App und Tastatur gemeinsam nutzen) und <strong>werden gelöscht, wenn Sie die App löschen.</strong> Keiner davon identifiziert Sie. Lautstärke und die Beschriftung der Leertaste (die Zeile, die in den App-Einstellungen selbst eingegeben wird) werden ebenfalls nur dort gespeichert und weder an Werbenetzwerke noch an uns gesendet.</p>
+<p>Ihr gewählter Ton, Farbe und Form der Tastenkappen, das Tastaturlayout (Koreanisch Dubeolsik, Cheonjiin, Danmoeum), Vibration und Ton beim Loslassen der Taste ein/aus, die gewählte Sprache, der Zugriffsstatus (wann ein Abo, der dauerhafte Zugang oder die kostenlose Nutzung endet), Ihre Wahl zur personalisierten Werbung (ob Sie im EWR, im Vereinigten Königreich und in der Schweiz zugestimmt oder abgelehnt haben) und ein Protokoll zum Schutz vor Werbemissbrauch (einige Zeitstempel, mit denen Werbung kurz pausiert wird, wenn sie in kurzer Zeit wiederholt angetippt wird). Diese Werte bleiben nur auf dem Gerät (in einem Speicher, den App und Tastatur gemeinsam nutzen), eine Kopie der heruntergeladenen Werbeeinstellungen und ein Eintrag darüber, wann wir Sie um eine Bewertung der App gebeten haben (Datum des ersten Starts, Anzahl der Anfragen, letzter Zeitpunkt) und <strong>werden gelöscht, wenn Sie die App löschen.</strong> Keiner davon identifiziert Sie. Lautstärke und die Beschriftung der Leertaste (die Zeile, die in den App-Einstellungen selbst eingegeben wird) werden ebenfalls nur dort gespeichert und weder an Werbenetzwerke noch an uns gesendet.</p>
 
-<h2>8. Weitergabe, internationale Übermittlung, Verkauf</h2>
+<h2>8. Weitergabe, Auftragsverarbeiter, internationale Übermittlung, Verkauf</h2>
 <p>Wir geben keine Informationen an Dritte weiter und verkaufen keine. Zahlungen werden direkt von Apple und Google nach deren eigenen Richtlinien abgewickelt. Die Werte, die Werbenetzwerke direkt von Ihrem Gerät auslesen (Abschnitt 5), werden jedoch an die Server dieser Unternehmen im Ausland gesendet.</p>
 <table>
 <tr><th>Empfänger</th><th>Daten</th><th>Zweck</th></tr>
 <tr><td>Unity Technologies (LevelPlay / ironSource · Unity Ads), Liftoff (Vungle), Meta Platforms, Inc. (Meta Audience Network) und vermittelte Werbenetzwerke</td><td>Werbe-ID, Gerät / Betriebssystem / App-Version, ungefähres Land und Sprache, Interaktionen mit Werbung</td><td>Anzeige von Werbung und Erfolgsmessung</td></tr>
 </table>
 <p>Wenn Sie dies nicht möchten, schalten Sie das Tracking aus, damit die Werbe-ID nicht bereitgestellt wird.</p>
+<p><strong>Auftragsverarbeiter</strong> — Die App läuft auf den Servern der unten genannten Unternehmen. Wir übergeben ihnen selbst keine Nutzerdaten, aber wenn sich die App verbindet, werden Ihre IP-Adresse und die Zugriffszeit in deren Protokollen erfasst, und der Server für Kaufbenachrichtigungen erhält die Werte aus Abschnitt 6; deshalb führen wir sie als Auftragsverarbeiter auf. Sie verwenden diese Werte nur für den Betrieb des Dienstes und schützen sie nach ihren eigenen Bedingungen und Richtlinien.</p>
+<table>
+<tr><th>Auftragsverarbeiter (Land)</th><th>Aufgabe</th><th>Daten</th><th>Dauer</th></tr>
+<tr><td>Netlify, Inc. (USA)</td><td>Bereitstellung der Datei für die Versionsprüfung</td><td>IP-Adresse, Zugriffszeit</td><td>Aufbewahrungsfrist der Protokolle des Anbieters</td></tr>
+<tr><td>650 Industries, Inc. (Expo, USA)</td><td>Bereitstellung von App-Updates</td><td>IP-Adresse, Zugriffszeit, App-Version, Gerätetyp</td><td>Aufbewahrungsfrist der Protokolle des Anbieters</td></tr>
+<tr><td>Render Services, Inc. (USA)</td><td>Betrieb des Servers für Kaufbenachrichtigungen (Android)</td><td>Die Werte der Kaufbenachrichtigung und das Server-Protokoll aus Abschnitt 6</td><td>Aufbewahrungsfrist der Protokolle des Anbieters</td></tr>
+</table>
+<p><strong>Internationale Übermittlung</strong> — Die oben genannten Unternehmen und die Werbenetzwerke aus Abschnitt 5 haben Server im Ausland, auch in den USA. Während Sie die App nutzen, werden die aufgeführten Daten bei Bedarf über das Internet (verschlüsseltes HTTPS) gesendet und für die oben genannten Zeiträume aufbewahrt. Diese Übermittlungen stützen sich auf Art. 28-8 Abs. 1 Nr. 3 des koreanischen Gesetzes zum Schutz personenbezogener Daten (für die Erbringung des Dienstes erforderliche Auftragsverarbeitung und Speicherung, in dieser Erklärung offengelegt); die Werbe-ID wird nur mit Ihrer Tracking-Erlaubnis oder Einwilligung für personalisierte Werbung verwendet. Wenn Sie dies nicht möchten, schalten Sie das Tracking aus oder löschen Sie Ihre Werbe-ID. Die Tastatur verbindet sich niemals mit dem Internet, daher wird nichts gesendet, wenn Sie nur die Tastatur benutzen. Die Kontaktdaten der einzelnen Unternehmen finden Sie in deren Datenschutzerklärungen.</p>
 
 <h2>9. Aufbewahrung und Löschung</h2>
 <p>Wir speichern keine Nutzerdaten, daher gibt es nichts, dessen Löschung Sie bei uns beantragen müssten. Von Werbenetzwerken ausgelesene Werte werden nach deren eigenen Richtlinien aufbewahrt und gelöscht. Werte auf Ihrem Gerät werden gelöscht, wenn Sie die App löschen. Über den Kontakt eingegangene E-Mails werden nur so lange aufbewahrt, wie es für die Antwort nötig ist, und danach gelöscht.</p>
+<p><strong>Wie wir Daten vernichten</strong> — Daten werden unverzüglich gelöscht, sobald ihr Zweck erfüllt ist. Support-E-Mails werden aus dem Postfach gelöscht, sobald wir geantwortet haben, und der Papierkorb wird geleert, sodass sie nicht wiederhergestellt werden können. Das Protokoll des Servers für Kaufbenachrichtigungen wird automatisch gelöscht, wenn die Aufbewahrungsfrist der Protokolle bei Render endet, und im Arbeitsspeicher des Servers gehaltene Bestellnummern verschwinden, wenn der Server neu startet. Werte auf Ihrem Gerät werden gelöscht, wenn Sie die App löschen. Wir bewahren keine personenbezogenen Daten auf Papier auf, und nach anderen Gesetzen wird nichts gesondert aufbewahrt; Kaufbelege werden von Apple und Google nach den geltenden Gesetzen und ihren eigenen Richtlinien aufbewahrt.</p>
 
-<h2>10. Kinder unter 14 Jahren</h2>
-<p>Wir erheben nicht wissentlich personenbezogene Daten von Kindern. Wenn das Tracking ausgeschaltet ist, wird die Werbe-ID nicht für personalisierte Werbung verwendet.</p>
+<h2>10. Sicherheitsmaßnahmen</h2>
+<ul>
+<li><strong>Organisatorisch</strong> — Nur eine Person, der Datenschutzverantwortliche, kann mit personenbezogenen Daten umgehen, und wir erheben nur, was die App zum Funktionieren braucht.</li>
+<li><strong>Technisch</strong> — Jede Anfrage der App wird über verschlüsseltes HTTPS gesendet. Die Tastatur verbindet sich niemals mit dem Internet und speichert nie, was Sie eingeben. Unsere Server haben keine Datenbank mit personenbezogenen Daten von Nutzern. Der Endpunkt für Kaufbenachrichtigungen weist Anfragen ohne seinen Schlüssel ab und begrenzt die Anzahl der Anfragen pro IP-Adresse; sein Protokoll speichert nur den Anfang der Bestellnummer und die ersten beiden Teile der IP-Adresse.</li>
+<li><strong>Physisch</strong> — Wir haben keinen eigenen Serverraum und keine Papierunterlagen; die Server laufen in den Einrichtungen der Auftragsverarbeiter aus Abschnitt 8.</li>
+</ul>
 
-<h2>11. Herkunft von Tönen und Bildern</h2>
+<h2>11. Kinder unter 14 Jahren</h2>
+<p>Wir erheben nicht wissentlich personenbezogene Daten von Kindern. Wenn das Tracking ausgeschaltet ist, wird die Werbe-ID nicht für personalisierte Werbung verwendet. Der gesetzliche Vertreter eines Kindes unter 14 Jahren kann die Rechte des Nutzers im Namen des Kindes ausüben.</p>
+
+<h2>12. Herkunft von Tönen und Bildern</h2>
 <p>Die Tastaturtöne sind frei lizenzierte Aufnahmen (CC0, CC BY) und Töne, die wir selbst synthetisiert haben; ihre Quellen sind auf dem Bildschirm „Ton-Nachweise“ in der App aufgeführt.</p>
 
-<h2>12. Ihre Rechte</h2>
+<h2>13. Ihre Rechte</h2>
 <p>Nach geltendem Datenschutzrecht können Sie Auskunft, Berichtigung, Löschung oder Einschränkung der Verarbeitung Ihrer personenbezogenen Daten verlangen. Da wir jedoch keine personenbezogenen Daten speichern, gibt es nichts zu beantragen; die Werte auf Ihrem Gerät können Sie jederzeit selbst löschen, indem Sie die App löschen.</p>
+<p><strong>So üben Sie Ihre Rechte aus</strong> — Senden Sie eine E-Mail an den Datenschutzverantwortlichen an die unten genannte Adresse. Ein gesetzlicher Vertreter oder eine von Ihnen bevollmächtigte Person kann die Anfrage auch in Ihrem Namen stellen und eine Vollmacht beifügen. Wir handeln innerhalb von 10 Tagen nach Eingang der Anfrage und teilen Ihnen das Ergebnis per E-Mail mit; lehnen wir ab oder verzögern wir, nennen wir den Grund und erklären, wie Sie Widerspruch einlegen können. Für eine E-Mail, die Sie dem Support gesendet haben, bitten Sie per E-Mail, und wir zeigen, berichtigen oder löschen sie sofort.</p>
+<p><strong>Der Werbe-ID widersprechen</strong> — iPhone: <em>Einstellungen → Datenschutz &amp; Sicherheit → Tracking</em>, dann diese App ausschalten (oder „Apps erlauben, Tracking anzufordern“). Sie können auch unter <em>Einstellungen → Datenschutz &amp; Sicherheit → Apple-Werbung</em> personalisierte Werbung ausschalten. Android: <em>Einstellungen → Datenschutz (oder Google) → Werbung → Werbe-ID löschen</em>. Im EWR, im Vereinigten Königreich und in der Schweiz können Sie dies auch unter Menü (☰) &gt; Werbe-Datenschutz ändern. Nach einem Kauf verbindet sich die App nicht mehr mit Werbenetzwerken.</p>
+<p><strong>Datenübertragbarkeit</strong> — Wir speichern keine Nutzerdaten, daher gibt es nichts, was anderswohin übertragen werden könnte.</p>
+<p><strong>Automatisierte Entscheidungen</strong> — Wir treffen keine Entscheidungen, die Sie betreffen, mit vollautomatisierten Mitteln (Art. 37-2 des koreanischen Gesetzes zum Schutz personenbezogener Daten). Welche Werbung ein Werbenetzwerk anzeigt, richtet sich nach der Richtlinie dieses Netzwerks.</p>
 
-<h2>13. Änderungen dieser Erklärung</h2>
+<h2>14. Änderungen dieser Erklärung</h2>
 <p>Wenn sich diese Erklärung ändert, aktualisieren wir das Datum auf dieser Seite. Die geänderte Erklärung gilt ab dem Tag, an dem sie auf dieser Seite veröffentlicht wird.</p>
+<p>Vorheriges Datum des Inkrafttretens: 25. November 2026. Frühere Fassungen finden Sie im Verlauf des öffentlichen Repositorys, in dem diese Erklärung veröffentlicht ist (github.com/wingoblin/policy).</p>
 
-<h2>14. Datenschutzverantwortlicher und Kontakt</h2>
+<h2>15. Datenschutzverantwortlicher und Kontakt</h2>
 <ul>
-<li><strong>Entwickler:</strong> Nemo Factory (네모팩토리)</li>
-<li><strong>Datenschutzverantwortlicher:</strong> der Entwickler der App</li>
+<li><strong>Entwickler:</strong> Nemo Factory</li>
+<li><strong>Datenschutzverantwortlicher:</strong> Nemo Factory</li>
+<li><strong>Auskunftsanfragen und Beschwerden:</strong> Es gibt keine eigene Abteilung; der Datenschutzverantwortliche nimmt sie direkt unter der unten genannten E-Mail-Adresse entgegen und bearbeitet sie</li>
 <li><strong>Kontakt:</strong> <a href="mailto:contact@nemofactory.co.kr">contact@nemofactory.co.kr</a></li>
 </ul>
 
-<h2>15. Rechtsbehelfe</h2>
+<h2>16. Rechtsbehelfe</h2>
 <p>Wenn Sie Beratung benötigen oder eine Datenschutzverletzung melden möchten, können Sie sich an die folgenden koreanischen Behörden wenden.</p>
 <ul>
 <li>Meldezentrum für Datenschutzverletzungen (KISA) — <a href="https://privacy.kisa.or.kr">privacy.kisa.or.kr</a> / 118</li>
