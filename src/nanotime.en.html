@@ -1,16 +1,23 @@
 <h1>Nanotime — Privacy Policy</h1>
 
-<p><strong>Effective:</strong> November 18, 2026 (revised)<br /><strong>Previous effective date:</strong> October 23, 2026<br /><strong>Contact:</strong> contact@nemofactory.co.kr</p>
+<p><strong>Effective:</strong> December 17, 2026 (revised)<br /><strong>Previous effective date:</strong> November 18, 2026<br /><strong>Contact:</strong> contact@nemofactory.co.kr</p>
 
-<p><strong>In one line</strong><br />Nanotime has no sign-up and no sign-in, and never asks for personal information such as your name or contact details. <strong>We do not run a server.</strong> However, this app reads the clock of a site you choose, so <strong>your device connects directly to that site</strong> (section 3). At that moment your IP address may be recorded in that site’s server logs, and this is the most important notice for this app. In builds with ads turned on, one more item is added: <strong>the advertising identifier read by ad networks</strong> (section 4).</p>
+<p><strong>In one line</strong><br />Nanotime has no sign-up and no sign-in, and never asks for personal information such as your name or contact details. <strong>We run no server that collects and keeps your information.</strong> However, this app reads the clock of a site you choose, so <strong>your device connects directly to that site</strong> (section 3). At that moment your IP address may be recorded in that site’s server logs, and this is the most important notice for this app. In builds with ads turned on, one more item is added: <strong>the advertising identifier read by ad networks</strong> (section 4).</p>
 
-<p><strong>Not an auto-booking tool or macro</strong><br />Nanotime <strong>only shows the time</strong>; it never signs in to a booking site, presses buttons or sends requests on your behalf. It does not ask for your booking-site account details, and the app contains no booking screen and no web browser.</p>
+<p><strong>There is an auto-tap feature</strong><br />The <strong>Auto-tap</strong> tab of Nanotime opens the booking page you chose in the in-app web browser (web view) and taps the button you picked beforehand <strong>once, exactly at the server time</strong>. It does not tap repeatedly or send repeated requests. You sign in to the booking site yourself, on that site’s screen inside the web view; the app does not separately ask for or read your account details. What the web view leaves behind and the addresses it saves are described in <strong>section 3-1</strong>. If you do not use Auto-tap, Nanotime only shows the time.</p>
 
 <h2>1. Information we collect</h2>
 
 <p>None. We do not collect your name, contact details, email, date of birth or any other personal information. The app has no accounts, so there is no sign-up or sign-in at all.</p>
 
-<p>We <strong>do not run a server.</strong> There is nowhere your information is sent to us and accumulated. Section 3 lists every single case in which the app sends a request out, and all of those requests go to <strong>the site you chose</strong>, <strong>the hosting provider that holds the app status file</strong> or <strong>ad networks</strong> — none of them come to a server of ours.</p>
+<p>We <strong>do not run a server that receives and accumulates your information.</strong> There is nowhere your information is sent to us and accumulated. Section 3 lists every single case in which the app sends a request out, and all of those requests go to <strong>the site you chose</strong>, <strong>the hosting provider that holds the app status file</strong>, <strong>ad networks</strong> or <strong>the stores</strong>; the only thing that comes to our side is <strong>the one-line payment notice when a purchase succeeds in the Android version</strong> (section 3).</p>
+
+<p><strong>What reaches us, and why</strong> — only the two items below.</p>
+
+<ul>
+<li><strong>Inquiry emails (only if you send one)</strong> — your email address and what you wrote, and the operating system and app version in the subject line. Used only to answer your inquiry and fix problems (section 9).</li>
+<li><strong>Payment notice (Android purchases only)</strong> — the app name, product ID, displayed price and order number. It exists so that the developer knows a sale took place, and it carries no value that could identify you (section 3).</li>
+</ul>
 
 <p>The advertising identifier is read directly from your device by the ad networks. <strong>We neither receive nor keep that value</strong> (section 4).</p>
 
@@ -22,6 +29,9 @@
 <li><strong>Rehearsal records</strong> — only the <strong>arrival error (in milliseconds) measured in Rehearsal and the verdict at that time</strong>, for the five most recent rounds. These are just numbers showing the accuracy of your tap, and have nothing to do with who booked what, or when.</li>
 <li><strong>App settings</strong> — the display language, the type of sound chosen for the on-the-dot signal, vibration strength, screen color, sync strength, the look of the Pop-up clock (PiP) and the time it closes itself, and whether opening alerts are turned on.</li>
 <li><strong>Purchase record</strong> — whether you bought ad removal (NanoTime Pro). It is used only to decide whether to show ads and never leaves your device.</li>
+<li><strong>Auto-tap addresses and web view records</strong> — addresses you typed into Auto-tap are kept, up to the 30 most recent (addresses passed along during sign-in are not recorded). The cookies (such as the booking-site sign-in state) and cache of sites opened in the web view also remain on your device (section 3-1).</li>
+<li><strong>Reservations you set</strong> — the site you tried as a target, the time, the time zone in which that time was read, and the alert time you set for each reservation, up to the 10 most recent. Past reservations are discarded when they are read.</li>
+<li><strong>Review-request record</strong> — the time the app was first opened, the number of times used for real, the number and times of requests for a rating or review, whether you chose “Later” or “Don’t ask again”, and whether you have already seen the prompt. These are numbers and times used so that we do not make the same request too often.</li>
 <li><strong>Ad-related records</strong> (builds with ads turned on) — the <strong>click time</strong> used to hide ads for a while after an accidental tap, the <strong>display time</strong> used to avoid showing ads back to back, and the ad settings downloaded from the app status file (section 4). They contain no value that could identify you.</li>
 </ul>
 
@@ -52,9 +62,22 @@
 
 <p><strong>In-app purchase</strong> — when you open the NanoTime Pro screen in Settings or tap “Restore purchase”, the app talks to <strong>the store (App Store · Google Play)</strong> to load the product and price and to confirm the result of a payment. <strong>This communication happens between the store and your device</strong>, and no payment information such as card numbers comes to us.</p>
 
-<p><strong>One-line payment notice (Android only)</strong> — when a purchase succeeds on Android, a one-line “one was just sold” notice is sent to our notification endpoint. It contains only <strong>the app name · product ID · the display price shown by the store · the order number assigned by the store</strong>, and nothing that identifies you. If it fails it is not resent, and the payment proceeds regardless. This request is not sent from the iPhone/iPad version.</p>
+<p><strong>One-line payment notice (Android only)</strong> — when a purchase succeeds on Android, a one-line “one was just sold” notice is sent to our notification endpoint (a server hosted on Render). It contains only <strong>the app name · product ID · the display price shown by the store · the order number assigned by the store</strong>, and nothing that identifies you. The server does not store these values; it only <strong>sends a notification to the developer through Telegram</strong> (app name, product, price). Its server logs briefly keep the app, product and order number, the connecting program information (user-agent) and the first two parts of the IP address. If it fails it is not resent, and the payment proceeds regardless. This request is not sent from the iPhone/iPad version.</p>
+
+<p><strong>Auto-tap web view</strong> — when you open a page in Auto-tap, the web view communicates directly with that site (section 3-1).</p>
 
 <p>These are the only requests the app sends out.</p>
+
+<h2>3-1. Auto-tap (in-app web browser)</h2>
+
+<ul>
+<li><strong>What it does</strong> — in the Auto-tap tab, the in-app web view opens the booking page you chose. Once you pick the button to be tapped on the page and turn it on, the app taps that button <strong>once at exactly the server time</strong> of that site. If the button is still locked, it taps once at the moment it unlocks, and if it does not unlock within 10 seconds it does not tap. It does not tap repeatedly.</li>
+<li><strong>How to unlock it</strong> — watch one rewarded ad to the end and you can use it until you close the app; if you bought ad removal (NanoTime Pro), you can always use it without ads.</li>
+<li><strong>Web view cookies</strong> — like an ordinary web browser, the web view stores that site’s cookies (such as the booking-site sign-in state) and cache on your device. You sign in yourself on that site’s screen; the app never asks for, reads or stores your ID or password. Cookies are deleted together with the app, and on Android you can also clear them under Settings › Apps › Nanotime › Storage › Clear data.</li>
+<li><strong>Saved addresses</strong> — the addresses you typed in are kept on your device, up to the 30 most recent, so that you can pick them again.</li>
+<li><strong>What the app reads from the page</strong> — only the position of the button you picked and its on-screen name (the first twelve characters), to show you “what will be tapped”, and it measures the time of the tap. It does not read what you enter on the page or any personal information.</li>
+<li><strong>Where it is sent</strong> — the web view communicates directly with the site you opened, and, as with ordinary web access, that site’s server logs may record your IP address, access time and device information. <strong>Cookies, addresses and the result of the tap do not go to a server of ours.</strong></li>
+</ul>
 
 <h2>4. Ads</h2>
 
@@ -147,14 +170,14 @@
 
 <p>In either case, all the app does at that time is <strong>count and display the time and play the on-the-dot signal</strong>.</p>
 
-<p>It does not check location in the background, and <strong>sends no data to us in the background</strong> (we have no server to receive it in the first place). The server-time requests in section 3 go only to the site you chose.</p>
+<p>It does not check location in the background, and <strong>sends no data to us in the background</strong> (the only thing that comes to our side is the one-line payment notice in section 3, which is sent only when you make a purchase). The server-time requests in section 3 go only to the site you chose.</p>
 
 <h2>6. International transfers</h2>
 
 <p>We do not move your information abroad. However, in the cases below your device communicates <strong>directly</strong> with servers abroad, and some information may be processed abroad at that moment.</p>
 
 <ul>
-<li><strong>Recipients and items transferred</strong> — Unity Technologies (Unity LevelPlay · ironSource · Unity Ads), Liftoff Mobile, Inc. (Liftoff Monetize) and Meta Platforms, Inc. (Meta Audience Network): the values in section 4 (advertising identifier, device and app information, IP address, ad display and click records). Netlify, Inc. (app status file hosting): access IP. And <strong>if you yourself chose a site whose server is located abroad</strong>, the operator of that site: access IP, access time and device information (section 3). <strong>No personal information such as your name or contact details, and no sign-up information, is included in any of them.</strong></li>
+<li><strong>Recipients and items transferred</strong> — Unity Technologies (Unity LevelPlay · ironSource · Unity Ads), Liftoff Mobile, Inc. (Liftoff Monetize) and Meta Platforms, Inc. (Meta Audience Network): the values in section 4 (advertising identifier, device and app information, IP address, ad display and click records). Netlify, Inc. (app status file hosting): access IP. Render Services, Inc. (hosting of the payment-notice server) and Telegram (delivery of the notice): the app name, product ID, displayed price and order number of an Android purchase, and connection information (user-agent, part of the IP address). And <strong>if you yourself chose a site whose server is located abroad</strong>, the operator of that site: access IP, access time and device information (section 3). <strong>No personal information such as your name or contact details, and no sign-up information, is included in any of them.</strong></li>
 <li><strong>Destination countries</strong> — the United States and other countries where each provider has its servers</li>
 <li><strong>When and how</strong> — sent over the network when the app launches (app status file), when an ad is shown, and when the app reads the clock of the site you chose.</li>
 <li><strong>Purpose of use and retention period</strong> — serving ads and measuring their performance, file delivery, and server-time responses. Retention periods follow each provider’s policy (links in section 4).</li>
@@ -183,6 +206,14 @@
 
 <p>In all three cases in section 3, your device communicates <strong>directly</strong> with the outside; it is not a matter of us handing information over.</p>
 
+<p><strong>Processors</strong> — the hosting providers that handle the requests in section 3. The items they handle are only those listed in section 3.</p>
+
+<ul>
+<li>Netlify, Inc. — hosting of the developer site where the app status file is placed</li>
+<li>Render Services, Inc. — hosting of the server that receives the Android payment notice</li>
+<li>Telegram — the messenger that delivers the payment notice to the developer</li>
+</ul>
+
 <h2>9. Information received through contact and reports</h2>
 
 <p>Contact and reports in the app <strong>only show our email address and open your mail app</strong>; the app does not send the content to a server of ours. Whether to send is up to you, in your mail app.</p>
@@ -191,27 +222,33 @@
 
 <h2>10. Retention</h2>
 
-<p>We collect no personal information, so there is no retention period on our side. The contents of section 2 remain only on your device and disappear as soon as you delete the app. Inquiry emails in section 9 are deleted once handled.</p>
+<p>We collect no personal information, so there is no retention period on our side. The contents of section 2 remain only on your device and disappear as soon as you delete the app. Inquiry emails in section 9 are deleted from our mailbox once handled. Payment notices are not stored on the server separately, and server logs disappear once the hosting provider’s log retention period has passed. There is no information that we must keep separately under law.</p>
+
+<p><strong>Deletion method</strong> — when you delete a favorite or reservation in the app, it is deleted from your device on the spot, and deleting the app deletes everything in section 2. When we delete something, we delete it so that it cannot be recovered.</p>
 
 <h2>11. Security</h2>
 
-<p>This app does not run a server that receives your information. <strong>Not creating a place for a leak to happen</strong> is this app’s security measure. Every request the app sends out uses an encrypted connection (HTTPS) — even if you type an address with <code>http://</code>, the app changes it to <code>https://</code> before sending.</p>
+<p>This app does not run a server that receives and accumulates your information, and the payment-notice server does not store the values it receives. <strong>Not creating a place for a leak to happen</strong> is this app’s security measure. Every request the app sends out uses an encrypted connection (HTTPS) — even if you type an address with <code>http://</code>, the app changes it to <code>https://</code> before sending.</p>
 
 <h2>12. Your rights</h2>
 
+<p>Under the Personal Information Protection Act, you (or your legal guardian if you are under 14) may at any time request access to, correction, deletion or suspension of processing of your personal information, and its transmission. If you send a request to the address below, we will handle it without delay (within 10 days at the latest) and tell you the result. However, the information we hold is little more than the emails you send and the payment notices, so we may be unable to find information linked to you.</p>
+
 <p>Everything stored on your device is deleted when you delete the app. No separate deletion request process is needed. Favorites can be removed by tapping the star again. The <strong>advertising identifier</strong> can be reset, or personalized ads turned off, using the methods in section 4.</p>
+
+<p>Nanotime does not make decisions that significantly affect your rights or obligations by automated processing alone.</p>
 
 <p>If there is anything about your personal information you would like to check, send it to the address below and we will reply without delay.</p>
 
 <h2>13. Children</h2>
 
-<p>The app is not directed at children under 14, and we do not knowingly collect children’s personal information.</p>
+<p>The app is not directed at children under 14, and we do not knowingly collect children’s personal information. The legal guardian of a child under 14 may exercise the rights in section 12 on the child’s behalf.</p>
 
 <h2>14. Data protection officer</h2>
 
-<p>Nemo Factory (independent developer)<br />Contact: contact@nemofactory.co.kr</p>
+<p>Nemo Factory<br />contact@nemofactory.co.kr</p>
 
-<p>Questions or complaints about personal information sent to the address above are answered without delay.</p>
+<p>Questions, complaints and access requests about personal information sent to the address above are answered without delay.</p>
 
 <h2>15. Remedies for infringement</h2>
 
@@ -225,6 +262,6 @@
 
 <h2>16. Changes</h2>
 
-<p>If this policy changes, we update this page together with its effective date.</p>
+<p>When this policy changes, we update the effective date on this page. The changed policy takes effect from the day it is posted on this page.</p>
 
 <p>Nemo Factory</p>
