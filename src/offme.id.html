@@ -1,6 +1,6 @@
 <h1>OFFME — Kebijakan Privasi</h1>
 
-<p><strong>Berlaku sejak:</strong> 14 Oktober 2026<br /><strong>Kontak:</strong> contact@nemofactory.co.kr</p>
+<p><strong>Berlaku sejak:</strong> 17 Desember 2026 · Versi sebelumnya berlaku sejak: 14 Oktober 2026<br /><strong>Kontak:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>Singkatnya.</strong> OFFME <strong>tidak memiliki akun, tidak ada proses masuk, dan tidak ada server yang menyimpan informasi Anda.</strong> Karena aplikasi ini memblokir aplikasi yang Anda pilih, aplikasi ini membaca <strong>aplikasi mana yang akan diblokir, aplikasi mana yang sedang terbuka, dan berapa langkah yang Anda tempuh hari ini</strong> di perangkat Anda. Nilai-nilai tersebut <strong>hanya digunakan di perangkat Anda dan tidak pernah keluar dari perangkat</strong> (bagian 3, 4, dan 5). Satu-satunya permintaan internet yang dibuat aplikasi adalah <strong>pemeriksaan file status aplikasi</strong>, <strong>pemeriksaan pembaruan aplikasi</strong>, <strong>pembayaran melalui toko</strong>, dan, di Android, <strong>pemberitahuan pembayaran satu baris</strong> pada saat pembelian selesai — semuanya tercantum di bagian 9. Tidak ada iklan dan tidak ada alat analitik.</p>
 
@@ -9,6 +9,12 @@
 <h2>1. Informasi pribadi yang kami kumpulkan</h2>
 
 <p><strong>Tidak ada.</strong> Kami tidak mengumpulkan nama, detail kontak, email, tanggal lahir, alamat, informasi pembayaran, atau informasi pribadi lainnya. Tidak ada fitur akun, sehingga sama sekali tidak ada pendaftaran maupun proses masuk.</p>
+
+<p><strong>Apa yang sampai kepada kami, dan mengapa</strong> — Hanya dua hal di bawah ini yang sampai kepada kami, dan kami tidak menggunakannya untuk keperluan selain tujuan yang disebutkan. Jika tujuan berubah, kami akan memperbarui kebijakan ini terlebih dahulu.</p>
+<ul>
+<li><strong>Email dukungan</strong> (hanya jika Anda sendiri yang mengirimnya) — alamat balasan Anda, isi tulisan Anda, serta versi aplikasi · platform pada subjek. Tujuan: menjawab Anda. Penyimpanan: dihapus setelah kami menjawab (bagian 11).</li>
+<li><strong>Pemberitahuan pembayaran</strong> (sekali, saat pembelian selesai di Android) — nama aplikasi, platform, nama dan ID produk, jumlah, dan nomor pesanan toko. Tujuan: agar pengembang mengetahui bahwa ada penjualan. Penyimpanan: tidak disimpan secara terpisah (log server satu baris ada di bagian 9). Pemberitahuan ini tidak memuat apa pun yang mengidentifikasi Anda.</li>
+</ul>
 
 <p>Jenis kelamin, usia, tinggi, dan berat badan yang Anda masukkan di "Info saya" (bagian 2) serta jumlah langkah Anda (bagian 5) <strong>hanya disimpan di perangkat Anda dan tidak pernah dikirim kepada kami.</strong> Pemberitahuan pembayaran Android (bagian 9) tidak memuat apa pun yang dapat mengidentifikasi seseorang, dan tidak disimpan setelah pemberitahuan ditampilkan.</p>
 
@@ -110,15 +116,15 @@
 <li><strong>File status aplikasi</strong> — saat aplikasi dimulai, aplikasi membaca satu file kecil di situs web kami (di-hosting di Netlify) untuk memeriksa apakah versi Anda terlalu lama dan harus diperbarui. Permintaan ini <strong>hanya mengunduh file dan tidak membawa nilai apa pun tentang Anda.</strong> Seperti saat membuka halaman web mana pun, log server hosting dapat mencatat alamat IP yang terhubung. Jika tidak ada koneksi, pemeriksaan dilewati dan aplikasi berfungsi seperti biasa.</li>
 <li><strong>Pemeriksaan pembaruan aplikasi</strong> — saat dimulai, aplikasi menanyakan ke server Expo (EAS Update, AS) apakah ada file tampilan aplikasi yang baru, lalu mengunduhnya jika ada (bagian 2). Permintaan ini hanya membawa nilai yang diperlukan untuk memilih file yang sesuai, seperti <strong>versi aplikasi, platform (iOS · Android), kanal pembaruan, dan nomor pembaruan yang sedang digunakan</strong> — tidak membawa nama, kontak, pengenal perangkat, jumlah langkah, atau aplikasi yang diblokir. Log server Expo dapat mencatat alamat IP yang terhubung. Jika tidak ada koneksi, pemeriksaan dilewati dan aplikasi berfungsi seperti biasa.</li>
 <li><strong>Pembayaran melalui toko</strong> — menampilkan harga, membeli sesuatu, dan memulihkan pembelian berkomunikasi dengan App Store · Google Play di perangkat Anda. Hal ini ditangani oleh sistem pembayaran Apple dan Google; server kami tidak terlibat (bagian 10). Di Android, library pembayaran Google Play dapat mengirim informasi diagnostik ke Google saat memproses pembayaran; hal ini mengikuti kebijakan Google.</li>
-<li><strong>Pemberitahuan pembayaran (khusus Android)</strong> — pada saat pembelian selesai di Android, aplikasi mengirim satu permintaan ke server kami (<code>gwansang-server.onrender.com</code>, di-hosting di Render) untuk memberi tahu pengembang bahwa "satu terjual". Permintaan ini hanya membawa <strong>nama aplikasi, platform, nama dan ID produk, jumlah, dan nomor pesanan toko</strong> — tidak ada nama, detail kontak, pengenal perangkat, jumlah langkah, atau aplikasi yang diblokir. Server meneruskannya sebagai satu baris ke messenger pengembang (Telegram), menggunakan nomor pesanan hanya sebentar agar pemberitahuan yang sama tidak terkirim dua kali, dan <strong>tidak menyimpannya.</strong> Jika permintaan gagal, pembelian tidak terpengaruh. <strong>Permintaan ini tidak pernah dikirim di iOS.</strong></li>
+<li><strong>Pemberitahuan pembayaran (khusus Android)</strong> — pada saat pembelian selesai di Android, aplikasi mengirim satu permintaan ke server kami (<code>gwansang-server.onrender.com</code>, di-hosting di Render) untuk memberi tahu pengembang bahwa "satu terjual". Permintaan ini hanya membawa <strong>nama aplikasi, platform, nama dan ID produk, jumlah, dan nomor pesanan toko</strong> — tidak ada nama, detail kontak, pengenal perangkat, jumlah langkah, atau aplikasi yang diblokir. Server meneruskannya sebagai satu baris ke messenger pengembang (Telegram), menggunakan nomor pesanan hanya sebentar agar pemberitahuan yang sama tidak terkirim dua kali, dan <strong>tidak menyimpannya.</strong> Namun, satu baris log server tentang permintaan itu (aplikasi dan produk, awal nomor pesanan, jenis aplikasi (User-Agent), dan dua bagian pertama alamat IP) tetap ada dan dihapus ketika masa penyimpanan log penyedia hosting (Render) berakhir. Jika permintaan gagal, pembelian tidak terpengaruh. <strong>Permintaan ini tidak pernah dikirim di iOS.</strong></li>
 <li><strong>Tautan yang Anda ketuk sendiri</strong> — "Kebijakan privasi" (halaman ini, GitHub Pages), "Ketentuan Penggunaan" (halaman ketentuan standar Apple), "Kelola langganan" (layar langganan App Store · Google Play), dan tautan toko di layar pembaruan akan membuka <strong>browser atau aplikasi toko di perangkat Anda.</strong> Sejak saat itu, kebijakan situs tersebut yang berlaku.</li>
 </ul>
 
 <h2>10. Pembayaran</h2>
 
-<p>Aplikasi menjual hal-hal berikut. Semuanya <strong>opsional</strong>; tanpa membeli apa pun, Anda tetap dapat menggunakan fitur dasar (kunci timer hingga 3 jam per hari, total satu jadwal atau kunci langkah, dan tab Tumbuh).</p>
+<p>Aplikasi menjual hal-hal berikut. Semuanya <strong>opsional</strong>; tanpa membeli apa pun, Anda tetap dapat menggunakan fitur dasar (kunci timer hingga 3 jam per hari dan tab Tumbuh). Jadwal dan kunci langkah adalah fitur Pro.</p>
 <ul>
-<li><strong>OFFME Pro (langganan bulanan · tahunan)</strong> — membuat jadwal dan kunci langkah tanpa batas, menggunakan timer tanpa batas waktu harian, dan mendapatkan Sinar 2 kali lipat dari misi. Langganan diperpanjang otomatis dengan harga yang sama kecuali dibatalkan paling lambat 24 jam sebelum periode berakhir; batalkan di pengaturan langganan App Store · Google Play.</li>
+<li><strong>OFFME Pro (langganan bulanan · tahunan)</strong> — menggunakan jadwal dan kunci langkah, menggunakan timer tanpa batas waktu harian, dan mendapatkan Sinar 2 kali lipat dari misi. Langganan diperpanjang otomatis dengan harga yang sama kecuali dibatalkan paling lambat 24 jam sebelum periode berakhir; batalkan di pengaturan langganan App Store · Google Play.</li>
 <li><strong>OFFME Pro Seumur hidup (sekali bayar)</strong> — manfaat yang sama dengan langganan tanpa batas waktu. Tidak diperpanjang otomatis.</li>
 <li><strong>Paket Sinar (habis pakai)</strong> — 50 · 250 · 500 · 1.000 Sinar. Sinar adalah mata uang yang hanya berlaku di dalam aplikasi; di tab Tumbuh, Sinar dapat digunakan untuk membeli pakaian atau ditukar dengan <strong>Tiket Buka Sebentar</strong> (membuka aplikasi yang terkunci selama 10 menit) atau <strong>Tiket Akhiri Paksa</strong> (langsung mengakhiri kunci). Sinar tidak dapat ditukar dengan uang atau dipindahkan ke orang lain. Sinar yang dibeli hanya dicatat di perangkat, sehingga ikut hilang jika aplikasi dihapus; jika pembayaran dikembalikan, Sinar yang diterima dari pembayaran itu ditarik kembali.</li>
 </ul>
@@ -158,11 +164,13 @@
 
 <h2>16. Hak Anda</h2>
 
-<p>Berdasarkan undang-undang privasi yang berlaku, Anda berhak meminta akses, koreksi, penghapusan, atau penangguhan pemrosesan. Namun, kami tidak menyimpan informasi apa pun tentang Anda, sehingga tidak ada yang dapat diminta. Anda dapat menghapus nilai-nilai di perangkat Anda kapan saja seperti dijelaskan di bagian 12. Untuk pertanyaan, hubungi contact@nemofactory.co.kr.</p>
+<p>Berdasarkan undang-undang privasi yang berlaku, Anda berhak meminta akses, koreksi, penghapusan, penangguhan pemrosesan, atau pemindahan (portabilitas) informasi Anda, dan menarik persetujuan. Untuk anak di bawah 14 tahun, wali yang sah dapat menjalankan hak-hak ini. Kirim email (atau surat) ke contact@nemofactory.co.kr dan kami akan memberi tahu hasilnya dalam 10 hari sejak permintaan diterima; jika Anda bertindak atas nama orang lain, mohon sertakan bukti bahwa Anda berwenang.</p>
+
+<p>Meski demikian, satu-satunya informasi tentang Anda yang kami simpan adalah email dukungan sampai dijawab, sehingga di luar itu tidak ada yang dapat diakses, dihapus, atau dipindahkan. Anda dapat menghapus nilai-nilai di perangkat Anda kapan saja seperti dijelaskan di bagian 12.</p>
 
 <h2>17. Keamanan</h2>
 
-<p>Kami tidak menjalankan server yang menerima informasi Anda, sehingga tidak ada yang dapat bocor dari server. Nilai di perangkat disimpan di <strong>penyimpanan pribadi</strong> aplikasi dan di wadah bersama yang hanya digunakan oleh aplikasi ini, yang tidak dapat dibaca oleh aplikasi lain. Aplikasi ini tidak berisi kode yang mengirim data penggunaan, jumlah langkah, atau informasi tubuh Anda ke luar perangkat.</p>
+<p>Kami tidak menjalankan server yang menerima informasi Anda, sehingga tidak ada yang dapat bocor dari server. Nilai di perangkat disimpan di <strong>penyimpanan pribadi</strong> aplikasi dan di wadah bersama yang hanya digunakan oleh aplikasi ini, yang tidak dapat dibaca oleh aplikasi lain. Aplikasi ini tidak berisi kode yang mengirim data penggunaan, jumlah langkah, atau informasi tubuh Anda ke luar perangkat. Setiap permintaan yang dikirim aplikasi (bagian 9) melalui koneksi terenkripsi (HTTPS). Email dukungan hanya dibaca oleh pengembang. Kami tidak memiliki server atau ruang server yang menyimpan informasi Anda, sehingga tidak ada yang memerlukan pengamanan fisik tersendiri.</p>
 
 <h2>18. Perubahan kebijakan ini</h2>
 
@@ -171,9 +179,8 @@
 <h2>19. Petugas privasi dan kontak</h2>
 
 <ul>
-<li>Pengembang: Nemo Factory (네모팩토리)</li>
-<li>Petugas privasi: pengembang aplikasi</li>
-<li>Kontak: contact@nemofactory.co.kr</li>
+<li>Nemo Factory</li>
+<li>contact@nemofactory.co.kr</li>
 </ul>
 
 <h2>20. Upaya pemulihan</h2>
@@ -184,6 +191,25 @@
 <li>Komite Mediasi Sengketa Informasi Pribadi — kopico.go.kr / 1833-6972</li>
 <li>Divisi Investigasi Siber Kejaksaan Agung — spo.go.kr / 1301</li>
 <li>Biro Siber Badan Kepolisian Nasional Korea — ecrm.police.go.kr / 182</li>
+</ul>
+
+<h2>21. Cara informasi dimusnahkan</h2>
+
+<p>Setelah email dukungan dijawab, kami menghapusnya dari kotak surat dan mengosongkan tempat sampah sehingga tidak dapat dipulihkan. Pemberitahuan pembayaran tidak disimpan secara terpisah; log server satu baris (bagian 9) dihapus ketika masa penyimpanan log penyedia hosting berakhir. Kami tidak menyimpan informasi apa pun secara terpisah berdasarkan undang-undang. Nilai yang tersisa di perangkat Anda dihapus seperti dijelaskan di bagian 12.</p>
+
+<h2>22. Alat pengumpulan otomatis (cookie · ID iklan)</h2>
+
+<p>Aplikasi tidak memasang atau menjalankan alat pengumpulan otomatis seperti cookie atau ID iklan, dan tidak mengumpulkan informasi perilaku untuk iklan bertarget (bagian 7 dan 8), sehingga tidak ada yang perlu Anda tolak. Halaman web yang Anda buka dari tautan di aplikasi berjalan di browser perangkat Anda dan dapat menggunakan cookie sesuai kebijakan situs tersebut; Anda dapat menghapus atau memblokirnya di pengaturan browser.</p>
+
+<h2>23. Keputusan otomatis</h2>
+
+<p>Kami tidak membuat keputusan otomatis yang menilai informasi pribadi Anda dan memengaruhi hak atau kewajiban Anda (Pasal 37-2 Undang-Undang Perlindungan Informasi Pribadi Korea), dan aplikasi tidak menggunakan kecerdasan buatan (AI). Terbuka atau tidaknya sebuah kunci (target langkah atau waktu) hanyalah pemeriksaan, di perangkat Anda, atas ketentuan yang Anda tetapkan sendiri.</p>
+
+<h2>24. Riwayat revisi</h2>
+
+<ul>
+<li>17 Desember 2026 — Menambahkan apa yang sampai kepada kami dan mengapa (bagian 1); cara dan batas waktu menjalankan hak Anda, wali yang sah, dan portabilitas (bagian 16); koneksi terenkripsi (bagian 17); tempat mengirim permintaan (bagian 19); serta bagian baru 21–24 (pemusnahan, alat pengumpulan otomatis, keputusan otomatis, riwayat revisi). Fitur gratis di bagian 10 disesuaikan dengan aplikasi saat ini (jadwal dan kunci langkah adalah Pro).</li>
+<li>14 Oktober 2026 — Versi sebelumnya mulai berlaku.</li>
 </ul>
 
 <h2 data-gdpr="eea">Untuk pengguna di EEA, Inggris, dan Swiss</h2>

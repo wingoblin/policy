@@ -1,6 +1,6 @@
 <h1>OFFME — Polityka prywatności</h1>
 
-<p><strong>Obowiązuje od:</strong> 14 października 2026 r.<br /><strong>Kontakt:</strong> contact@nemofactory.co.kr</p>
+<p><strong>Obowiązuje od:</strong> 17 grudnia 2026 r. · Poprzednia wersja obowiązywała od: 14 października 2026 r.<br /><strong>Kontakt:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>W jednym zdaniu.</strong> OFFME <strong>nie ma kont, logowania ani serwera, który przechowywałby Twoje dane.</strong> Ponieważ jest to aplikacja blokująca wybrane przez Ciebie aplikacje, odczytuje na urządzeniu <strong>które aplikacje zablokować, która aplikacja jest teraz otwarta i ile kroków przeszedłeś dzisiaj</strong>. Te wartości są <strong>używane wyłącznie na Twoim urządzeniu i nigdy go nie opuszczają</strong> (punkty 3, 4 i 5). Jedyne połączenia internetowe, jakie wykonuje aplikacja, to <strong>sprawdzenie pliku stanu aplikacji</strong>, <strong>sprawdzenie aktualizacji aplikacji</strong>, <strong>płatności w sklepie</strong> oraz, na Androidzie, <strong>jednowierszowe powiadomienie o płatności</strong> w chwili zakończenia zakupu — wszystkie wymienione w punkcie 9. Nie ma reklam ani narzędzi analitycznych.</p>
 
@@ -9,6 +9,12 @@
 <h2>1. Gromadzone dane osobowe</h2>
 
 <p><strong>Żadne.</strong> Nie gromadzimy imienia i nazwiska, danych kontaktowych, adresu e-mail, daty urodzenia, adresu, danych płatniczych ani żadnych innych danych osobowych. Aplikacja nie ma kont, więc nie ma w niej żadnej rejestracji ani logowania.</p>
+
+<p><strong>Co do nas trafia i po co</strong> — Do nas trafiają tylko dwie poniższe rzeczy i nie używamy ich do niczego poza podanym celem. Jeśli cel się zmieni, najpierw zaktualizujemy te zasady.</p>
+<ul>
+<li><strong>E-mail do pomocy technicznej</strong> (tylko gdy sam go wyślesz) — Twój adres do odpowiedzi, treść wiadomości oraz wersja aplikacji · platforma w temacie. Cel: odpowiedzieć Ci. Przechowywanie: usuwamy po udzieleniu odpowiedzi (punkt 11).</li>
+<li><strong>Powiadomienie o płatności</strong> (jednorazowo, w chwili zakończenia zakupu na Androidzie) — nazwa aplikacji, platforma, nazwa i ID produktu, kwota oraz numer zamówienia w sklepie. Cel: aby deweloper mógł zobaczyć, że doszło do sprzedaży. Przechowywanie: nie zapisujemy osobno (jednowierszowy log serwera opisano w punkcie 9). Nie zawiera niczego, co identyfikuje Ciebie.</li>
+</ul>
 
 <p>Płeć, wiek, wzrost i waga wpisane w „O mnie” (punkt 2) oraz liczba kroków (punkt 5) są <strong>przechowywane wyłącznie na Twoim urządzeniu i nigdy nie są do nas wysyłane.</strong> Powiadomienie o płatności na Androidzie (punkt 9) nie zawiera niczego, co identyfikuje osobę, i nie jest przechowywane po wyświetleniu.</p>
 
@@ -110,15 +116,15 @@
 <li><strong>Plik stanu aplikacji</strong> — przy uruchomieniu aplikacja odczytuje jeden mały plik z naszej strony (hostowanej w Netlify), aby sprawdzić, czy Twoja wersja nie jest zbyt stara i nie wymaga aktualizacji. To żądanie <strong>tylko pobiera plik i nie zawiera żadnych wartości dotyczących Ciebie.</strong> Jak przy otwieraniu każdej strony internetowej, logi serwera hostingu mogą zapisać adres IP połączenia. Bez połączenia sprawdzenie jest pomijane, a aplikacja działa normalnie.</li>
 <li><strong>Sprawdzenie aktualizacji aplikacji</strong> — przy uruchomieniu aplikacja pyta serwery Expo (EAS Update, USA), czy są dostępne nowe pliki ekranów, i jeśli tak, pobiera je (punkt 2). To żądanie zawiera tylko to, co potrzebne do wyboru właściwych plików — <strong>wersję aplikacji, platformę (iOS · Android), kanał aktualizacji i identyfikator bieżącej aktualizacji</strong> — i żadnych wartości, takich jak imię, dane kontaktowe, identyfikatory urządzenia, liczba kroków czy zablokowane aplikacje. Logi serwerów Expo mogą zapisać adres IP połączenia. Bez połączenia jest pomijane, a aplikacja działa normalnie.</li>
 <li><strong>Płatności w sklepie</strong> — wyświetlanie cen, kupowanie i przywracanie zakupów komunikuje się z App Store · Google Play na Twoim urządzeniu. Obsługują to systemy płatności Apple i Google; nasz serwer nie bierze w tym udziału (punkt 10). Na Androidzie biblioteka Google Play Billing może podczas przetwarzania płatności wysyłać do Google informacje diagnostyczne; podlega to zasadom Google.</li>
-<li><strong>Powiadomienie o płatności (tylko Android)</strong> — w chwili zakończenia zakupu na Androidzie aplikacja wysyła jedno żądanie do naszego serwera (<code>gwansang-server.onrender.com</code>, hostowany w Render), aby przekazać deweloperowi „sprzedano jedną sztukę”. Zawiera tylko <strong>nazwę aplikacji, platformę, nazwę i identyfikator produktu, kwotę i numer zamówienia w sklepie</strong> — nic takiego jak imię, dane kontaktowe, identyfikatory urządzenia, liczba kroków czy zablokowane aplikacje. Serwer przekazuje je jako jeden wiersz do komunikatora dewelopera (Telegram), używa numeru zamówienia tylko przez krótki czas, aby to samo powiadomienie nie zostało wysłane dwa razy, i <strong>go nie przechowuje.</strong> Jeśli żądanie się nie powiedzie, nie wpływa to na zakup. <strong>To żądanie nigdy nie jest wysyłane na iOS.</strong></li>
+<li><strong>Powiadomienie o płatności (tylko Android)</strong> — w chwili zakończenia zakupu na Androidzie aplikacja wysyła jedno żądanie do naszego serwera (<code>gwansang-server.onrender.com</code>, hostowany w Render), aby przekazać deweloperowi „sprzedano jedną sztukę”. Zawiera tylko <strong>nazwę aplikacji, platformę, nazwę i identyfikator produktu, kwotę i numer zamówienia w sklepie</strong> — nic takiego jak imię, dane kontaktowe, identyfikatory urządzenia, liczba kroków czy zablokowane aplikacje. Serwer przekazuje je jako jeden wiersz do komunikatora dewelopera (Telegram), używa numeru zamówienia tylko przez krótki czas, aby to samo powiadomienie nie zostało wysłane dwa razy, i <strong>go nie przechowuje.</strong> Pozostaje jednak na serwerze jednowierszowy log tego żądania (aplikacja i produkt, początek numeru zamówienia, typ aplikacji (User-Agent) oraz pierwsze dwie części adresu IP), usuwany po upływie okresu przechowywania logów u dostawcy hostingu (Render). Jeśli żądanie się nie powiedzie, nie wpływa to na zakup. <strong>To żądanie nigdy nie jest wysyłane na iOS.</strong></li>
 <li><strong>Linki, które stukasz samodzielnie</strong> — „Polityka prywatności” (ta strona, GitHub Pages), „Warunki korzystania” (strona standardowych warunków Apple), „Zarządzaj subskrypcją” (ekran subskrypcji App Store · Google Play) i link do sklepu na ekranie aktualizacji otwierają <strong>przeglądarkę lub aplikację sklepu na Twoim urządzeniu.</strong> Od tego miejsca obowiązuje polityka danej witryny.</li>
 </ul>
 
 <h2>10. Płatności</h2>
 
-<p>Aplikacja sprzedaje poniższe produkty. Wszystkie są <strong>opcjonalne</strong>; bez kupowania czegokolwiek nadal możesz korzystać z podstaw (blokady timerem do 3 godzin dziennie, łącznie jeden harmonogram lub blokada kroków oraz karta Rozwój).</p>
+<p>Aplikacja sprzedaje poniższe produkty. Wszystkie są <strong>opcjonalne</strong>; bez kupowania czegokolwiek nadal możesz korzystać z podstaw (blokady timerem do 3 godzin dziennie oraz karta Rozwój). Harmonogramy i blokady kroków to funkcje Pro.</p>
 <ul>
-<li><strong>OFFME Pro (subskrypcja miesięczna · roczna)</strong> — twórz bez limitu harmonogramy i blokady kroków, używaj timerów bez dziennego limitu czasu i otrzymuj podwójne Słońce za zadania. Odnawia się automatycznie w tej samej cenie, chyba że zostanie anulowana co najmniej 24 godziny przed końcem okresu; anulujesz ją w ustawieniach subskrypcji App Store · Google Play.</li>
+<li><strong>OFFME Pro (subskrypcja miesięczna · roczna)</strong> — korzystaj z harmonogramów i blokad kroków, używaj timerów bez dziennego limitu czasu i otrzymuj podwójne Słońce za zadania. Odnawia się automatycznie w tej samej cenie, chyba że zostanie anulowana co najmniej 24 godziny przed końcem okresu; anulujesz ją w ustawieniach subskrypcji App Store · Google Play.</li>
 <li><strong>OFFME Pro Dożywotnio (zakup jednorazowy)</strong> — te same korzyści co subskrypcja, bez limitu czasu. Nie odnawia się automatycznie.</li>
 <li><strong>Pakiety Słońca (konsumpcyjne)</strong> — 50 · 250 · 500 · 1000 Słońca. Słońce to waluta używana tylko w aplikacji; na karcie Rozwój możesz kupić za nie stroje albo wymienić je na <strong>Bilet szybkiego otwarcia</strong> (otwiera zablokowane aplikacje na 10 minut) lub <strong>Bilet natychmiastowego końca</strong> (od razu kończy blokadę). Nie można go wymienić na pieniądze ani przekazać nikomu innemu. Kupione Słońce jest zapisywane tylko na Twoim urządzeniu, więc znika po usunięciu aplikacji, a jeśli płatność zostanie zwrócona, Słońce otrzymane z tej płatności jest odbierane.</li>
 </ul>
@@ -158,11 +164,13 @@
 
 <h2>16. Twoje prawa</h2>
 
-<p>Zgodnie z obowiązującymi przepisami o ochronie prywatności masz prawo żądać dostępu do danych, ich sprostowania, usunięcia lub wstrzymania przetwarzania. Nie przechowujemy jednak żadnych informacji o Tobie, więc nie ma czego żądać. Wartości na urządzeniu możesz w każdej chwili usunąć w sposób opisany w punkcie 12. W razie pytań napisz na contact@nemofactory.co.kr.</p>
+<p>Zgodnie z obowiązującymi przepisami o ochronie prywatności masz prawo żądać dostępu do swoich danych, ich sprostowania, usunięcia, wstrzymania przetwarzania lub przeniesienia (przenoszalność danych) oraz wycofać zgodę. W przypadku dziecka poniżej 14. roku życia prawa te może wykonywać opiekun prawny. Napisz e-mail (lub list) na contact@nemofactory.co.kr, a o wyniku poinformujemy Cię w ciągu 10 dni od otrzymania wniosku; jeśli działasz w imieniu innej osoby, dołącz dokument potwierdzający Twoje upoważnienie.</p>
+
+<p>Jedyną informacją o Tobie, jaką przechowujemy, jest jednak e-mail do pomocy technicznej do czasu udzielenia odpowiedzi, więc poza tym nie ma niczego, do czego można by uzyskać dostęp, co można by usunąć lub przenieść. Wartości na urządzeniu możesz w każdej chwili usunąć w sposób opisany w punkcie 12.</p>
 
 <h2>17. Bezpieczeństwo</h2>
 
-<p>Nie prowadzimy serwera, który odbierałby Twoje dane, więc z serwera nie ma czego wyciec. Wartości na urządzeniu są przechowywane w <strong>prywatnej pamięci</strong> aplikacji i we wspólnym kontenerze używanym tylko przez tę aplikację, którego inne aplikacje nie mogą odczytać. Aplikacja nie zawiera kodu wysyłającego poza urządzenie informacje o Twoim korzystaniu, liczbę kroków czy dane o ciele.</p>
+<p>Nie prowadzimy serwera, który odbierałby Twoje dane, więc z serwera nie ma czego wyciec. Wartości na urządzeniu są przechowywane w <strong>prywatnej pamięci</strong> aplikacji i we wspólnym kontenerze używanym tylko przez tę aplikację, którego inne aplikacje nie mogą odczytać. Aplikacja nie zawiera kodu wysyłającego poza urządzenie informacje o Twoim korzystaniu, liczbę kroków czy dane o ciele. Każde żądanie wysyłane przez aplikację (punkt 9) odbywa się przez szyfrowane połączenie (HTTPS). E-maile do pomocy technicznej czyta wyłącznie deweloper. Nie mamy serwera ani serwerowni, w której przechowywalibyśmy Twoje dane, więc nie ma niczego, co wymagałoby odrębnych zabezpieczeń fizycznych.</p>
 
 <h2>18. Zmiany tej polityki</h2>
 
@@ -171,9 +179,8 @@
 <h2>19. Osoba odpowiedzialna za prywatność i kontakt</h2>
 
 <ul>
-<li>Deweloper: Nemo Factory (네모팩토리)</li>
-<li>Osoba odpowiedzialna za prywatność: deweloper aplikacji</li>
-<li>Kontakt: contact@nemofactory.co.kr</li>
+<li>Nemo Factory</li>
+<li>contact@nemofactory.co.kr</li>
 </ul>
 
 <h2>20. Środki ochrony prawnej</h2>
@@ -184,6 +191,25 @@
 <li>Komisja Mediacji Sporów dotyczących Danych Osobowych — kopico.go.kr / 1833-6972</li>
 <li>Wydział ds. Cyberprzestępczości Najwyższej Prokuratury — spo.go.kr / 1301</li>
 <li>Biuro ds. Cyberprzestępczości Koreańskiej Policji Narodowej — ecrm.police.go.kr / 182</li>
+</ul>
+
+<h2>21. Jak niszczymy informacje</h2>
+
+<p>Po udzieleniu odpowiedzi na e-mail do pomocy technicznej usuwamy go ze skrzynki i opróżniamy kosz, tak aby nie dało się go odzyskać. Powiadomienia o płatności nie są zapisywane osobno; jednowierszowy log serwera (punkt 9) jest usuwany po upływie okresu przechowywania logów u dostawcy hostingu. Nie przechowujemy osobno żadnych informacji na podstawie przepisów prawa. Wartości pozostałe na urządzeniu są usuwane w sposób opisany w punkcie 12.</p>
+
+<h2>22. Narzędzia automatycznego gromadzenia danych (pliki cookie · identyfikatory reklamowe)</h2>
+
+<p>Aplikacja nie instaluje ani nie uruchamia narzędzi automatycznego gromadzenia danych, takich jak pliki cookie czy identyfikatory reklamowe, i nie zbiera danych o zachowaniu na potrzeby reklam targetowanych (punkty 7 i 8), więc nie ma z czego rezygnować. Strona internetowa otwarta z linku w aplikacji działa w przeglądarce Twojego urządzenia i może używać plików cookie zgodnie z zasadami tej witryny; możesz je usunąć lub zablokować w ustawieniach przeglądarki.</p>
+
+<h2>23. Decyzje zautomatyzowane</h2>
+
+<p>Nie podejmujemy zautomatyzowanych decyzji, które oceniają Twoje dane osobowe i wpływają na Twoje prawa lub obowiązki (art. 37-2 koreańskiej ustawy o ochronie danych osobowych), a aplikacja nie korzysta ze sztucznej inteligencji (AI). To, czy blokada się otworzy (cel kroków lub godzina), jest sprawdzeniem na Twoim urządzeniu warunków, które sam ustawiłeś.</p>
+
+<h2>24. Historia zmian</h2>
+
+<ul>
+<li>17 grudnia 2026 r. — Dodano: co do nas trafia i po co (punkt 1); jak i w jakim terminie wykonywać swoje prawa, opiekunów prawnych i przenoszalność (punkt 16); szyfrowane połączenia (punkt 17); miejsce składania wniosków (punkt 19); oraz nowe punkty 21–24 (niszczenie, narzędzia automatycznego gromadzenia danych, decyzje zautomatyzowane, historia zmian). Zaktualizowano bezpłatne funkcje w punkcie 10 do obecnej aplikacji (harmonogramy i blokady kroków są w Pro).</li>
+<li>14 października 2026 r. — Weszła w życie poprzednia wersja.</li>
 </ul>
 
 <h2 data-gdpr="eea">Dla użytkowników w EOG, Wielkiej Brytanii i Szwajcarii</h2>

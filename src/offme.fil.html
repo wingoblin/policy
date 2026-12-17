@@ -1,6 +1,6 @@
 <h1>OFFME — Patakaran sa Privacy</h1>
 
-<p><strong>Epektibo mula:</strong> Oktubre 14, 2026<br /><strong>Makipag-ugnayan:</strong> contact@nemofactory.co.kr</p>
+<p><strong>Epektibo mula:</strong> Disyembre 17, 2026 · Epektibo ang nakaraang bersyon mula: Oktubre 14, 2026<br /><strong>Makipag-ugnayan:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>Sa isang linya.</strong> Ang OFFME ay <strong>walang account, walang sign-in, at walang server na nag-iimbak ng iyong impormasyon.</strong> Dahil app ito na nagba-block ng mga app na pinili mo, binabasa nito sa iyong device <strong>kung aling mga app ang iba-block, kung aling app ang bukas ngayon, at kung ilang hakbang ang nalakad mo ngayong araw</strong>. Ang mga value na iyon ay <strong>ginagamit lang sa iyong device at hindi kailanman lumalabas dito</strong> (mga seksyon 3, 4 at 5). Ang tanging mga request sa internet na ginagawa ng app ay ang <strong>pagtingin sa isang app status file</strong>, ang <strong>pagtingin kung may update ang app</strong>, ang <strong>mga bayad sa store</strong>, at, sa Android, ang <strong>isang-linyang abiso ng bayad</strong> sa sandaling makumpleto ang pagbili — nakalista ang lahat ng ito sa seksyon 9. Walang ads at walang analytics tool.</p>
 
@@ -9,6 +9,12 @@
 <h2>1. Personal na impormasyong kinokolekta namin</h2>
 
 <p><strong>Wala.</strong> Hindi namin kinokolekta ang iyong pangalan, contact details, email, petsa ng kapanganakan, address, impormasyon sa pagbabayad o anumang iba pang personal na impormasyon. Walang account feature, kaya walang sign-up o sign-in kahit kailan.</p>
+
+<p><strong>Ano ang umaabot sa amin, at bakit</strong> — Ang dalawang sumusunod lang ang umaabot sa amin, at hindi namin ginagamit ang mga ito para sa anumang bagay maliban sa nakasaad na layunin. Kung magbago ang layunin, uunahin naming i-update ang patakarang ito.</p>
+<ul>
+<li><strong>Support email</strong> (kapag ikaw lang ang nagpadala) — ang iyong reply address, ang isinulat mo, at ang bersyon ng app · platform sa subject. Layunin: sagutin ka. Pagtatago: binubura kapag nasagot na namin (seksyon 11).</li>
+<li><strong>Abiso ng bayad</strong> (isang beses, sa sandaling makumpleto ang isang pagbili sa Android) — pangalan ng app, platform, pangalan at ID ng produkto, halaga at order number ng store. Layunin: para makita ng developer na may naganap na benta. Pagtatago: hindi hiwalay na iniimbak (nasa seksyon 9 ang isang-linyang server log). Wala itong dalang anumang makakakilala sa iyo.</li>
+</ul>
 
 <p>Ang kasarian, edad, tangkad at timbang na inilalagay mo sa "Tungkol sa akin" (seksyon 2) at ang bilang ng iyong hakbang (seksyon 5) ay <strong>naka-store lang sa iyong device at hindi kailanman ipinapadala sa amin.</strong> Ang abiso ng bayad sa Android (seksyon 9) ay walang dalang anumang makakakilala sa isang tao, at hindi ito itinatago pagkatapos maipakita ang abiso.</p>
 
@@ -110,15 +116,15 @@
 <li><strong>App status file</strong> — pagkabukas ng app, binabasa nito ang isang maliit na file sa aming website (naka-host sa Netlify) para tingnan kung masyado nang luma ang iyong bersyon at kailangang i-update. Ang request na ito ay <strong>nagda-download lang ng file at walang dalang anumang value tungkol sa iyo.</strong> Gaya ng pagbubukas ng anumang web page, maaaring maitala sa mga log ng hosting server ang IP address na kumonekta. Kung walang koneksyon, nilalaktawan ang pagtingin at gumagana ang app gaya ng dati.</li>
 <li><strong>Pagtingin kung may update ang app</strong> — pagkabukas ng app, tinatanong nito ang mga server ng Expo (EAS Update, USA) kung may bagong file ng screen ng app, at dina-download ito kung mayroon (seksyon 2). Ang dala lang ng request na ito ay ang mga value na kailangan para piliin ang tamang file, gaya ng <strong>bersyon ng app, platform (iOS · Android), update channel, at ang numero ng update na ginagamit ngayon</strong> — walang pangalan, contact, device identifier, bilang ng hakbang, o mga naka-block na app. Maaaring maitala sa mga log ng server ng Expo ang IP address na kumonekta. Kung walang koneksyon, nilalaktawan ito at gumagana ang app gaya ng dati.</li>
 <li><strong>Mga bayad sa store</strong> — ang pagpapakita ng presyo, pagbili, at pag-restore ng mga binili ay nakikipag-ugnayan sa App Store · Google Play sa iyong device. Pinangangasiwaan ito ng mga payment system ng Apple at Google; hindi kasali ang aming server (seksyon 10). Sa Android, maaaring magpadala ang Google Play billing library ng diagnostic na impormasyon sa Google habang pinoproseso ang bayad; sakop ito ng patakaran ng Google.</li>
-<li><strong>Abiso ng bayad (Android lang)</strong> — sa sandaling makumpleto ang isang pagbili sa Android, nagpapadala ang app ng isang request sa aming server (<code>gwansang-server.onrender.com</code>, naka-host sa Render) para sabihin sa developer na "may isang nabenta". Ang dala lang nito ay <strong>ang pangalan ng app, platform, pangalan at ID ng produkto, halaga at order number ng store</strong> — walang kahit ano gaya ng iyong pangalan, contact details, device identifier, bilang ng hakbang o mga naka-block na app. Ipinapasa ito ng server bilang isang linya sa messenger ng developer (Telegram), ginagamit ang order number nang saglit lang para hindi maipadala nang dalawang beses ang parehong abiso, at <strong>hindi ito sine-save.</strong> Kung pumalya ang request, hindi naaapektuhan ang pagbili. <strong>Hindi kailanman ipinapadala ang request na ito sa iOS.</strong></li>
+<li><strong>Abiso ng bayad (Android lang)</strong> — sa sandaling makumpleto ang isang pagbili sa Android, nagpapadala ang app ng isang request sa aming server (<code>gwansang-server.onrender.com</code>, naka-host sa Render) para sabihin sa developer na "may isang nabenta". Ang dala lang nito ay <strong>ang pangalan ng app, platform, pangalan at ID ng produkto, halaga at order number ng store</strong> — walang kahit ano gaya ng iyong pangalan, contact details, device identifier, bilang ng hakbang o mga naka-block na app. Ipinapasa ito ng server bilang isang linya sa messenger ng developer (Telegram), ginagamit ang order number nang saglit lang para hindi maipadala nang dalawang beses ang parehong abiso, at <strong>hindi ito sine-save.</strong> Gayunman, may isang-linyang server log ng request (app at produkto, ang simula ng order number, uri ng app (User-Agent) at ang unang dalawang bahagi ng IP address) na nananatili, at binubura kapag natapos ang panahon ng pagtatago ng log ng hosting provider (Render). Kung pumalya ang request, hindi naaapektuhan ang pagbili. <strong>Hindi kailanman ipinapadala ang request na ito sa iOS.</strong></li>
 <li><strong>Mga link na ikaw mismo ang nag-tap</strong> — ang "Patakaran sa privacy" (ang page na ito, GitHub Pages), "Terms of Use" (ang karaniwang terms page ng Apple), "I-manage ang subscription" (ang subscription screen ng App Store · Google Play) at ang store link sa update screen ay nagbubukas ng <strong>browser o store app ng iyong device.</strong> Mula roon, ang sariling patakaran ng site na iyon ang umiiral.</li>
 </ul>
 
 <h2>10. Mga bayad</h2>
 
-<p>Ibinebenta ng app ang mga sumusunod. Lahat ay <strong>opsyonal</strong>; kahit wala kang bilhin, magagamit mo pa rin ang mga pangunahing feature (mga timer lock hanggang 3 oras bawat araw, isang schedule o step lock sa kabuuan, at ang tab na Paglaki).</p>
+<p>Ibinebenta ng app ang mga sumusunod. Lahat ay <strong>opsyonal</strong>; kahit wala kang bilhin, magagamit mo pa rin ang mga pangunahing feature (mga timer lock hanggang 3 oras bawat araw at ang tab na Paglaki). Ang mga schedule at step lock ay mga feature ng Pro.</p>
 <ul>
-<li><strong>OFFME Pro (buwanan · taunang subscription)</strong> — gumawa ng walang limitasyong schedule at step lock, gamitin ang timer nang walang limitasyon sa oras bawat araw, at makakuha ng dobleng Sikat ng araw mula sa mga quest. Awtomatiko itong nare-renew sa parehong presyo maliban kung kanselahin nang hindi bababa sa 24 na oras bago matapos ang panahon; kanselahin sa mga setting ng subscription ng App Store · Google Play.</li>
+<li><strong>OFFME Pro (buwanan · taunang subscription)</strong> — gamitin ang mga schedule at step lock, gamitin ang timer nang walang limitasyon sa oras bawat araw, at makakuha ng dobleng Sikat ng araw mula sa mga quest. Awtomatiko itong nare-renew sa parehong presyo maliban kung kanselahin nang hindi bababa sa 24 na oras bago matapos ang panahon; kanselahin sa mga setting ng subscription ng App Store · Google Play.</li>
 <li><strong>OFFME Pro Habambuhay (isang bayad)</strong> — parehong mga benepisyo ng subscription nang walang takdang panahon. Hindi ito awtomatikong nare-renew.</li>
 <li><strong>Mga pack ng Sikat ng araw (consumable)</strong> — 50 · 250 · 500 · 1,000 Sikat ng araw. Ang Sikat ng araw ay currency na sa loob lang ng app ginagamit; sa tab na Paglaki, ipinambibili ito ng damit o ipinapalit sa <strong>Pass na Saglit na Pagbukas</strong> (binubuksan ang mga naka-lock na app nang 10 minuto) o <strong>Pass na Agad na Pagtapos</strong> (tinatapos agad ang lock). Hindi ito mapapalitan ng pera o maililipat sa ibang tao. Sa device lang naitatala ang binili mong Sikat ng araw, kaya nawawala rin ito kapag binura ang app; kapag na-refund ang isang bayad, binabawi ang Sikat ng araw na natanggap mula rito.</li>
 </ul>
@@ -158,11 +164,13 @@
 
 <h2>16. Ang iyong mga karapatan</h2>
 
-<p>Sa ilalim ng mga naaangkop na batas sa privacy, may karapatan kang humiling ng access, pagtatama, pagbura o pagsuspinde ng pagproseso. Gayunpaman, wala kaming hawak na impormasyon tungkol sa iyo, kaya walang mahihiling. Maaari mong burahin ang mga value sa iyong device anumang oras gaya ng inilarawan sa seksyon 12. Para sa mga tanong, makipag-ugnayan sa contact@nemofactory.co.kr.</p>
+<p>Sa ilalim ng mga naaangkop na batas sa privacy, may karapatan kang humiling ng access, pagtatama, pagbura, pagsuspinde ng pagproseso o paglilipat (portability) ng iyong impormasyon, at bawiin ang iyong pahintulot. Para sa batang wala pang 14 taong gulang, maaaring gamitin ng legal na tagapag-alaga ang mga karapatang ito. Mag-email (o sumulat) sa contact@nemofactory.co.kr at ipapaalam namin sa iyo ang resulta sa loob ng 10 araw mula nang matanggap ang kahilingan; kung kumikilos ka para sa ibang tao, maglakip ng patunay na pinahintulutan ka.</p>
+
+<p>Gayunman, ang tanging impormasyon tungkol sa iyo na itinatago namin ay isang support email hanggang sa masagot ito, kaya bukod doon ay walang maa-access, mabubura o mailipat. Maaari mong burahin ang mga value sa iyong device anumang oras gaya ng inilarawan sa seksyon 12.</p>
 
 <h2>17. Seguridad</h2>
 
-<p>Wala kaming pinapatakbong server na tumatanggap ng iyong impormasyon, kaya walang maaaring tumagas mula sa isang server. Ang mga value sa device ay itinatago sa <strong>pribadong storage</strong> ng app at sa isang shared container na ginagamit lang ng app na ito, na hindi mababasa ng ibang app. Walang code ang app na nagpapadala ng iyong paggamit, bilang ng hakbang o impormasyon ng katawan palabas ng device.</p>
+<p>Wala kaming pinapatakbong server na tumatanggap ng iyong impormasyon, kaya walang maaaring tumagas mula sa isang server. Ang mga value sa device ay itinatago sa <strong>pribadong storage</strong> ng app at sa isang shared container na ginagamit lang ng app na ito, na hindi mababasa ng ibang app. Walang code ang app na nagpapadala ng iyong paggamit, bilang ng hakbang o impormasyon ng katawan palabas ng device. Ang bawat request na ginagawa ng app (seksyon 9) ay dumadaan sa naka-encrypt na koneksyon (HTTPS). Ang developer lang ang nagbabasa ng mga support email. Wala kaming server o server room na may hawak ng iyong impormasyon, kaya walang nangangailangan ng hiwalay na pisikal na proteksyon.</p>
 
 <h2>18. Mga pagbabago sa patakarang ito</h2>
 
@@ -171,9 +179,8 @@
 <h2>19. Privacy officer at pakikipag-ugnayan</h2>
 
 <ul>
-<li>Developer: Nemo Factory (네모팩토리)</li>
-<li>Privacy officer: ang developer ng app</li>
-<li>Makipag-ugnayan: contact@nemofactory.co.kr</li>
+<li>Nemo Factory</li>
+<li>contact@nemofactory.co.kr</li>
 </ul>
 
 <h2>20. Mga remedyo</h2>
@@ -184,6 +191,25 @@
 <li>Komite sa Pamamagitan sa mga Hidwaan sa Personal na Impormasyon — kopico.go.kr / 1833-6972</li>
 <li>Dibisyon ng Cyber Investigation, Supreme Prosecutors' Office — spo.go.kr / 1301</li>
 <li>Cyber Bureau, Korean National Police Agency — ecrm.police.go.kr / 182</li>
+</ul>
+
+<h2>21. Paano sinisira ang impormasyon</h2>
+
+<p>Kapag nasagot na ang isang support email, binubura namin ito sa mailbox at ini-empty ang trash para hindi na ito mabawi. Hindi hiwalay na iniimbak ang mga abiso ng bayad; ang isang-linyang server log (seksyon 9) ay binubura kapag natapos ang panahon ng pagtatago ng log ng hosting provider. Wala kaming impormasyong itinatabi nang hiwalay sa ilalim ng anumang batas. Ang mga value na natitira sa iyong device ay natatanggal gaya ng inilarawan sa seksyon 12.</p>
+
+<h2>22. Mga awtomatikong kasangkapan sa pagkolekta (cookies · advertising ID)</h2>
+
+<p>Walang ini-install o pinapatakbong awtomatikong kasangkapan sa pagkolekta ang app, gaya ng cookies o advertising ID, at hindi ito nangongolekta ng behavioral na impormasyon para sa targeted na ad (seksyon 7 at 8), kaya walang kailangang i-opt out. Ang web page na binubuksan mo mula sa isang link sa app ay tumatakbo sa browser ng iyong device at maaaring gumamit ng cookies ayon sa patakaran ng site na iyon; maaari mo itong burahin o harangan sa mga setting ng browser.</p>
+
+<h2>23. Mga awtomatikong desisyon</h2>
+
+<p>Wala kaming ginagawang awtomatikong desisyon na sumusuri sa iyong personal na impormasyon at nakakaapekto sa iyong mga karapatan o obligasyon (Artikulo 37-2 ng Personal Information Protection Act ng Korea), at hindi gumagamit ng artificial intelligence (AI) ang app. Ang pagbukas ng lock (step goal o oras) ay pagsusuri, sa iyong device, ng mga kondisyong ikaw mismo ang nagtakda.</p>
+
+<h2>24. Kasaysayan ng rebisyon</h2>
+
+<ul>
+<li>Disyembre 17, 2026 — Idinagdag ang kung ano ang umaabot sa amin at bakit (seksyon 1); kung paano at gaano kabilis gamitin ang iyong mga karapatan, legal na tagapag-alaga at portability (seksyon 16); naka-encrypt na koneksyon (seksyon 17); kung saan ipapadala ang mga kahilingan (seksyon 19); at ang mga bagong seksyon 21–24 (pagsira, awtomatikong kasangkapan sa pagkolekta, awtomatikong desisyon, kasaysayan ng rebisyon). Inayos ang mga libreng feature sa seksyon 10 para tumugma sa kasalukuyang app (Pro ang mga schedule at step lock).</li>
+<li>Oktubre 14, 2026 — Nagsimulang magkabisa ang nakaraang bersyon.</li>
 </ul>
 
 <h2 data-gdpr="eea">Para sa mga user sa EEA, UK at Switzerland</h2>

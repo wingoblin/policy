@@ -1,6 +1,6 @@
 <h1>OFFME — Privacy Policy</h1>
 
-<p><strong>Effective:</strong> October 14, 2026<br /><strong>Contact:</strong> contact@nemofactory.co.kr</p>
+<p><strong>Effective:</strong> December 17, 2026 · Previous version effective: October 14, 2026<br /><strong>Contact:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>In one line.</strong> OFFME has <strong>no accounts, no sign-in, and no server that stores your information.</strong> Because it is an app that blocks the apps you choose, it reads <strong>which apps to block, which app is open right now, and how many steps you walked today</strong> on your device. Those values are <strong>used only on your device and never leave it</strong> (sections 3, 4 and 5). The only internet requests the app makes are <strong>checking an app status file</strong>, <strong>checking for app updates</strong>, <strong>store payments</strong>, and, on Android, <strong>a one-line payment notice</strong> at the moment a purchase completes — all listed in section 9. There are no ads and no analytics tools.</p>
 
@@ -9,6 +9,12 @@
 <h2>1. Personal information we collect</h2>
 
 <p><strong>None.</strong> We do not collect your name, contact details, email, date of birth, address, payment information or any other personal information. There is no account feature, so there is no sign-up or sign-in at all.</p>
+
+<p><strong>What reaches us, and why</strong> — Only the two items below ever reach us, and we use them for nothing beyond the stated purpose. If a purpose changes, we will update this policy first.</p>
+<ul>
+<li><strong>Support email</strong> (only when you send one) — your reply address, what you wrote, and the app version · platform in the subject. Purpose: to answer you. Retention: deleted once we have answered (section 11).</li>
+<li><strong>Payment notice</strong> (once, at the moment a purchase completes on Android) — app name, platform, product name and ID, amount and store order number. Purpose: to let the developer see that a sale happened. Retention: not stored separately (the one-line server log is in section 9). It carries nothing that identifies you.</li>
+</ul>
 
 <p>The sex, age, height and weight you enter in "About me" (section 2) and your step count (section 5) are <strong>stored only on your device and are never sent to us.</strong> The Android payment notice (section 9) carries nothing that identifies a person, and it is not kept after the notice is shown.</p>
 
@@ -110,15 +116,15 @@
 <li><strong>App status file</strong> — when the app starts, it reads one small file on our website (hosted on Netlify) to check whether your version is too old and must be updated. This request <strong>only downloads the file and carries no values about you.</strong> As with opening any web page, the hosting server's logs may record the connecting IP address. If there is no connection, the check is skipped and the app works as usual.</li>
 <li><strong>App update check</strong> — when the app starts, it asks Expo's servers (EAS Update, USA) whether new app screen files are available and, if so, downloads them (section 2). This request carries only what is needed to pick the right files — <strong>app version, platform (iOS · Android), update channel and the current update ID</strong> — and no values such as your name, contact details, device identifiers, step counts or blocked apps. Expo's server logs may record the connecting IP address. If there is no connection, it is skipped and the app works as usual.</li>
 <li><strong>Store payments</strong> — showing prices, buying something and restoring purchases talk to the App Store · Google Play on your device. This is handled by Apple's and Google's payment systems; our server is not involved (section 10). On Android, the Google Play Billing library may send diagnostic information to Google while processing payments; this is governed by Google's policies.</li>
-<li><strong>Payment notice (Android only)</strong> — the moment a purchase completes on Android, the app sends one request to our server (<code>gwansang-server.onrender.com</code>, hosted on Render) to tell the developer "one was sold". It carries only <strong>the app name, platform, product name and ID, amount and store order number</strong> — nothing like your name, contact details, device identifiers, step count or blocked apps. The server forwards it as one line to the developer's messenger (Telegram), uses the order number only briefly so the same notice is not sent twice, and <strong>does not store it.</strong> If the request fails, the purchase is not affected. <strong>This request is never sent on iOS.</strong></li>
+<li><strong>Payment notice (Android only)</strong> — the moment a purchase completes on Android, the app sends one request to our server (<code>gwansang-server.onrender.com</code>, hosted on Render) to tell the developer "one was sold". It carries only <strong>the app name, platform, product name and ID, amount and store order number</strong> — nothing like your name, contact details, device identifiers, step count or blocked apps. The server forwards it as one line to the developer's messenger (Telegram), uses the order number only briefly so the same notice is not sent twice, and <strong>does not store it.</strong> A one-line server log of the request (app and product, the start of the order number, app type (User-Agent) and the first two parts of the IP address) does remain, and is deleted when the hosting provider's (Render) log retention period ends. If the request fails, the purchase is not affected. <strong>This request is never sent on iOS.</strong></li>
 <li><strong>Links you tap yourself</strong> — "Privacy policy" (this page, GitHub Pages), "Terms of Use" (Apple's standard terms page), "Manage subscription" (the App Store · Google Play subscription screen) and the store link on the update screen open <strong>your device's browser or store app.</strong> From there, that site's own policy applies.</li>
 </ul>
 
 <h2>10. Payments</h2>
 
-<p>The app sells the following. All are <strong>optional</strong>; without buying anything you can still use the basics (timer locks up to 3 hours a day, one routine or step lock in total, and the Grow tab).</p>
+<p>The app sells the following. All are <strong>optional</strong>; without buying anything you can still use the basics (timer locks up to 3 hours a day and the Grow tab). Routines and step locks are Pro features.</p>
 <ul>
-<li><strong>OFFME Pro (monthly · yearly subscription)</strong> — create unlimited routines and step locks, use timers with no daily time limit, and get double Sunshine from quests. It renews automatically at the same price unless canceled at least 24 hours before the period ends; cancel in the App Store · Google Play subscription settings.</li>
+<li><strong>OFFME Pro (monthly · yearly subscription)</strong> — use routines and step locks, use timers with no daily time limit, and get double Sunshine from quests. It renews automatically at the same price unless canceled at least 24 hours before the period ends; cancel in the App Store · Google Play subscription settings.</li>
 <li><strong>OFFME Pro Lifetime (one-time purchase)</strong> — the same benefits as the subscription, with no time limit. It does not renew automatically.</li>
 <li><strong>Sunshine packs (consumable)</strong> — 50 · 250 · 500 · 1,000 Sunshine. Sunshine is a currency used only inside the app; on the Grow tab you can buy outfits with it or exchange it for a <strong>Quick Unlock Pass</strong> (opens locked apps for 10 minutes) or a <strong>Force End Pass</strong> (ends a lock right away). It cannot be exchanged for cash or transferred to anyone else. Purchased Sunshine is recorded only on your device, so it disappears if you delete the app, and if a payment is refunded, the Sunshine received from that payment is taken back.</li>
 </ul>
@@ -158,11 +164,13 @@
 
 <h2>16. Your rights</h2>
 
-<p>Under applicable privacy laws you have the right to request access, correction, deletion or suspension of processing. However, we hold no information about you, so there is nothing to request. You can delete the values on your device at any time as described in section 12. For questions, contact contact@nemofactory.co.kr.</p>
+<p>Under applicable privacy laws you have the right to request access, correction, deletion, suspension of processing or transmission (portability) of your information, and to withdraw consent. For a child under 14, a legal guardian may exercise these rights. Email (or write to) contact@nemofactory.co.kr and we will tell you the outcome within 10 days of receiving the request; if you act for someone else, please include something that shows you are authorized.</p>
+
+<p>That said, the only information about you that we keep is a support email until it is answered, so beyond that there is nothing to access, delete or transmit. You can delete the values on your device at any time as described in section 12.</p>
 
 <h2>17. Security</h2>
 
-<p>We run no server that receives your information, so there is none to leak from a server. Values on the device are kept in the app's <strong>private storage</strong> and in a shared container used only by this app, which other apps cannot read. The app contains no code that sends your usage, step count or body information off the device.</p>
+<p>We run no server that receives your information, so there is none to leak from a server. Values on the device are kept in the app's <strong>private storage</strong> and in a shared container used only by this app, which other apps cannot read. The app contains no code that sends your usage, step count or body information off the device. Every request the app makes (section 9) goes over an encrypted connection (HTTPS). Support emails are read only by the developer. We have no server or server room holding your information, so there is nothing that needs separate physical safeguards.</p>
 
 <h2>18. Changes to this policy</h2>
 
@@ -171,9 +179,8 @@
 <h2>19. Privacy officer and contact</h2>
 
 <ul>
-<li>Developer: Nemo Factory (네모팩토리)</li>
-<li>Privacy officer: the app's developer</li>
-<li>Contact: contact@nemofactory.co.kr</li>
+<li>Nemo Factory</li>
+<li>contact@nemofactory.co.kr</li>
 </ul>
 
 <h2>20. Remedies</h2>
@@ -184,6 +191,25 @@
 <li>Personal Information Dispute Mediation Committee — kopico.go.kr / 1833-6972</li>
 <li>Supreme Prosecutors' Office Cyber Investigation Division — spo.go.kr / 1301</li>
 <li>Korean National Police Agency Cyber Bureau — ecrm.police.go.kr / 182</li>
+</ul>
+
+<h2>21. How information is destroyed</h2>
+
+<p>Once a support email has been answered, we delete it from the mailbox and empty the trash so it cannot be recovered. Payment notices are not stored separately; the one-line server log (section 9) is deleted when the hosting provider's log retention period ends. We keep no information set aside under any law. Values left on your device are removed as described in section 12.</p>
+
+<h2>22. Automatic collection tools (cookies · advertising IDs)</h2>
+
+<p>The app installs and runs no automatic collection tools such as cookies or advertising IDs, and collects no behavioral information for targeted ads (sections 7 and 8), so there is nothing to opt out of. A web page you open from a link in the app runs in your device's browser and may use cookies under that site's policy; you can clear or block them in your browser settings.</p>
+
+<h2>23. Automated decisions</h2>
+
+<p>We make no automated decisions that evaluate your personal information and affect your rights or obligations (Article 37-2 of Korea's Personal Information Protection Act), and the app uses no artificial intelligence (AI). Whether a lock opens (step goal or time) is a check, on your device, of conditions you set yourself.</p>
+
+<h2>24. Revision history</h2>
+
+<ul>
+<li>December 17, 2026 — Added what reaches us and why (section 1); how and how fast to exercise your rights, legal guardians and portability (section 16); encrypted connections (section 17); where to send requests (section 19); and new sections 21–24 (destruction, automatic collection tools, automated decisions, revision history). Updated the free features in section 10 to match the current app (routines and step locks are Pro).</li>
+<li>October 14, 2026 — Previous version took effect.</li>
 </ul>
 
 <h2 data-gdpr="eea">For users in the EEA, the UK and Switzerland</h2>

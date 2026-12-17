@@ -1,6 +1,6 @@
 <h1>OFFME — Gizlilik Politikası</h1>
 
-<p><strong>Yürürlük tarihi:</strong> 14 Ekim 2026<br /><strong>İletişim:</strong> contact@nemofactory.co.kr</p>
+<p><strong>Yürürlük tarihi:</strong> 17 Aralık 2026 · Önceki sürümün yürürlük tarihi: 14 Ekim 2026<br /><strong>İletişim:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>Tek cümleyle.</strong> OFFME’de <strong>hesap, oturum açma ve bilgilerinizi saklayan bir sunucu yoktur.</strong> Seçtiğiniz uygulamaları engelleyen bir uygulama olduğu için cihazınızda <strong>hangi uygulamaların engelleneceğini, şu anda hangi uygulamanın açık olduğunu ve bugün kaç adım attığınızı</strong> okur. Bu değerler <strong>yalnızca cihazınızda kullanılır ve cihazdan hiç çıkmaz</strong> (3, 4 ve 5. bölümler). Uygulamanın yaptığı internet istekleri yalnızca <strong>bir uygulama durum dosyasının kontrolü</strong>, <strong>uygulama güncellemelerinin kontrolü</strong>, <strong>mağaza ödemeleri</strong> ve Android’de bir satın alma tamamlandığı anda gönderilen <strong>tek satırlık bir ödeme bildirimidir</strong> — hepsi 9. bölümde listelenmiştir. Reklam ve analiz aracı yoktur.</p>
 
@@ -9,6 +9,12 @@
 <h2>1. Topladığımız kişisel bilgiler</h2>
 
 <p><strong>Hiçbiri.</strong> Adınızı, iletişim bilgilerinizi, e-posta adresinizi, doğum tarihinizi, adresinizi, ödeme bilgilerinizi veya başka herhangi bir kişisel bilginizi toplamayız. Hesap özelliği bulunmadığından kayıt ve oturum açma işlemi de hiç yoktur.</p>
+
+<p><strong>Bize ne ulaşır ve neden</strong> — Bize yalnızca aşağıdaki iki şey ulaşır ve bunları belirtilen amacın dışında hiçbir şey için kullanmayız. Bir amaç değişirse önce bu politikayı güncelleriz.</p>
+<ul>
+<li><strong>Destek e-postası</strong> (yalnızca siz gönderdiğinizde) — yanıt adresiniz, yazdıklarınız ve konudaki uygulama sürümü · platform. Amaç: size yanıt vermek. Saklama: yanıt verdikten sonra silinir (11. bölüm).</li>
+<li><strong>Ödeme bildirimi</strong> (bir kez, Android’de bir satın alma tamamlandığı anda) — uygulama adı, platform, ürün adı ve kimliği, tutar ve mağaza sipariş numarası. Amaç: geliştiricinin bir satış yapıldığını görebilmesi. Saklama: ayrıca saklanmaz (tek satırlık sunucu kaydı 9. bölümdedir). Sizi tanımlayan hiçbir şey içermez.</li>
+</ul>
 
 <p>“Hakkımda” bölümüne girdiğiniz cinsiyet, yaş, boy ve kilo (2. bölüm) ile adım sayınız (5. bölüm) <strong>yalnızca cihazınızda saklanır ve bize hiçbir zaman gönderilmez.</strong> Android ödeme bildirimi (9. bölüm) bir kişiyi tanımlayan hiçbir şey içermez ve bildirim gösterildikten sonra saklanmaz.</p>
 
@@ -110,15 +116,15 @@
 <li><strong>Uygulama durum dosyası</strong> — uygulama açıldığında, sürümünüzün güncellenmesi gerekecek kadar eski olup olmadığını kontrol etmek için web sitemizdeki (Netlify’da barındırılan) küçük bir dosyayı okur. Bu istek <strong>yalnızca dosyayı indirir ve sizinle ilgili hiçbir değer taşımaz.</strong> Herhangi bir web sayfasını açarken olduğu gibi, barındırma sunucusunun kayıtları bağlanan IP adresini kaydedebilir. Bağlantı yoksa kontrol atlanır ve uygulama her zamanki gibi çalışır.</li>
 <li><strong>Uygulama güncelleme kontrolü</strong> — uygulama açıldığında Expo’nun sunucularına (EAS Update, ABD) yeni uygulama ekranı dosyaları olup olmadığını sorar ve varsa indirir (2. bölüm). Bu istek yalnızca doğru dosyaları seçmek için gerekenleri taşır — <strong>uygulama sürümü, platform (iOS · Android), güncelleme kanalı ve mevcut güncelleme kimliği</strong> — adınız, iletişim bilgileriniz, cihaz tanımlayıcıları, adım sayısı veya engellenen uygulamalar gibi değerleri taşımaz. Expo’nun sunucu kayıtları bağlanan IP adresini kaydedebilir. Bağlantı yoksa atlanır ve uygulama her zamanki gibi çalışır.</li>
 <li><strong>Mağaza ödemeleri</strong> — fiyatları göstermek, satın almak ve satın alımları geri yüklemek cihazınızda App Store · Google Play ile iletişim kurar. Bu işlemler Apple’ın ve Google’ın ödeme sistemlerince yürütülür; sunucumuz dahil değildir (10. bölüm). Android’de Google Play Billing kitaplığı ödemeleri işlerken Google’a tanılama bilgileri gönderebilir; bu, Google’ın politikalarına tabidir.</li>
-<li><strong>Ödeme bildirimi (yalnızca Android)</strong> — Android’de bir satın alma tamamlandığı anda uygulama, geliştiriciye “bir tane satıldı” demek için sunucumuza (<code>gwansang-server.onrender.com</code>, Render’da barındırılır) tek bir istek gönderir. Yalnızca <strong>uygulama adı, platform, ürün adı ve kimliği, tutar ve mağaza sipariş numarasını</strong> taşır — adınız, iletişim bilgileriniz, cihaz tanımlayıcıları, adım sayısı veya engellenen uygulamalar gibi hiçbir şey taşımaz. Sunucu bunu geliştiricinin mesajlaşma uygulamasına (Telegram) tek satır olarak iletir, aynı bildirim iki kez gönderilmesin diye sipariş numarasını yalnızca kısa bir süre kullanır ve <strong>saklamaz.</strong> İstek başarısız olursa satın alma etkilenmez. <strong>Bu istek iOS’ta asla gönderilmez.</strong></li>
+<li><strong>Ödeme bildirimi (yalnızca Android)</strong> — Android’de bir satın alma tamamlandığı anda uygulama, geliştiriciye “bir tane satıldı” demek için sunucumuza (<code>gwansang-server.onrender.com</code>, Render’da barındırılır) tek bir istek gönderir. Yalnızca <strong>uygulama adı, platform, ürün adı ve kimliği, tutar ve mağaza sipariş numarasını</strong> taşır — adınız, iletişim bilgileriniz, cihaz tanımlayıcıları, adım sayısı veya engellenen uygulamalar gibi hiçbir şey taşımaz. Sunucu bunu geliştiricinin mesajlaşma uygulamasına (Telegram) tek satır olarak iletir, aynı bildirim iki kez gönderilmesin diye sipariş numarasını yalnızca kısa bir süre kullanır ve <strong>saklamaz.</strong> Ancak isteğe ait tek satırlık bir sunucu kaydı (uygulama ve ürün, sipariş numarasının başı, uygulama türü (User-Agent) ve IP adresinin ilk iki bölümü) kalır ve barındırma sağlayıcısının (Render) kayıt saklama süresi dolduğunda silinir. İstek başarısız olursa satın alma etkilenmez. <strong>Bu istek iOS’ta asla gönderilmez.</strong></li>
 <li><strong>Kendi dokunduğunuz bağlantılar</strong> — “Gizlilik politikası” (bu sayfa, GitHub Pages), “Kullanım Koşulları” (Apple’ın standart koşullar sayfası), “Aboneliği yönet” (App Store · Google Play abonelik ekranı) ve güncelleme ekranındaki mağaza bağlantısı <strong>cihazınızın tarayıcısını veya mağaza uygulamasını</strong> açar. Oradan sonra o sitenin kendi politikası geçerlidir.</li>
 </ul>
 
 <h2>10. Ödemeler</h2>
 
-<p>Uygulama aşağıdakileri satar. Hepsi <strong>isteğe bağlıdır</strong>; hiçbir şey satın almadan da temel özellikleri (günde 3 saate kadar zamanlayıcı kilitleri, toplamda bir program veya adım kilidi ve Büyü sekmesi) kullanabilirsiniz.</p>
+<p>Uygulama aşağıdakileri satar. Hepsi <strong>isteğe bağlıdır</strong>; hiçbir şey satın almadan da temel özellikleri (günde 3 saate kadar zamanlayıcı kilitleri ve Büyü sekmesi) kullanabilirsiniz. Programlar ve adım kilitleri Pro özellikleridir.</p>
 <ul>
-<li><strong>OFFME Pro (aylık · yıllık abonelik)</strong> — sınırsız program ve adım kilidi oluşturun, günlük süre sınırı olmadan zamanlayıcı kullanın ve görevlerden iki kat Güneş kazanın. Dönem bitmeden en az 24 saat önce iptal edilmezse aynı fiyatla otomatik olarak yenilenir; App Store · Google Play abonelik ayarlarından iptal edebilirsiniz.</li>
+<li><strong>OFFME Pro (aylık · yıllık abonelik)</strong> — program ve adım kilitlerini kullanın, günlük süre sınırı olmadan zamanlayıcı kullanın ve görevlerden iki kat Güneş kazanın. Dönem bitmeden en az 24 saat önce iptal edilmezse aynı fiyatla otomatik olarak yenilenir; App Store · Google Play abonelik ayarlarından iptal edebilirsiniz.</li>
 <li><strong>OFFME Pro Ömür Boyu (tek seferlik satın alma)</strong> — aboneliğin aynı avantajları, süre sınırı olmadan. Otomatik olarak yenilenmez.</li>
 <li><strong>Güneş paketleri (tüketilebilir)</strong> — 50 · 250 · 500 · 1.000 Güneş. Güneş yalnızca uygulama içinde kullanılan bir para birimidir; Büyü sekmesinde onunla kıyafet alabilir ya da onu bir <strong>Hızlı Açma Kartı</strong> (kilitli uygulamaları 10 dakika açar) veya bir <strong>Hemen Bitirme Kartı</strong> (bir kilidi hemen bitirir) ile değiştirebilirsiniz. Nakde çevrilemez ve başka birine aktarılamaz. Satın alınan Güneş yalnızca cihazınızda kaydedilir, bu yüzden uygulamayı silerseniz kaybolur; bir ödeme iade edilirse o ödemeyle alınan Güneş geri alınır.</li>
 </ul>
@@ -158,11 +164,13 @@
 
 <h2>16. Haklarınız</h2>
 
-<p>Geçerli gizlilik yasaları kapsamında erişim, düzeltme, silme veya işlemenin durdurulmasını talep etme hakkınız vardır. Ancak sizinle ilgili hiçbir bilgi tutmadığımız için talep edilecek bir şey yoktur. Cihazınızdaki değerleri 12. bölümde açıklandığı gibi istediğiniz zaman silebilirsiniz. Sorularınız için contact@nemofactory.co.kr adresine yazın.</p>
+<p>Geçerli gizlilik yasaları kapsamında bilgilerinize erişim, düzeltme, silme, işlemenin durdurulması veya bilgilerinizin aktarılması (taşınabilirlik) talebinde bulunma ve onayınızı geri çekme hakkınız vardır. 14 yaşından küçük bir çocuk için bu hakları yasal vasisi kullanabilir. contact@nemofactory.co.kr adresine e-posta gönderin (veya yazılı olarak bildirin); talebi aldığımız günden itibaren 10 gün içinde sonucu size bildiririz. Başkası adına hareket ediyorsanız lütfen yetkili olduğunuzu gösteren bir belge ekleyin.</p>
+
+<p>Bununla birlikte, sizinle ilgili tuttuğumuz tek bilgi, yanıtlanana kadar bir destek e-postasıdır; bunun dışında erişilecek, silinecek veya aktarılacak bir şey yoktur. Cihazınızdaki değerleri 12. bölümde açıklandığı gibi istediğiniz zaman silebilirsiniz.</p>
 
 <h2>17. Güvenlik</h2>
 
-<p>Bilgilerinizi alan bir sunucu çalıştırmadığımız için bir sunucudan sızabilecek bilgi de yoktur. Cihazdaki değerler uygulamanın <strong>özel depolama alanında</strong> ve yalnızca bu uygulamanın kullandığı, diğer uygulamaların okuyamadığı ortak bir kapsayıcıda tutulur. Uygulama, kullanımınızı, adım sayınızı veya vücut bilgilerinizi cihaz dışına gönderen bir kod içermez.</p>
+<p>Bilgilerinizi alan bir sunucu çalıştırmadığımız için bir sunucudan sızabilecek bilgi de yoktur. Cihazdaki değerler uygulamanın <strong>özel depolama alanında</strong> ve yalnızca bu uygulamanın kullandığı, diğer uygulamaların okuyamadığı ortak bir kapsayıcıda tutulur. Uygulama, kullanımınızı, adım sayınızı veya vücut bilgilerinizi cihaz dışına gönderen bir kod içermez. Uygulamanın yaptığı her istek (9. bölüm) şifreli bir bağlantı (HTTPS) üzerinden gider. Destek e-postalarını yalnızca geliştirici okur. Bilgilerinizi tutan bir sunucumuz veya sunucu odamız yoktur; bu nedenle ayrıca fiziksel koruma gerektiren bir şey yoktur.</p>
 
 <h2>18. Bu politikadaki değişiklikler</h2>
 
@@ -171,9 +179,8 @@
 <h2>19. Gizlilik sorumlusu ve iletişim</h2>
 
 <ul>
-<li>Geliştirici: Nemo Factory (네모팩토리)</li>
-<li>Gizlilik sorumlusu: uygulamanın geliştiricisi</li>
-<li>İletişim: contact@nemofactory.co.kr</li>
+<li>Nemo Factory</li>
+<li>contact@nemofactory.co.kr</li>
 </ul>
 
 <h2>20. Başvuru yolları</h2>
@@ -184,6 +191,25 @@
 <li>Kişisel Bilgi Uyuşmazlık Arabuluculuk Komitesi — kopico.go.kr / 1833-6972</li>
 <li>Yüksek Başsavcılık Siber Soruşturma Dairesi — spo.go.kr / 1301</li>
 <li>Kore Ulusal Polis Teşkilatı Siber Suçlar Bürosu — ecrm.police.go.kr / 182</li>
+</ul>
+
+<h2>21. Bilgilerin nasıl imha edildiği</h2>
+
+<p>Bir destek e-postası yanıtlandıktan sonra onu posta kutusundan siler ve çöp kutusunu boşaltırız; böylece geri getirilemez. Ödeme bildirimleri ayrıca saklanmaz; tek satırlık sunucu kaydı (9. bölüm) barındırma sağlayıcısının kayıt saklama süresi dolduğunda silinir. Herhangi bir yasa gereği ayrı tuttuğumuz bir bilgi yoktur. Cihazınızda kalan değerler 12. bölümde açıklandığı gibi kaldırılır.</p>
+
+<h2>22. Otomatik toplama araçları (çerezler · reklam kimlikleri)</h2>
+
+<p>Uygulama, çerez veya reklam kimliği gibi hiçbir otomatik toplama aracı kurmaz ve çalıştırmaz; hedefli reklamlar için davranış bilgisi de toplamaz (7. ve 8. bölüm). Bu nedenle vazgeçmeniz gereken bir şey yoktur. Uygulamadaki bir bağlantıdan açtığınız web sayfası cihazınızın tarayıcısında çalışır ve o sitenin politikasına göre çerez kullanabilir; bunları tarayıcı ayarlarından silebilir veya engelleyebilirsiniz.</p>
+
+<h2>23. Otomatik kararlar</h2>
+
+<p>Kişisel bilgilerinizi değerlendirip haklarınızı veya yükümlülüklerinizi etkileyen otomatik kararlar vermeyiz (Kore Kişisel Bilgilerin Korunması Kanunu’nun 37-2. maddesi) ve uygulama yapay zekâ (YZ) kullanmaz. Bir kilidin açılıp açılmayacağı (adım hedefi veya saat), sizin belirlediğiniz koşulların cihazınızda kontrol edilmesinden ibarettir.</p>
+
+<h2>24. Revizyon geçmişi</h2>
+
+<ul>
+<li>17 Aralık 2026 — Bize ne ulaştığı ve nedeni (1. bölüm); haklarınızı nasıl ve ne kadar sürede kullanacağınız, yasal vasiler ve taşınabilirlik (16. bölüm); şifreli bağlantılar (17. bölüm); taleplerin nereye gönderileceği (19. bölüm) eklendi; 21–24. bölümler (imha, otomatik toplama araçları, otomatik kararlar, revizyon geçmişi) yeni eklendi. 10. bölümdeki ücretsiz özellikler mevcut uygulamayla uyumlu hale getirildi (programlar ve adım kilitleri Pro).</li>
+<li>14 Ekim 2026 — Önceki sürüm yürürlüğe girdi.</li>
 </ul>
 
 <h2 data-gdpr="eea">AEA, Birleşik Krallık ve İsviçre’deki kullanıcılar için</h2>

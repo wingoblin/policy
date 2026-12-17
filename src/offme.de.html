@@ -1,6 +1,6 @@
 <h1>OFFME — Datenschutzerklärung</h1>
 
-<p><strong>Gültig ab:</strong> 14. Oktober 2026<br /><strong>Kontakt:</strong> contact@nemofactory.co.kr</p>
+<p><strong>Gültig ab:</strong> 17. Dezember 2026 · Vorherige Fassung gültig ab: 14. Oktober 2026<br /><strong>Kontakt:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>In einem Satz.</strong> OFFME hat <strong>keine Konten, keine Anmeldung und keinen Server, der deine Daten speichert.</strong> Da die App die von dir gewählten Apps sperrt, liest sie auf deinem Gerät, <strong>welche Apps gesperrt werden sollen, welche App gerade geöffnet ist und wie viele Schritte du heute gegangen bist</strong>. Diese Werte werden <strong>nur auf deinem Gerät verwendet und verlassen es nie</strong> (Abschnitte 3, 4 und 5). Die einzigen Internetanfragen der App sind <strong>das Prüfen einer App-Statusdatei</strong>, <strong>die Prüfung auf App-Updates</strong>, <strong>Zahlungen im Store</strong> und unter Android <strong>eine einzeilige Zahlungsmeldung</strong> in dem Moment, in dem ein Kauf abgeschlossen wird — alle in Abschnitt 9 aufgeführt. Es gibt keine Werbung und keine Analysetools.</p>
 
@@ -9,6 +9,12 @@
 <h2>1. Personenbezogene Daten, die wir erheben</h2>
 
 <p><strong>Keine.</strong> Wir erheben weder deinen Namen noch Kontaktdaten, E-Mail-Adresse, Geburtsdatum, Anschrift, Zahlungsdaten oder sonstige personenbezogene Daten. Es gibt keine Kontofunktion, daher gibt es überhaupt keine Registrierung oder Anmeldung.</p>
+
+<p><strong>Was bei uns ankommt und warum</strong> — Nur die zwei folgenden Dinge erreichen uns überhaupt, und wir verwenden sie für nichts außerhalb des genannten Zwecks. Ändert sich ein Zweck, passen wir zuerst diese Erklärung an.</p>
+<ul>
+<li><strong>Support-E-Mail</strong> (nur, wenn du selbst eine sendest) — deine Antwortadresse, dein Text und die App-Version · Plattform im Betreff. Zweck: dir zu antworten. Aufbewahrung: wird gelöscht, sobald wir geantwortet haben (Abschnitt 11).</li>
+<li><strong>Zahlungsmeldung</strong> (einmalig, in dem Moment, in dem ein Kauf auf Android abgeschlossen wird) — App-Name, Plattform, Produktname und ID, Betrag und Bestellnummer des Stores. Zweck: dem Entwickler zu zeigen, dass ein Verkauf stattgefunden hat. Aufbewahrung: wird nicht gesondert gespeichert (die einzeilige Server-Protokollzeile steht in Abschnitt 9). Sie enthält nichts, womit du identifiziert werden könntest.</li>
+</ul>
 
 <p>Geschlecht, Alter, Größe und Gewicht, die du unter „Über mich“ eingibst (Abschnitt 2), sowie deine Schrittzahl (Abschnitt 5) werden <strong>nur auf deinem Gerät gespeichert und niemals an uns gesendet.</strong> Die Android-Zahlungsmeldung (Abschnitt 9) enthält nichts, womit sich eine Person identifizieren lässt, und wird nach dem Anzeigen der Meldung nicht aufbewahrt.</p>
 
@@ -110,15 +116,15 @@
 <li><strong>App-Statusdatei</strong> — beim Start liest die App eine kleine Datei auf unserer Website (gehostet bei Netlify), um zu prüfen, ob deine Version zu alt ist und aktualisiert werden muss. Diese Anfrage <strong>lädt nur die Datei herunter und enthält keine Werte über dich.</strong> Wie beim Öffnen jeder Webseite können die Protokolle des Hosting-Servers die IP-Adresse der Verbindung erfassen. Besteht keine Verbindung, wird die Prüfung übersprungen und die App funktioniert wie gewohnt.</li>
 <li><strong>Prüfung auf App-Updates</strong> — beim Start fragt die App bei den Servern von Expo (EAS Update, USA) nach, ob es neue Dateien für die Oberfläche der App gibt, und lädt sie gegebenenfalls herunter (Abschnitt 2). Diese Anfrage enthält nur die Werte, die zur Auswahl der passenden Dateien nötig sind, wie <strong>App-Version, Plattform (iOS · Android), Update-Kanal und die aktuell verwendete Update-Nummer</strong> — nichts wie deinen Namen, Kontaktdaten, Gerätekennungen, Schrittzahl oder gesperrte Apps. Die Protokolle der Expo-Server können die IP-Adresse der Verbindung erfassen. Besteht keine Verbindung, wird die Prüfung übersprungen und die App funktioniert wie gewohnt.</li>
 <li><strong>Zahlungen im Store</strong> — das Anzeigen von Preisen, Käufe und das Wiederherstellen von Käufen kommunizieren auf deinem Gerät mit dem App Store · Google Play. Das wird von den Zahlungssystemen von Apple und Google abgewickelt; unser Server ist nicht beteiligt (Abschnitt 10). Unter Android kann die Google Play Billing Library bei der Abwicklung von Zahlungen Diagnosedaten an Google senden; dafür gelten die Richtlinien von Google.</li>
-<li><strong>Zahlungsmeldung (nur Android)</strong> — in dem Moment, in dem unter Android ein Kauf abgeschlossen wird, sendet die App eine Anfrage an unseren Server (<code>gwansang-server.onrender.com</code>, gehostet bei Render), um dem Entwickler mitzuteilen, dass „eins verkauft wurde“. Sie enthält nur <strong>den App-Namen, die Plattform, Produktname und -ID, den Betrag und die Bestellnummer des Stores</strong> — nichts wie deinen Namen, Kontaktdaten, Gerätekennungen, Schrittzahl oder gesperrte Apps. Der Server leitet sie als eine Zeile an den Messenger des Entwicklers (Telegram) weiter, nutzt die Bestellnummer nur kurz, damit dieselbe Meldung nicht doppelt gesendet wird, und <strong>speichert sie nicht.</strong> Schlägt die Anfrage fehl, ist der Kauf nicht betroffen. <strong>Unter iOS wird diese Anfrage niemals gesendet.</strong></li>
+<li><strong>Zahlungsmeldung (nur Android)</strong> — in dem Moment, in dem unter Android ein Kauf abgeschlossen wird, sendet die App eine Anfrage an unseren Server (<code>gwansang-server.onrender.com</code>, gehostet bei Render), um dem Entwickler mitzuteilen, dass „eins verkauft wurde“. Sie enthält nur <strong>den App-Namen, die Plattform, Produktname und -ID, den Betrag und die Bestellnummer des Stores</strong> — nichts wie deinen Namen, Kontaktdaten, Gerätekennungen, Schrittzahl oder gesperrte Apps. Der Server leitet sie als eine Zeile an den Messenger des Entwicklers (Telegram) weiter, nutzt die Bestellnummer nur kurz, damit dieselbe Meldung nicht doppelt gesendet wird, und <strong>speichert sie nicht.</strong> Eine einzeilige Server-Protokollzeile zur Anfrage (App und Produkt, der Anfang der Bestellnummer, App-Typ (User-Agent) und die ersten beiden Teile der IP-Adresse) bleibt allerdings erhalten und wird gelöscht, sobald die Aufbewahrungsfrist der Protokolle beim Hosting-Anbieter (Render) endet. Schlägt die Anfrage fehl, ist der Kauf nicht betroffen. <strong>Unter iOS wird diese Anfrage niemals gesendet.</strong></li>
 <li><strong>Links, die du selbst antippst</strong> — „Datenschutzerklärung“ (diese Seite, GitHub Pages), „Nutzungsbedingungen“ (Apples Standard-Nutzungsbedingungen), „Abo verwalten“ (der Abo-Bildschirm von App Store · Google Play) und der Store-Link auf dem Update-Bildschirm öffnen <strong>den Browser oder die Store-App deines Geräts.</strong> Ab dort gilt die eigene Richtlinie der jeweiligen Website.</li>
 </ul>
 
 <h2>10. Zahlungen</h2>
 
-<p>Die App verkauft Folgendes. Alles ist <strong>optional</strong>; auch ohne Kauf kannst du die Grundfunktionen nutzen (Timer-Sperren bis zu 3 Stunden pro Tag, insgesamt eine Routine oder Schrittsperre und den Tab Wachsen).</p>
+<p>Die App verkauft Folgendes. Alles ist <strong>optional</strong>; auch ohne Kauf kannst du die Grundfunktionen nutzen (Timer-Sperren bis zu 3 Stunden pro Tag und den Tab Wachsen). Routinen und Schrittsperren sind Pro-Funktionen.</p>
 <ul>
-<li><strong>OFFME Pro (Monats- · Jahresabo)</strong> — erstelle unbegrenzt viele Routinen und Schrittsperren, nutze Timer ohne tägliches Zeitlimit und erhalte doppelt so viel Sonne aus Aufgaben. Das Abo verlängert sich automatisch zum gleichen Preis, sofern es nicht mindestens 24 Stunden vor Ende des Zeitraums gekündigt wird; kündige in den Abo-Einstellungen von App Store · Google Play.</li>
+<li><strong>OFFME Pro (Monats- · Jahresabo)</strong> — nutze Routinen und Schrittsperren, verwende Timer ohne tägliches Zeitlimit und erhalte doppelt so viel Sonne aus Aufgaben. Das Abo verlängert sich automatisch zum gleichen Preis, sofern es nicht mindestens 24 Stunden vor Ende des Zeitraums gekündigt wird; kündige in den Abo-Einstellungen von App Store · Google Play.</li>
 <li><strong>OFFME Pro Lebenslang (Einmalzahlung)</strong> — dieselben Vorteile wie das Abo, ohne zeitliche Begrenzung. Verlängert sich nicht automatisch.</li>
 <li><strong>Sonnenpakete (Verbrauchsartikel)</strong> — 50 · 250 · 500 · 1.000 Sonne. Sonne ist eine Währung, die nur in der App gilt; im Tab Wachsen kaufst du damit Kleidung oder tauschst sie gegen einen <strong>Kurz-Entsperrpass</strong> (öffnet gesperrte Apps für 10 Minuten) oder einen <strong>Sofort-Beenden-Pass</strong> (beendet eine Sperre sofort). Sie kann nicht in Geld umgetauscht oder an andere übertragen werden. Gekaufte Sonne wird nur auf dem Gerät gespeichert und geht daher verloren, wenn du die App löschst; wird eine Zahlung erstattet, wird die mit ihr erhaltene Sonne wieder abgezogen.</li>
 </ul>
@@ -158,11 +164,13 @@
 
 <h2>16. Deine Rechte</h2>
 
-<p>Nach den geltenden Datenschutzgesetzen hast du das Recht auf Auskunft, Berichtigung, Löschung oder Einschränkung der Verarbeitung. Da wir jedoch keine Informationen über dich besitzen, gibt es nichts, worauf sich ein Antrag beziehen könnte. Die Werte auf deinem Gerät kannst du jederzeit wie in Abschnitt 12 beschrieben löschen. Bei Fragen wende dich an contact@nemofactory.co.kr.</p>
+<p>Nach den geltenden Datenschutzgesetzen hast du das Recht, Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung oder Übertragung (Datenübertragbarkeit) deiner Daten zu verlangen und eine Einwilligung zu widerrufen. Für Kinder unter 14 Jahren kann ein gesetzlicher Vertreter diese Rechte ausüben. Schreibe eine E-Mail (oder einen Brief) an contact@nemofactory.co.kr; wir teilen dir das Ergebnis innerhalb von 10 Tagen nach Eingang der Anfrage mit. Handelst du für eine andere Person, füge bitte einen Nachweis deiner Vertretungsbefugnis bei.</p>
+
+<p>Allerdings speichern wir über dich nur eine Support-E-Mail, bis sie beantwortet ist; darüber hinaus gibt es nichts, was sich einsehen, löschen oder übertragen ließe. Die Werte auf deinem Gerät kannst du jederzeit wie in Abschnitt 12 beschrieben löschen.</p>
 
 <h2>17. Sicherheit</h2>
 
-<p>Wir betreiben keinen Server, der deine Daten empfängt, daher kann von einem Server auch nichts abfließen. Die Werte auf dem Gerät liegen im <strong>privaten Speicher</strong> der App und in einem gemeinsamen Container, den nur diese App nutzt und den andere Apps nicht lesen können. Die App enthält keinen Code, der deine Nutzung, deine Schrittzahl oder deine Körperdaten vom Gerät sendet.</p>
+<p>Wir betreiben keinen Server, der deine Daten empfängt, daher kann von einem Server auch nichts abfließen. Die Werte auf dem Gerät liegen im <strong>privaten Speicher</strong> der App und in einem gemeinsamen Container, den nur diese App nutzt und den andere Apps nicht lesen können. Die App enthält keinen Code, der deine Nutzung, deine Schrittzahl oder deine Körperdaten vom Gerät sendet. Jede Anfrage, die die App stellt (Abschnitt 9), läuft über eine verschlüsselte Verbindung (HTTPS). Support-E-Mails liest nur der Entwickler. Wir haben keinen Server und keinen Serverraum, in dem deine Daten liegen, daher gibt es nichts, was gesonderte physische Schutzmaßnahmen erfordert.</p>
 
 <h2>18. Änderungen dieser Erklärung</h2>
 
@@ -171,9 +179,8 @@
 <h2>19. Datenschutzverantwortlicher und Kontakt</h2>
 
 <ul>
-<li>Entwickler: Nemo Factory (네모팩토리)</li>
-<li>Datenschutzverantwortlicher: der Entwickler der App selbst</li>
-<li>Kontakt: contact@nemofactory.co.kr</li>
+<li>Nemo Factory</li>
+<li>contact@nemofactory.co.kr</li>
 </ul>
 
 <h2>20. Rechtsbehelfe</h2>
@@ -184,6 +191,25 @@
 <li>Schlichtungsausschuss für Streitigkeiten über personenbezogene Daten — kopico.go.kr / 1833-6972</li>
 <li>Abteilung für Cyberermittlungen der Obersten Staatsanwaltschaft — spo.go.kr / 1301</li>
 <li>Cyber-Büro der Nationalen Polizeibehörde Koreas — ecrm.police.go.kr / 182</li>
+</ul>
+
+<h2>21. Wie Daten vernichtet werden</h2>
+
+<p>Sobald eine Support-E-Mail beantwortet ist, löschen wir sie aus dem Postfach und leeren den Papierkorb, sodass sie sich nicht wiederherstellen lässt. Zahlungsmeldungen werden nicht gesondert gespeichert; die einzeilige Server-Protokollzeile (Abschnitt 9) wird gelöscht, sobald die Aufbewahrungsfrist der Protokolle beim Hosting-Anbieter endet. Wir bewahren keine Daten auf, die aufgrund eines Gesetzes gesondert aufgehoben werden müssten. Auf deinem Gerät verbleibende Werte werden wie in Abschnitt 12 beschrieben entfernt.</p>
+
+<h2>22. Automatische Erhebungsinstrumente (Cookies · Werbe-IDs)</h2>
+
+<p>Die App installiert und betreibt keine automatischen Erhebungsinstrumente wie Cookies oder Werbe-IDs und erhebt keine Verhaltensdaten für zielgerichtete Werbung (Abschnitte 7 und 8); es gibt also nichts, wovon du dich abmelden müsstest. Eine Webseite, die du über einen Link in der App öffnest, läuft im Browser deines Geräts und kann nach den Regeln dieser Seite Cookies verwenden; du kannst sie in den Browsereinstellungen löschen oder blockieren.</p>
+
+<h2>23. Automatisierte Entscheidungen</h2>
+
+<p>Wir treffen keine automatisierten Entscheidungen, die deine personenbezogenen Daten bewerten und deine Rechte oder Pflichten berühren (Artikel 37-2 des koreanischen Gesetzes zum Schutz personenbezogener Daten), und die App nutzt keine künstliche Intelligenz (KI). Ob eine Sperre aufgeht (Schrittziel oder Uhrzeit), ist eine Prüfung der von dir selbst festgelegten Bedingungen auf deinem Gerät.</p>
+
+<h2>24. Änderungsverlauf</h2>
+
+<ul>
+<li>17. Dezember 2026 — Ergänzt: was bei uns ankommt und warum (Abschnitt 1); wie und wie schnell du deine Rechte ausübst, gesetzliche Vertreter und Datenübertragbarkeit (Abschnitt 16); verschlüsselte Verbindungen (Abschnitt 17); Anlaufstelle für Anfragen (Abschnitt 19); sowie die neuen Abschnitte 21–24 (Vernichtung, automatische Erhebungsinstrumente, automatisierte Entscheidungen, Änderungsverlauf). Die kostenlosen Funktionen in Abschnitt 10 wurden an die aktuelle App angepasst (Routinen und Schrittsperren sind Pro).</li>
+<li>14. Oktober 2026 — Die vorherige Fassung trat in Kraft.</li>
 </ul>
 
 <h2 data-gdpr="eea">Für Nutzer im EWR, im Vereinigten Königreich und in der Schweiz</h2>

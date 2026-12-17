@@ -1,6 +1,6 @@
 <h1>OFFME — Política de privacidad</h1>
 
-<p><strong>Vigente desde:</strong> 14 de octubre de 2026<br /><strong>Contacto:</strong> contact@nemofactory.co.kr</p>
+<p><strong>Vigente desde:</strong> 17 de diciembre de 2026 · Versión anterior vigente desde: 14 de octubre de 2026<br /><strong>Contacto:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>En una línea.</strong> OFFME <strong>no tiene cuentas, no tiene inicio de sesión y no tiene ningún servidor que almacene tu información.</strong> Como es una app que bloquea las apps que eliges, lee en tu dispositivo <strong>qué apps bloquear, qué app está abierta en este momento y cuántos pasos caminaste hoy</strong>. Esos valores <strong>se usan solo en tu dispositivo y nunca salen de él</strong> (secciones 3, 4 y 5). Las únicas solicitudes que la app hace por internet son <strong>consultar un archivo de estado de la app</strong>, <strong>buscar actualizaciones de la app</strong>, <strong>los pagos en la tienda</strong> y, en Android, <strong>un aviso de pago de una línea</strong> en el momento en que se completa una compra; todas se enumeran en la sección 9. No hay anuncios ni herramientas de análisis.</p>
 
@@ -9,6 +9,12 @@
 <h2>1. Información personal que recopilamos</h2>
 
 <p><strong>Ninguna.</strong> No recopilamos tu nombre, datos de contacto, correo electrónico, fecha de nacimiento, dirección, información de pago ni ninguna otra información personal. No hay función de cuentas, así que no existe ningún registro ni inicio de sesión.</p>
+
+<p><strong>Qué nos llega y para qué</strong> — Solo nos llegan los dos elementos siguientes, y no los usamos para nada fuera de la finalidad indicada. Si una finalidad cambia, actualizaremos primero esta política.</p>
+<ul>
+<li><strong>Correo de soporte</strong> (solo cuando lo envías tú) — tu dirección de respuesta, lo que escribiste y la versión de la app · plataforma en el asunto. Finalidad: responderte. Conservación: se elimina cuando te hemos respondido (sección 11).</li>
+<li><strong>Aviso de pago</strong> (una vez, en el momento en que se completa una compra en Android) — nombre de la app, plataforma, nombre e ID del producto, importe y número de pedido de la tienda. Finalidad: que el desarrollador sepa que se ha producido una venta. Conservación: no se almacena por separado (el registro de servidor de una línea figura en la sección 9). No contiene nada que te identifique.</li>
+</ul>
 
 <p>El sexo, la edad, la estatura y el peso que introduces en “Mis datos” (sección 2) y tu recuento de pasos (sección 5) <strong>se guardan solo en tu dispositivo y nunca se nos envían.</strong> El aviso de pago de Android (sección 9) no contiene nada que identifique a una persona y no se conserva después de mostrarse.</p>
 
@@ -110,15 +116,15 @@
 <li><strong>Archivo de estado de la app</strong> — al iniciarse, la app lee un pequeño archivo de nuestro sitio web (alojado en Netlify) para comprobar si tu versión es demasiado antigua y debe actualizarse. Esta solicitud <strong>solo descarga el archivo y no contiene ningún valor sobre ti.</strong> Como al abrir cualquier página web, los registros del servidor de alojamiento pueden anotar la dirección IP de conexión. Si no hay conexión, se omite la comprobación y la app funciona con normalidad.</li>
 <li><strong>Búsqueda de actualizaciones de la app</strong> — al iniciarse, la app pregunta a los servidores de Expo (EAS Update, EE. UU.) si hay nuevos archivos de pantallas de la app y, si los hay, los descarga (sección 2). Esta solicitud solo contiene los valores necesarios para elegir los archivos correctos, como <strong>la versión de la app, la plataforma (iOS · Android), el canal de actualización y el número de la actualización en uso</strong>, y no contiene valores como tu nombre, datos de contacto, identificadores del dispositivo, pasos o apps bloqueadas. La IP de conexión puede quedar en los registros del servidor de Expo. Si no hay conexión, se omite y la app funciona con normalidad.</li>
 <li><strong>Pagos en la tienda</strong> — mostrar precios, comprar algo y restaurar compras se comunican con App Store · Google Play en tu dispositivo. Esto lo gestionan los sistemas de pago de Apple y Google; nuestro servidor no interviene (sección 10). En Android, la biblioteca de facturación de Google Play puede enviar información de diagnóstico a Google mientras procesa los pagos; esto se rige por las políticas de Google.</li>
-<li><strong>Aviso de pago (solo Android)</strong> — en el momento en que se completa una compra en Android, la app envía una solicitud a nuestro servidor (<code>gwansang-server.onrender.com</code>, alojado en Render) para avisar al desarrollador de que “se vendió una”. Solo contiene <strong>el nombre de la app, la plataforma, el nombre y el ID del producto, el importe y el número de pedido de la tienda</strong>; nada como tu nombre, datos de contacto, identificadores del dispositivo, recuento de pasos o apps bloqueadas. El servidor lo reenvía como una línea a la mensajería del desarrollador (Telegram), usa el número de pedido solo brevemente para que el mismo aviso no se envíe dos veces y <strong>no lo almacena.</strong> Si la solicitud falla, la compra no se ve afectada. <strong>Esta solicitud nunca se envía en iOS.</strong></li>
+<li><strong>Aviso de pago (solo Android)</strong> — en el momento en que se completa una compra en Android, la app envía una solicitud a nuestro servidor (<code>gwansang-server.onrender.com</code>, alojado en Render) para avisar al desarrollador de que “se vendió una”. Solo contiene <strong>el nombre de la app, la plataforma, el nombre y el ID del producto, el importe y el número de pedido de la tienda</strong>; nada como tu nombre, datos de contacto, identificadores del dispositivo, recuento de pasos o apps bloqueadas. El servidor lo reenvía como una línea a la mensajería del desarrollador (Telegram), usa el número de pedido solo brevemente para que el mismo aviso no se envíe dos veces y <strong>no lo almacena.</strong> Sí permanece en el servidor un registro de una línea de la solicitud (app y producto, el inicio del número de pedido, el tipo de app (User-Agent) y las dos primeras partes de la dirección IP), que se elimina cuando termina el plazo de conservación de registros del proveedor de alojamiento (Render). Si la solicitud falla, la compra no se ve afectada. <strong>Esta solicitud nunca se envía en iOS.</strong></li>
 <li><strong>Enlaces que tocas tú</strong> — “Política de privacidad” (esta página, GitHub Pages), “Términos de uso” (la página de términos estándar de Apple), “Gestionar suscripción” (la pantalla de suscripciones de App Store · Google Play) y el enlace a la tienda de la pantalla de actualización abren <strong>el navegador o la app de la tienda de tu dispositivo.</strong> A partir de ahí se aplica la política propia de ese sitio.</li>
 </ul>
 
 <h2>10. Pagos</h2>
 
-<p>La app vende lo siguiente. Todo es <strong>opcional</strong>; sin comprar nada puedes seguir usando lo básico (bloqueos con temporizador de hasta 3 horas al día, un horario o bloqueo por pasos en total y la pestaña Crecer).</p>
+<p>La app vende lo siguiente. Todo es <strong>opcional</strong>; sin comprar nada puedes seguir usando lo básico (bloqueos con temporizador de hasta 3 horas al día y la pestaña Crecer). Los horarios y los bloqueos por pasos son funciones Pro.</p>
 <ul>
-<li><strong>OFFME Pro (suscripción mensual · anual)</strong> — crea horarios y bloqueos por pasos sin límite, usa temporizadores sin límite de tiempo diario y recibe el doble de sol en las misiones. Se renueva automáticamente al mismo precio salvo que se cancele al menos 24 horas antes de que termine el periodo; cancela en los ajustes de suscripciones de App Store · Google Play.</li>
+<li><strong>OFFME Pro (suscripción mensual · anual)</strong> — usa horarios y bloqueos por pasos, usa temporizadores sin límite de tiempo diario y recibe el doble de sol en las misiones. Se renueva automáticamente al mismo precio salvo que se cancele al menos 24 horas antes de que termine el periodo; cancela en los ajustes de suscripciones de App Store · Google Play.</li>
 <li><strong>OFFME Pro De por vida (pago único)</strong> — las mismas ventajas que la suscripción, sin límite de tiempo. No se renueva automáticamente.</li>
 <li><strong>Paquetes de sol (consumible)</strong> — 50 · 250 · 500 · 1.000 de sol. El sol es una moneda que solo se usa dentro de la app; en la pestaña Crecer puedes comprar ropa con él o canjearlo por un <strong>Pase de apertura breve</strong> (abre las apps bloqueadas durante 10 minutos) o un <strong>Pase de fin forzado</strong> (termina un bloqueo al instante). No se puede cambiar por dinero ni transferir a otras personas. El sol comprado solo se registra en tu dispositivo, así que desaparece si eliminas la app, y si se reembolsa un pago, se retira el sol recibido con ese pago.</li>
 </ul>
@@ -158,11 +164,13 @@
 
 <h2>16. Tus derechos</h2>
 
-<p>Conforme a las leyes de privacidad aplicables, tienes derecho a solicitar el acceso, la rectificación, la eliminación o la suspensión del tratamiento. Sin embargo, no tenemos ninguna información sobre ti, así que no hay nada que solicitar. Puedes eliminar los valores de tu dispositivo en cualquier momento como se describe en la sección 12. Si tienes preguntas, escribe a contact@nemofactory.co.kr.</p>
+<p>Conforme a las leyes de privacidad aplicables, tienes derecho a solicitar el acceso, la rectificación, la eliminación, la suspensión del tratamiento o la transmisión (portabilidad) de tu información, y a retirar tu consentimiento. En el caso de menores de 14 años, un tutor legal puede ejercer estos derechos. Escribe a contact@nemofactory.co.kr por correo electrónico (o por escrito) y te comunicaremos el resultado en un plazo de 10 días desde la recepción de la solicitud; si actúas en nombre de otra persona, incluye algo que acredite que estás autorizado.</p>
+
+<p>Dicho esto, lo único que conservamos sobre ti es un correo de soporte hasta que se responde, así que, aparte de eso, no hay nada que consultar, eliminar ni transmitir. Puedes eliminar los valores de tu dispositivo en cualquier momento como se describe en la sección 12.</p>
 
 <h2>17. Seguridad</h2>
 
-<p>No tenemos ningún servidor que reciba tu información, así que no hay nada que pueda filtrarse desde un servidor. Los valores del dispositivo se guardan en el <strong>almacenamiento privado</strong> de la app y en un contenedor compartido que solo usa esta app, que otras apps no pueden leer. La app no contiene ningún código que envíe fuera del dispositivo tu uso, tu recuento de pasos ni tu información corporal.</p>
+<p>No tenemos ningún servidor que reciba tu información, así que no hay nada que pueda filtrarse desde un servidor. Los valores del dispositivo se guardan en el <strong>almacenamiento privado</strong> de la app y en un contenedor compartido que solo usa esta app, que otras apps no pueden leer. La app no contiene ningún código que envíe fuera del dispositivo tu uso, tu recuento de pasos ni tu información corporal. Todas las solicitudes que realiza la app (sección 9) se envían mediante una conexión cifrada (HTTPS). Los correos de soporte solo los lee el desarrollador. No tenemos ningún servidor ni sala de servidores que almacene tu información, así que no hay nada que requiera medidas físicas de protección específicas.</p>
 
 <h2>18. Cambios en esta política</h2>
 
@@ -171,9 +179,8 @@
 <h2>19. Responsable de privacidad y contacto</h2>
 
 <ul>
-<li>Desarrollador: Nemo Factory (네모팩토리)</li>
-<li>Responsable de privacidad: el propio desarrollador de la app</li>
-<li>Contacto: contact@nemofactory.co.kr</li>
+<li>Nemo Factory</li>
+<li>contact@nemofactory.co.kr</li>
 </ul>
 
 <h2>20. Vías de reclamación</h2>
@@ -184,6 +191,25 @@
 <li>Comité de Mediación de Conflictos sobre Datos Personales — kopico.go.kr / 1833-6972</li>
 <li>División de Investigación Cibernética de la Fiscalía Suprema — spo.go.kr / 1301</li>
 <li>Oficina de Ciberdelitos de la Agencia Nacional de Policía de Corea — ecrm.police.go.kr / 182</li>
+</ul>
+
+<h2>21. Cómo se destruye la información</h2>
+
+<p>Cuando respondemos un correo de soporte, lo eliminamos del buzón y vaciamos la papelera para que no pueda recuperarse. Los avisos de pago no se almacenan por separado; el registro de servidor de una línea (sección 9) se elimina cuando termina el plazo de conservación de registros del proveedor de alojamiento. No conservamos aparte ninguna información por obligación legal. Los valores que quedan en tu dispositivo se eliminan como se describe en la sección 12.</p>
+
+<h2>22. Herramientas de recopilación automática (cookies · identificadores publicitarios)</h2>
+
+<p>La app no instala ni ejecuta herramientas de recopilación automática como cookies o identificadores publicitarios, y no recopila información de comportamiento para publicidad personalizada (secciones 7 y 8), por lo que no hay nada de lo que puedas excluirte. Una página web que abres desde un enlace de la app se ejecuta en el navegador de tu dispositivo y puede usar cookies según la política de ese sitio; puedes borrarlas o bloquearlas en los ajustes del navegador.</p>
+
+<h2>23. Decisiones automatizadas</h2>
+
+<p>No tomamos decisiones automatizadas que evalúen tu información personal y afecten a tus derechos u obligaciones (artículo 37-2 de la Ley de Protección de la Información Personal de Corea), y la app no usa inteligencia artificial (IA). Que un bloqueo se abra (objetivo de pasos u hora) es una comprobación, en tu dispositivo, de condiciones que tú mismo has fijado.</p>
+
+<h2>24. Historial de revisiones</h2>
+
+<ul>
+<li>17 de diciembre de 2026 — Se añadieron qué nos llega y para qué (sección 1); cómo y en qué plazo ejercer tus derechos, tutores legales y portabilidad (sección 16); conexiones cifradas (sección 17); dónde enviar las solicitudes (sección 19); y las nuevas secciones 21–24 (destrucción, herramientas de recopilación automática, decisiones automatizadas, historial de revisiones). Se actualizaron las funciones gratuitas de la sección 10 para que coincidan con la app actual (los horarios y los bloqueos por pasos son Pro).</li>
+<li>14 de octubre de 2026 — Entró en vigor la versión anterior.</li>
 </ul>
 
 <h2 data-gdpr="eea">Para usuarios del EEE, el Reino Unido y Suiza</h2>

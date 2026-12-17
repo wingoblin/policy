@@ -1,6 +1,6 @@
 <h1>OFFME — Dasar Privasi</h1>
 
-<p><strong>Berkuat kuasa:</strong> 14 Oktober 2026<br /><strong>Hubungi:</strong> contact@nemofactory.co.kr</p>
+<p><strong>Berkuat kuasa:</strong> 17 Disember 2026 · Versi sebelumnya berkuat kuasa: 14 Oktober 2026<br /><strong>Hubungi:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>Ringkasnya.</strong> OFFME <strong>tidak mempunyai akaun, tiada log masuk dan tiada pelayan yang menyimpan maklumat anda.</strong> Oleh sebab apl ini menyekat apl yang anda pilih, ia membaca <strong>apl mana yang hendak disekat, apl mana yang sedang dibuka sekarang dan berapa langkah yang anda jalan hari ini</strong> pada peranti anda. Nilai-nilai itu <strong>hanya digunakan pada peranti anda dan tidak pernah keluar daripadanya</strong> (seksyen 3, 4 dan 5). Satu-satunya permintaan internet yang dibuat oleh apl ialah <strong>semakan fail status apl</strong>, <strong>semakan kemas kini apl</strong>, <strong>pembayaran kedai</strong> dan, pada Android, <strong>notis pembayaran satu baris</strong> pada saat pembelian selesai — semuanya disenaraikan dalam seksyen 9. Tiada iklan dan tiada alat analitik.</p>
 
@@ -9,6 +9,12 @@
 <h2>1. Maklumat peribadi yang kami kumpul</h2>
 
 <p><strong>Tiada.</strong> Kami tidak mengumpul nama, butiran hubungan, e-mel, tarikh lahir, alamat, maklumat pembayaran atau apa-apa maklumat peribadi lain anda. Tiada ciri akaun, jadi tiada pendaftaran atau log masuk langsung.</p>
+
+<p><strong>Apa yang sampai kepada kami, dan mengapa</strong> — Hanya dua perkara di bawah ini yang sampai kepada kami, dan kami tidak menggunakannya untuk apa-apa di luar tujuan yang dinyatakan. Jika sesuatu tujuan berubah, kami akan mengemas kini dasar ini terlebih dahulu.</p>
+<ul>
+<li><strong>E-mel sokongan</strong> (hanya apabila anda sendiri menghantarnya) — alamat balasan anda, apa yang anda tulis, dan versi apl · platform pada subjek. Tujuan: menjawab anda. Penyimpanan: dipadam setelah kami menjawab (seksyen 11).</li>
+<li><strong>Notis pembayaran</strong> (sekali, pada saat pembelian selesai di Android) — nama apl, platform, nama dan ID produk, jumlah dan nombor pesanan kedai. Tujuan: supaya pembangun dapat melihat bahawa satu jualan telah berlaku. Penyimpanan: tidak disimpan secara berasingan (log pelayan satu baris ada dalam seksyen 9). Ia tidak membawa apa-apa yang mengenal pasti anda.</li>
+</ul>
 
 <p>Jantina, umur, tinggi dan berat yang anda masukkan dalam "Tentang saya" (seksyen 2) dan kiraan langkah anda (seksyen 5) <strong>disimpan pada peranti anda sahaja dan tidak pernah dihantar kepada kami.</strong> Notis pembayaran Android (seksyen 9) tidak membawa apa-apa yang mengenal pasti seseorang, dan ia tidak disimpan selepas notis itu dipaparkan.</p>
 
@@ -110,15 +116,15 @@
 <li><strong>Fail status apl</strong> — apabila apl bermula, ia membaca satu fail kecil di laman web kami (dihoskan di Netlify) untuk menyemak sama ada versi anda terlalu lama dan mesti dikemas kini. Permintaan ini <strong>hanya memuat turun fail dan tidak membawa sebarang nilai tentang anda.</strong> Seperti membuka mana-mana halaman web, log pelayan pengehosan mungkin merekodkan alamat IP yang menyambung. Jika tiada sambungan, semakan dilangkau dan apl berfungsi seperti biasa.</li>
 <li><strong>Semakan kemas kini apl</strong> — apabila apl bermula, ia bertanya kepada pelayan Expo (EAS Update, AS) sama ada terdapat fail paparan apl baharu, dan memuat turunnya jika ada (seksyen 2). Permintaan ini hanya membawa nilai yang diperlukan untuk memilih fail yang betul, seperti <strong>versi apl, platform (iOS · Android), saluran kemas kini dan nombor kemas kini yang sedang digunakan</strong> — tiada apa-apa seperti nama, butiran hubungan, pengecam peranti, bilangan langkah atau apl yang disekat. Log pelayan Expo mungkin merekodkan alamat IP yang menyambung. Jika tiada sambungan, semakan dilangkau dan apl berfungsi seperti biasa.</li>
 <li><strong>Pembayaran kedai</strong> — memaparkan harga, membeli sesuatu dan memulihkan pembelian berhubung dengan App Store · Google Play pada peranti anda. Ini dikendalikan oleh sistem pembayaran Apple dan Google; pelayan kami tidak terlibat (seksyen 10). Pada Android, pustaka pembayaran Google Play mungkin menghantar maklumat diagnostik kepada Google semasa memproses pembayaran; ini tertakluk kepada dasar Google.</li>
-<li><strong>Notis pembayaran (Android sahaja)</strong> — pada saat pembelian selesai pada Android, apl menghantar satu permintaan ke pelayan kami (<code>gwansang-server.onrender.com</code>, dihoskan di Render) untuk memberitahu pembangun bahawa "satu telah dijual". Ia hanya membawa <strong>nama apl, platform, nama dan ID produk, jumlah dan nombor pesanan kedai</strong> — tiada apa-apa seperti nama, butiran hubungan, pengecam peranti, kiraan langkah atau apl yang disekat anda. Pelayan memanjangkannya sebagai satu baris ke aplikasi pesanan pembangun (Telegram), menggunakan nombor pesanan hanya seketika supaya notis yang sama tidak dihantar dua kali, dan <strong>tidak menyimpannya.</strong> Jika permintaan gagal, pembelian tidak terjejas. <strong>Permintaan ini tidak pernah dihantar pada iOS.</strong></li>
+<li><strong>Notis pembayaran (Android sahaja)</strong> — pada saat pembelian selesai pada Android, apl menghantar satu permintaan ke pelayan kami (<code>gwansang-server.onrender.com</code>, dihoskan di Render) untuk memberitahu pembangun bahawa "satu telah dijual". Ia hanya membawa <strong>nama apl, platform, nama dan ID produk, jumlah dan nombor pesanan kedai</strong> — tiada apa-apa seperti nama, butiran hubungan, pengecam peranti, kiraan langkah atau apl yang disekat anda. Pelayan memanjangkannya sebagai satu baris ke aplikasi pesanan pembangun (Telegram), menggunakan nombor pesanan hanya seketika supaya notis yang sama tidak dihantar dua kali, dan <strong>tidak menyimpannya.</strong> Namun, satu baris log pelayan mengenai permintaan itu (apl dan produk, permulaan nombor pesanan, jenis apl (User-Agent) dan dua bahagian pertama alamat IP) kekal, dan dipadam apabila tempoh penyimpanan log penyedia pengehosan (Render) tamat. Jika permintaan gagal, pembelian tidak terjejas. <strong>Permintaan ini tidak pernah dihantar pada iOS.</strong></li>
 <li><strong>Pautan yang anda ketik sendiri</strong> — "Dasar privasi" (halaman ini, GitHub Pages), "Terma Penggunaan" (halaman terma standard Apple), "Urus langganan" (skrin langganan App Store · Google Play) dan pautan kedai pada skrin kemas kini akan membuka <strong>pelayar atau apl kedai pada peranti anda.</strong> Dari situ, dasar laman tersebut sendiri terpakai.</li>
 </ul>
 
 <h2>10. Pembayaran</h2>
 
-<p>Apl menjual perkara berikut. Semuanya <strong>pilihan</strong>; tanpa membeli apa-apa, anda masih boleh menggunakan ciri asas (kunci pemasa sehingga 3 jam sehari, jumlah satu jadual atau kunci langkah, dan tab Membesar).</p>
+<p>Apl menjual perkara berikut. Semuanya <strong>pilihan</strong>; tanpa membeli apa-apa, anda masih boleh menggunakan ciri asas (kunci pemasa sehingga 3 jam sehari dan tab Membesar). Jadual dan kunci langkah ialah ciri Pro.</p>
 <ul>
-<li><strong>OFFME Pro (langganan bulanan · tahunan)</strong> — cipta jadual dan kunci langkah tanpa had, gunakan pemasa tanpa had masa harian, dan dapatkan Mentari 2 kali ganda daripada misi. Ia diperbaharui secara automatik pada harga yang sama melainkan dibatalkan sekurang-kurangnya 24 jam sebelum tempoh tamat; batalkan dalam tetapan langganan App Store · Google Play.</li>
+<li><strong>OFFME Pro (langganan bulanan · tahunan)</strong> — gunakan jadual dan kunci langkah, gunakan pemasa tanpa had masa harian, dan dapatkan Mentari 2 kali ganda daripada misi. Ia diperbaharui secara automatik pada harga yang sama melainkan dibatalkan sekurang-kurangnya 24 jam sebelum tempoh tamat; batalkan dalam tetapan langganan App Store · Google Play.</li>
 <li><strong>OFFME Pro Seumur hidup (bayaran sekali)</strong> — manfaat yang sama seperti langganan tanpa had tempoh. Tidak diperbaharui secara automatik.</li>
 <li><strong>Pek Mentari (boleh guna habis)</strong> — 50 · 250 · 500 · 1,000 Mentari. Mentari ialah mata wang yang hanya digunakan dalam apl; dalam tab Membesar, ia boleh digunakan untuk membeli pakaian atau ditukar kepada <strong>Pas Buka Sekejap</strong> (membuka apl yang dikunci selama 10 minit) atau <strong>Pas Tamat Paksa</strong> (menamatkan kunci serta-merta). Ia tidak boleh ditukar kepada wang tunai atau dipindahkan kepada orang lain. Mentari yang dibeli hanya direkodkan pada peranti, jadi ia turut hilang apabila apl dipadam; jika sesuatu pembayaran dibayar balik, Mentari yang diterima daripada pembayaran itu ditarik balik.</li>
 </ul>
@@ -158,11 +164,13 @@
 
 <h2>16. Hak anda</h2>
 
-<p>Di bawah undang-undang privasi yang terpakai, anda berhak meminta akses, pembetulan, pemadaman atau penggantungan pemprosesan. Walau bagaimanapun, kami tidak memegang sebarang maklumat tentang anda, jadi tiada apa-apa untuk diminta. Anda boleh memadam nilai-nilai pada peranti anda pada bila-bila masa seperti yang diterangkan dalam seksyen 12. Untuk soalan, hubungi contact@nemofactory.co.kr.</p>
+<p>Di bawah undang-undang privasi yang terpakai, anda berhak meminta akses, pembetulan, pemadaman, penggantungan pemprosesan atau pemindahan (kebolehpindahan) maklumat anda, dan menarik balik persetujuan. Bagi kanak-kanak di bawah 14 tahun, penjaga sah boleh menggunakan hak-hak ini. E-mel (atau tulis surat) kepada contact@nemofactory.co.kr dan kami akan memaklumkan keputusannya dalam tempoh 10 hari selepas permintaan diterima; jika anda bertindak bagi pihak orang lain, sila sertakan bukti bahawa anda diberi kuasa.</p>
+
+<p>Namun begitu, satu-satunya maklumat tentang anda yang kami simpan ialah e-mel sokongan sehingga ia dijawab, jadi selain itu tiada apa-apa untuk diakses, dipadam atau dipindahkan. Anda boleh memadam nilai-nilai pada peranti anda pada bila-bila masa seperti yang diterangkan dalam seksyen 12.</p>
 
 <h2>17. Keselamatan</h2>
 
-<p>Kami tidak mengendalikan pelayan yang menerima maklumat anda, jadi tiada apa-apa yang boleh bocor dari pelayan. Nilai pada peranti disimpan dalam <strong>storan peribadi</strong> apl dan dalam bekas kongsi yang digunakan oleh apl ini sahaja, yang tidak dapat dibaca oleh apl lain. Apl ini tidak mengandungi kod yang menghantar penggunaan, kiraan langkah atau maklumat badan anda keluar dari peranti.</p>
+<p>Kami tidak mengendalikan pelayan yang menerima maklumat anda, jadi tiada apa-apa yang boleh bocor dari pelayan. Nilai pada peranti disimpan dalam <strong>storan peribadi</strong> apl dan dalam bekas kongsi yang digunakan oleh apl ini sahaja, yang tidak dapat dibaca oleh apl lain. Apl ini tidak mengandungi kod yang menghantar penggunaan, kiraan langkah atau maklumat badan anda keluar dari peranti. Setiap permintaan yang dibuat oleh apl (seksyen 9) melalui sambungan yang disulitkan (HTTPS). E-mel sokongan hanya dibaca oleh pembangun. Kami tidak mempunyai pelayan atau bilik pelayan yang menyimpan maklumat anda, jadi tiada apa-apa yang memerlukan perlindungan fizikal yang berasingan.</p>
 
 <h2>18. Perubahan pada dasar ini</h2>
 
@@ -171,9 +179,8 @@
 <h2>19. Pegawai privasi dan hubungan</h2>
 
 <ul>
-<li>Pembangun: Nemo Factory (네모팩토리)</li>
-<li>Pegawai privasi: pembangun apl</li>
-<li>Hubungi: contact@nemofactory.co.kr</li>
+<li>Nemo Factory</li>
+<li>contact@nemofactory.co.kr</li>
 </ul>
 
 <h2>20. Remedi</h2>
@@ -184,6 +191,25 @@
 <li>Jawatankuasa Pengantaraan Pertikaian Maklumat Peribadi — kopico.go.kr / 1833-6972</li>
 <li>Bahagian Siasatan Siber, Pejabat Pendakwa Agung — spo.go.kr / 1301</li>
 <li>Biro Siber, Agensi Polis Kebangsaan Korea — ecrm.police.go.kr / 182</li>
+</ul>
+
+<h2>21. Cara maklumat dimusnahkan</h2>
+
+<p>Setelah e-mel sokongan dijawab, kami memadamkannya daripada peti mel dan mengosongkan tong sampah supaya ia tidak dapat dipulihkan. Notis pembayaran tidak disimpan secara berasingan; log pelayan satu baris (seksyen 9) dipadam apabila tempoh penyimpanan log penyedia pengehosan tamat. Kami tidak menyimpan sebarang maklumat secara berasingan di bawah mana-mana undang-undang. Nilai yang tinggal pada peranti anda dialihkan seperti yang diterangkan dalam seksyen 12.</p>
+
+<h2>22. Alat pengumpulan automatik (kuki · ID pengiklanan)</h2>
+
+<p>Apl tidak memasang atau menjalankan sebarang alat pengumpulan automatik seperti kuki atau ID pengiklanan, dan tidak mengumpul maklumat tingkah laku untuk iklan bersasar (seksyen 7 dan 8), jadi tiada apa-apa untuk dilepaskan. Halaman web yang anda buka daripada pautan dalam apl berjalan dalam pelayar peranti anda dan mungkin menggunakan kuki mengikut dasar tapak itu; anda boleh memadam atau menyekatnya dalam tetapan pelayar.</p>
+
+<h2>23. Keputusan automatik</h2>
+
+<p>Kami tidak membuat keputusan automatik yang menilai maklumat peribadi anda dan menjejaskan hak atau kewajipan anda (Perkara 37-2 Akta Perlindungan Maklumat Peribadi Korea), dan apl tidak menggunakan kecerdasan buatan (AI). Sama ada sesuatu kunci terbuka (sasaran langkah atau masa) ialah semakan, pada peranti anda, terhadap syarat yang anda tetapkan sendiri.</p>
+
+<h2>24. Sejarah semakan</h2>
+
+<ul>
+<li>17 Disember 2026 — Menambah apa yang sampai kepada kami dan mengapa (seksyen 1); cara dan tempoh untuk menggunakan hak anda, penjaga sah dan kebolehpindahan (seksyen 16); sambungan yang disulitkan (seksyen 17); tempat menghantar permintaan (seksyen 19); dan seksyen baharu 21–24 (pemusnahan, alat pengumpulan automatik, keputusan automatik, sejarah semakan). Ciri percuma dalam seksyen 10 dikemas kini supaya sepadan dengan apl semasa (jadual dan kunci langkah ialah Pro).</li>
+<li>14 Oktober 2026 — Versi sebelumnya mula berkuat kuasa.</li>
 </ul>
 
 <h2 data-gdpr="eea">Untuk pengguna di EEA, UK dan Switzerland</h2>

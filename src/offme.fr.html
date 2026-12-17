@@ -1,6 +1,6 @@
 <h1>OFFME — Politique de confidentialité</h1>
 
-<p><strong>En vigueur à compter du :</strong> 14 octobre 2026<br /><strong>Contact :</strong> contact@nemofactory.co.kr</p>
+<p><strong>En vigueur à compter du :</strong> 17 décembre 2026 · Version précédente en vigueur à compter du : 14 octobre 2026<br /><strong>Contact :</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>En une ligne.</strong> OFFME <strong>n’a ni compte, ni connexion, ni serveur qui stocke vos informations.</strong> Comme il s’agit d’une app qui bloque les apps que vous choisissez, elle lit sur votre appareil <strong>quelles apps bloquer, quelle app est ouverte en ce moment et combien de pas vous avez faits aujourd’hui</strong>. Ces valeurs <strong>ne sont utilisées que sur votre appareil et ne le quittent jamais</strong> (sections 3, 4 et 5). Les seules requêtes Internet de l’app sont <strong>la consultation d’un fichier d’état de l’app</strong>, <strong>la recherche de mises à jour de l’app</strong>, <strong>les paiements dans le store</strong> et, sur Android, <strong>une notification de paiement d’une ligne</strong> au moment où un achat est finalisé — toutes listées à la section 9. Il n’y a ni publicité ni outil d’analyse.</p>
 
@@ -9,6 +9,12 @@
 <h2>1. Données personnelles que nous collectons</h2>
 
 <p><strong>Aucune.</strong> Nous ne collectons ni votre nom, ni vos coordonnées, ni votre e-mail, ni votre date de naissance, ni votre adresse, ni vos informations de paiement, ni aucune autre donnée personnelle. Il n’y a pas de fonction de compte, donc aucune inscription ni connexion.</p>
+
+<p><strong>Ce qui nous parvient, et pourquoi</strong> — Seuls les deux éléments ci-dessous nous parviennent, et nous ne les utilisons pour rien d’autre que la finalité indiquée. Si une finalité change, nous mettrons d’abord à jour cette politique.</p>
+<ul>
+<li><strong>E-mail d’assistance</strong> (uniquement quand vous en envoyez un) — votre adresse de réponse, ce que vous avez écrit, et la version de l’app · la plateforme dans l’objet. Finalité : vous répondre. Conservation : supprimé une fois que nous avons répondu (section 11).</li>
+<li><strong>Notification de paiement</strong> (une seule fois, au moment où un achat se termine sur Android) — nom de l’app, plateforme, nom et ID du produit, montant et numéro de commande du store. Finalité : permettre au développeur de constater qu’une vente a eu lieu. Conservation : non stockée séparément (la ligne de journal de serveur figure à la section 9). Elle ne contient rien qui permette de vous identifier.</li>
+</ul>
 
 <p>Le sexe, l’âge, la taille et le poids que vous saisissez dans « Mon profil » (section 2) ainsi que votre nombre de pas (section 5) sont <strong>stockés uniquement sur votre appareil et ne nous sont jamais envoyés.</strong> La notification de paiement Android (section 9) ne contient rien qui permette d’identifier une personne, et elle n’est pas conservée une fois affichée.</p>
 
@@ -110,15 +116,15 @@
 <li><strong>Fichier d’état de l’app</strong> — au démarrage, l’app lit un petit fichier sur notre site web (hébergé par Netlify) pour vérifier si votre version est trop ancienne et doit être mise à jour. Cette requête <strong>ne fait que télécharger le fichier et ne contient aucune valeur vous concernant.</strong> Comme pour l’ouverture de n’importe quelle page web, les journaux du serveur d’hébergement peuvent enregistrer l’adresse IP de connexion. En l’absence de connexion, la vérification est ignorée et l’app fonctionne normalement.</li>
 <li><strong>Recherche de mises à jour de l’app</strong> — au lancement, l’app demande aux serveurs d’Expo (EAS Update, États-Unis) si de nouveaux fichiers d’écrans de l’app sont disponibles et, si c’est le cas, les télécharge (section 2). Cette requête ne contient que les valeurs nécessaires pour choisir les bons fichiers, comme <strong>la version de l’app, la plateforme (iOS · Android), le canal de mise à jour et le numéro de la mise à jour en cours</strong>, et aucune valeur telle que votre nom, vos coordonnées, les identifiants de l’appareil, vos pas ou les apps bloquées. L’adresse IP de connexion peut figurer dans les journaux du serveur d’Expo. Sans connexion, la recherche est ignorée et l’app fonctionne normalement.</li>
 <li><strong>Paiements dans le store</strong> — l’affichage des prix, les achats et la restauration des achats communiquent avec l’App Store · Google Play sur votre appareil. Ils sont gérés par les systèmes de paiement d’Apple et de Google ; notre serveur n’intervient pas (section 10). Sur Android, la bibliothèque de facturation Google Play peut envoyer des informations de diagnostic à Google lors du traitement des paiements ; cela relève des règles de Google.</li>
-<li><strong>Notification de paiement (Android uniquement)</strong> — au moment où un achat est finalisé sur Android, l’app envoie une requête à notre serveur (<code>gwansang-server.onrender.com</code>, hébergé par Render) pour indiquer au développeur qu’« une vente a eu lieu ». Elle ne contient que <strong>le nom de l’app, la plateforme, le nom et l’identifiant du produit, le montant et le numéro de commande du store</strong> — rien de tel que votre nom, vos coordonnées, des identifiants de l’appareil, votre nombre de pas ou les apps bloquées. Le serveur la transmet sous forme d’une ligne à la messagerie du développeur (Telegram), n’utilise le numéro de commande que brièvement pour éviter qu’une même notification soit envoyée deux fois, et <strong>ne la stocke pas.</strong> Si la requête échoue, l’achat n’est pas affecté. <strong>Cette requête n’est jamais envoyée sur iOS.</strong></li>
+<li><strong>Notification de paiement (Android uniquement)</strong> — au moment où un achat est finalisé sur Android, l’app envoie une requête à notre serveur (<code>gwansang-server.onrender.com</code>, hébergé par Render) pour indiquer au développeur qu’« une vente a eu lieu ». Elle ne contient que <strong>le nom de l’app, la plateforme, le nom et l’identifiant du produit, le montant et le numéro de commande du store</strong> — rien de tel que votre nom, vos coordonnées, des identifiants de l’appareil, votre nombre de pas ou les apps bloquées. Le serveur la transmet sous forme d’une ligne à la messagerie du développeur (Telegram), n’utilise le numéro de commande que brièvement pour éviter qu’une même notification soit envoyée deux fois, et <strong>ne la stocke pas.</strong> Une ligne de journal de serveur concernant la requête (app et produit, début du numéro de commande, type d’app (User-Agent) et les deux premières parties de l’adresse IP) subsiste toutefois et est supprimée à l’expiration de la durée de conservation des journaux de l’hébergeur (Render). Si la requête échoue, l’achat n’est pas affecté. <strong>Cette requête n’est jamais envoyée sur iOS.</strong></li>
 <li><strong>Liens sur lesquels vous appuyez vous-même</strong> — « Politique de confidentialité » (cette page, GitHub Pages), « Conditions d’utilisation » (la page des conditions standard d’Apple), « Gérer l’abonnement » (l’écran des abonnements de l’App Store · Google Play) et le lien vers le store sur l’écran de mise à jour ouvrent <strong>le navigateur ou l’app du store de votre appareil.</strong> À partir de là, c’est la politique propre à ce site qui s’applique.</li>
 </ul>
 
 <h2>10. Paiements</h2>
 
-<p>L’app vend les éléments suivants. Tous sont <strong>facultatifs</strong> ; sans rien acheter, vous pouvez toujours utiliser l’essentiel (verrous par minuteur jusqu’à 3 heures par jour, une routine ou un verrou de pas au total, et l’onglet Grandir).</p>
+<p>L’app vend les éléments suivants. Tous sont <strong>facultatifs</strong> ; sans rien acheter, vous pouvez toujours utiliser l’essentiel (verrous par minuteur jusqu’à 3 heures par jour et l’onglet Grandir). Les routines et les verrous de pas sont des fonctions Pro.</p>
 <ul>
-<li><strong>OFFME Pro (abonnement mensuel · annuel)</strong> — créez des routines et des verrous de pas sans limite, utilisez les minuteurs sans limite de durée quotidienne, et recevez deux fois plus de soleil grâce aux quêtes. L’abonnement se renouvelle automatiquement au même prix, sauf résiliation au moins 24 heures avant la fin de la période ; résiliez-le dans les réglages d’abonnement de l’App Store · Google Play.</li>
+<li><strong>OFFME Pro (abonnement mensuel · annuel)</strong> — utilisez les routines et les verrous de pas, utilisez les minuteurs sans limite de durée quotidienne, et recevez deux fois plus de soleil grâce aux quêtes. L’abonnement se renouvelle automatiquement au même prix, sauf résiliation au moins 24 heures avant la fin de la période ; résiliez-le dans les réglages d’abonnement de l’App Store · Google Play.</li>
 <li><strong>OFFME Pro À vie (paiement unique)</strong> — les mêmes avantages que l’abonnement, sans limite de durée. Pas de renouvellement automatique.</li>
 <li><strong>Packs de soleil (consommable)</strong> — 50 · 250 · 500 · 1 000 soleil. Le soleil est une monnaie utilisée uniquement dans l’app ; dans l’onglet Grandir, vous pouvez acheter des tenues ou l’échanger contre un <strong>Pass d’ouverture rapide</strong> (ouvre les apps verrouillées pendant 10 minutes) ou un <strong>Pass de fin forcée</strong> (met fin à un verrou immédiatement). Il ne peut pas être converti en argent ni transféré à quelqu’un d’autre. Le soleil acheté n’est enregistré que sur votre appareil : il disparaît donc si vous supprimez l’app, et si un paiement est remboursé, le soleil reçu avec ce paiement est retiré.</li>
 </ul>
@@ -158,11 +164,13 @@
 
 <h2>16. Vos droits</h2>
 
-<p>En vertu des lois applicables en matière de protection des données, vous avez le droit de demander l’accès, la rectification, l’effacement ou la suspension du traitement. Toutefois, nous ne détenons aucune information vous concernant ; il n’y a donc rien à demander. Vous pouvez supprimer à tout moment les valeurs présentes sur votre appareil comme décrit à la section 12. Pour toute question, écrivez à contact@nemofactory.co.kr.</p>
+<p>En vertu des lois applicables en matière de protection des données, vous avez le droit de demander l’accès, la rectification, l’effacement, la suspension du traitement ou la transmission (portabilité) de vos informations, et de retirer votre consentement. Pour un enfant de moins de 14 ans, un représentant légal peut exercer ces droits. Écrivez à contact@nemofactory.co.kr par e-mail (ou par courrier) et nous vous communiquerons le résultat dans les 10 jours suivant la réception de la demande ; si vous agissez pour le compte d’une autre personne, joignez un document justifiant que vous y êtes autorisé.</p>
+
+<p>Cela dit, la seule information vous concernant que nous conservons est un e-mail d’assistance jusqu’à ce qu’il reçoive une réponse ; en dehors de cela, il n’y a rien à consulter, à effacer ni à transmettre. Vous pouvez supprimer à tout moment les valeurs présentes sur votre appareil comme décrit à la section 12.</p>
 
 <h2>17. Sécurité</h2>
 
-<p>Nous n’exploitons aucun serveur qui reçoit vos informations ; il n’y a donc rien qui puisse fuiter depuis un serveur. Les valeurs présentes sur l’appareil sont conservées dans le <strong>stockage privé</strong> de l’app et dans un conteneur partagé utilisé uniquement par cette app, que les autres apps ne peuvent pas lire. L’app ne contient aucun code qui envoie hors de l’appareil votre utilisation, votre nombre de pas ou vos informations corporelles.</p>
+<p>Nous n’exploitons aucun serveur qui reçoit vos informations ; il n’y a donc rien qui puisse fuiter depuis un serveur. Les valeurs présentes sur l’appareil sont conservées dans le <strong>stockage privé</strong> de l’app et dans un conteneur partagé utilisé uniquement par cette app, que les autres apps ne peuvent pas lire. L’app ne contient aucun code qui envoie hors de l’appareil votre utilisation, votre nombre de pas ou vos informations corporelles. Toutes les requêtes que fait l’app (section 9) passent par une connexion chiffrée (HTTPS). Les e-mails d’assistance ne sont lus que par le développeur. Nous n’avons ni serveur ni salle serveur qui conserve vos informations ; il n’y a donc rien qui nécessite des mesures de protection physique distinctes.</p>
 
 <h2>18. Modifications de cette politique</h2>
 
@@ -171,9 +179,8 @@
 <h2>19. Responsable de la protection des données et contact</h2>
 
 <ul>
-<li>Développeur : Nemo Factory (네모팩토리)</li>
-<li>Responsable de la protection des données : le développeur de l’app lui-même</li>
-<li>Contact : contact@nemofactory.co.kr</li>
+<li>Nemo Factory</li>
+<li>contact@nemofactory.co.kr</li>
 </ul>
 
 <h2>20. Voies de recours</h2>
@@ -184,6 +191,25 @@
 <li>Comité de médiation des litiges relatifs aux données personnelles — kopico.go.kr / 1833-6972</li>
 <li>Division des enquêtes cybercriminelles du Parquet suprême — spo.go.kr / 1301</li>
 <li>Bureau de la cybercriminalité de l’Agence nationale de police coréenne — ecrm.police.go.kr / 182</li>
+</ul>
+
+<h2>21. Destruction des informations</h2>
+
+<p>Une fois qu’un e-mail d’assistance a reçu une réponse, nous le supprimons de la boîte de réception et vidons la corbeille afin qu’il ne puisse pas être récupéré. Les notifications de paiement ne sont pas stockées séparément ; la ligne de journal de serveur (section 9) est supprimée à l’expiration de la durée de conservation des journaux de l’hébergeur. Nous ne conservons à part aucune information en vertu d’une loi. Les valeurs restant sur votre appareil sont supprimées comme décrit à la section 12.</p>
+
+<h2>22. Outils de collecte automatique (cookies · identifiants publicitaires)</h2>
+
+<p>L’app n’installe ni n’exécute aucun outil de collecte automatique tel que des cookies ou des identifiants publicitaires, et ne collecte aucune donnée comportementale pour de la publicité ciblée (sections 7 et 8) ; il n’y a donc rien à refuser. Une page web que vous ouvrez depuis un lien de l’app s’exécute dans le navigateur de votre appareil et peut utiliser des cookies selon la politique de ce site ; vous pouvez les effacer ou les bloquer dans les réglages du navigateur.</p>
+
+<h2>23. Décisions automatisées</h2>
+
+<p>Nous ne prenons aucune décision automatisée qui évalue vos informations personnelles et affecte vos droits ou obligations (article 37-2 de la loi coréenne sur la protection des informations personnelles), et l’app n’utilise aucune intelligence artificielle (IA). Le fait qu’un verrou s’ouvre (objectif de pas ou heure) résulte d’une vérification, sur votre appareil, de conditions que vous avez vous-même définies.</p>
+
+<h2>24. Historique des révisions</h2>
+
+<ul>
+<li>17 décembre 2026 — Ajout de ce qui nous parvient et pourquoi (section 1) ; de la manière et du délai pour exercer vos droits, des représentants légaux et de la portabilité (section 16) ; des connexions chiffrées (section 17) ; de l’adresse où envoyer les demandes (section 19) ; et des nouvelles sections 21 à 24 (destruction, outils de collecte automatique, décisions automatisées, historique des révisions). Mise à jour des fonctions gratuites de la section 10 pour correspondre à l’app actuelle (les routines et les verrous de pas sont Pro).</li>
+<li>14 octobre 2026 — Entrée en vigueur de la version précédente.</li>
 </ul>
 
 <h2 data-gdpr="eea">Pour les utilisateurs de l’EEE, du Royaume-Uni et de la Suisse</h2>
