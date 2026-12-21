@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cat Loft — Privacy Policy · Nemo Factory</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0 auto; max-width: 720px; padding: 32px 20px 80px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", sans-serif;
+    font-size: 16px; line-height: 1.75;
+    color: #222; background: #fff;
+    word-break: keep-all; overflow-wrap: anywhere;
+  }
+  h1 { font-size: 26px; line-height: 1.4; margin: 32px 0 8px; }
+  h2 { font-size: 19px; line-height: 1.45; margin: 32px 0 8px; padding-top: 8px; border-top: 1px solid #eee; }
+  h3 { font-size: 17px; margin: 24px 0 6px; }
+  p, ul, ol { margin: 10px 0; }
+  ul, ol { padding-left: 22px; }
+  li { margin: 4px 0; }
+  a { color: #1a5fd0; }
+  table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 15px; }
+  th, td { border: 1px solid #ddd; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #f6f7f9; }
+  code { background: #f2f3f5; padding: 1px 5px; border-radius: 4px; font-size: 14px; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid #eee; font-size: 13px; color: #888; }
+  footer a { color: #888; }
+  /* 언어 탭 — JS 가 없으면 탭을 숨기고 모든 언어를 그냥 다 보여준다 */
+  .langs { display: none; }
+  .langs a {
+    display: inline-block; padding: 6px 14px; margin: 0 6px 6px 0;
+    border: 1px solid #ddd; border-radius: 999px;
+    font-size: 14px; text-decoration: none; color: #555;
+  }
+  .langs a.on { background: #222; border-color: #222; color: #fff; }
+  html.js .langs { display: block; margin-bottom: 8px; }
+  html.js .lang { display: none; }
+  html.js .lang.on { display: block; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e3e5e8; background: #16181c; }
+    h2 { border-top-color: #2a2d33; }
+    a { color: #7aa7f0; }
+    th, td { border-color: #2a2d33; }
+    th { background: #1e2126; }
+    code { background: #22262c; }
+    footer { border-top-color: #2a2d33; color: #7d8188; }
+    .langs a { border-color: #333840; color: #b9bec6; }
+    .langs a.on { background: #e3e5e8; border-color: #e3e5e8; color: #16181c; }
+  }
+</style>
+<script>
+  // 탭이 그려지기 전에 붙여야 언어가 바뀌며 깜빡이지 않는다
+  document.documentElement.className = 'js';
+  addEventListener('DOMContentLoaded', function () {
+    var secs = document.querySelectorAll('.lang');
+    if (!secs.length) return;
+    var have = [].map.call(secs, function (s) { return s.dataset.lang; });
+    function pick() {
+      var want = location.hash.slice(1);
+      if (!want) {
+        // 닻이 없으면 브라우저 언어로 고른다 — 스토어 목록에서 맨 주소로 들어오는 길이다.
+        // 중국어만 두 글자로 못 자른다. zh-TW·zh-HK·zh-Hant-* 는 번체, zh-CN·zh-SG 는 간체라
+        // 같은 'zh' 로 묶으면 간체 사용자에게 번체 판을 보여주게 된다(앱의 locale.ts 와 같은 판정).
+        var nav = navigator.language || 'en';
+        want = /^zh/i.test(nav) && /(Hant|TW|HK|MO)/i.test(nav) ? 'zhHant' : nav.slice(0, 2);
+      }
+      // 없는 언어로 들어오면 영문 — 첫 구역(한국어)으로 떨구면 간체·프랑스어 기기가 한글 방침을 본다.
+      return have.indexOf(want) >= 0 ? want : have.indexOf('en') >= 0 ? 'en' : have[0];
+    }
+    function show() {
+      var on = pick();
+      [].forEach.call(secs, function (s) { s.classList.toggle('on', s.dataset.lang === on); });
+      [].forEach.call(document.querySelectorAll('.langs a'), function (a) {
+        a.classList.toggle('on', a.hash.slice(1) === on);
+      });
+      document.documentElement.lang = on;
+    }
+    addEventListener('hashchange', show);
+    show();
+  });
+</script>
+</head>
+<body>
+<nav class="langs"><a href="#ko">한국어</a><a href="#en">English</a></nav>
+<section class="lang" data-lang="ko">
+<h1>고양이 다락방 개인정보 처리방침</h1>
+
+<p><strong>시행일:</strong> 2026년 12월 21일<br /><strong>문의:</strong> contact@nemofactory.co.kr</p>
+
+<h2>1. 수집하는 개인정보</h2>
+<p>고양이 다락방의 운영자는 대한민국 Nemo Factory, 대표자·개인정보 보호책임자는 Nemo Factory(contact@nemofactory.co.kr)입니다. 회원가입·로그인과 별도의 이용 분석 도구는 없으며, 게임 기록은 저희 서버로 보내지 않습니다. 저희가 직접 받는 것은 문의하실 때 보내신 이메일 주소·본문·첨부파일뿐입니다. 광고 SDK는 광고 식별자·기기 정보·대략적 위치·광고 상호작용·진단 정보를 수집·이용하고(4항), Game Center 는 Apple 이 처리합니다(5항). 카드번호나 비밀번호는 받지 않습니다.</p>
+
+<h2>2. 기기에만 저장되는 것</h2>
+<p>고양이·코인·생선·레벨·미션 같은 게임 진행, 소리·진동 설정, 구입한 상품과 지급 기록(같은 결제를 두 번 주지 않기 위한 거래 번호 포함), 가속·패스 남은 시간, 평점 요청 시점을 기기에 저장합니다. 이 기록을 저희 서버로 보내지 않으며, 클라우드 저장도 하지 않습니다. 앱을 지우면 게임 진행도 함께 지워지고 되살릴 수 없습니다. 한 번 사면 계속 쓰는 상품(자동 합치기·광고 제거)은 구입 복원으로 되찾을 수 있습니다.</p>
+
+<h2>3. 앱 접근권한</h2>
+<table>
+<tr><th>권한</th><th>왜 필요한가</th></tr>
+<tr><td><strong>추적 허용</strong>(선택, ATT)</td><td>맞춤 광고를 위해 광고 식별자(IDFA)를 쓰려고(4항). 거절하셔도 앱은 전부 그대로 동작하며, 맞춤 광고 대신 일반 광고가 나옵니다</td></tr>
+<tr><td><strong>Game Center</strong>(선택)</td><td>랭킹에 최고 레벨을 올리고 다른 플레이어 순위를 보여 주려고(5항). 로그인하지 않으셔도 게임은 그대로 즐기실 수 있습니다</td></tr>
+</table>
+<p>카메라·마이크·사진·위치·연락처·캘린더·건강 정보에는 접근하지 않으며, 해당 권한을 요청하지 않습니다.</p>
+
+<h2>4. 광고 · 결제</h2>
+<ul>
+<li><strong>광고는 보상형 동영상 광고 하나입니다</strong> — 수입 2배 가속이나 선물 2배를 받을 때 <strong>광고 단추를 직접 누르셨을 때만</strong> 재생되며, 끝까지 보시면 보상을 받습니다. 전면 광고·띠 배너는 없습니다.</li>
+<li><strong>광고 네트워크</strong> — Unity 의 <strong>LevelPlay(구 ironSource)</strong> 를 통해 광고가 표시되며, LevelPlay 에 연결된 광고 파트너가 광고를 채웁니다.</li>
+<li><strong>읽어 가는 것</strong> — 광고 식별자(IDFA·IDFV), 기기·OS·앱 버전·언어 같은 기기 정보, 접속 IP 로 짐작한 대략적인 국가·도시, 광고를 본·누른 기록, 광고 코드의 동작 기록. 이 값은 <strong>광고 네트워크가 이용자의 기기에서 직접 읽어 가며, 저희는 받지도 보관하지도 않습니다.</strong></li>
+<li><strong>추적 동의</strong> — 앱을 처음 켤 때 애플의 <strong>추적 허용 요청(ATT)</strong> 창이 한 번 뜹니다. 허용하지 않으시면 맞춤이 아닌 광고가 나오며, 모든 기능을 그대로 쓰실 수 있습니다. 허용 여부는 <em>설정 → 개인정보 보호 및 보안 → 추적</em> 에서 언제든 바꾸실 수 있습니다.</li>
+<li><strong>광고 제거를 사신 뒤</strong> — 광고 단추를 누르면 광고 없이 바로 보상을 받습니다.</li>
+</ul>
+<p><strong>유럽경제지역(EEA)·영국·스위스 이용자</strong><br />이 지역에서는 광고 파트너가 맞춤 광고에 기기를 써도 되는지 <strong>광고를 요청하기 전에</strong> 앱 안에서 먼저 여쭙니다. 「거부」는 「동의」만큼 쉽게 고르실 수 있고, 어느 쪽이든 모든 기능을 그대로 쓰십니다. 거부하시면 맞춤이 아닌 광고만 나갑니다. 맞춤 광고는 <strong>이용자의 동의</strong>(GDPR 제6조 제1항 a호)에, 맞춤이 아닌 광고 표시와 광고 부정 사용 방지는 <strong>정당한 이익</strong>(같은 항 f호)에 근거합니다. 광고 네트워크는 표준계약조항 등 자체 보호 장치에 따라 정보를 미국 등으로 옮길 수 있습니다.</p>
+<p>광고 네트워크의 개인정보 처리는 해당 업체의 방침을 따릅니다 — <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity/LevelPlay 개인정보 처리방침</a>.</p>
+<p><strong>결제</strong> — 생선 묶음·선물 10배는 쓰면 없어지고, 수입 2배 가속(4시간·24시간·7일)·패스는 기간이 끝나면 없어지는 상품이며, 자동 합치기와 광고 제거는 한 번 사면 계속 쓰는 상품입니다. 구독이 아니며 자동 갱신되지 않습니다. 결제는 App Store 가 처리하며, 카드번호 같은 결제 정보는 애플이 직접 받아 처리합니다. <strong>저희는 보지도, 받지도, 보관하지도 않습니다.</strong> 환불은 Apple 에 요청하시며, 환불된 상품은 앱에서 다시 쓸 수 없게 됩니다. 이용 약관은 Apple 의 표준 사용권 계약(<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">EULA</a>)을 따릅니다.</p>
+
+<h2>5. 앱이 밖으로 보내는 요청 — 전부</h2>
+<ul>
+<li><strong>시각 확인</strong> — 앱이 켜지거나 다시 열릴 때, 미션·패스의 날짜와 오프라인 수입을 바르게 세려고 apple.com(안 되면 google.com)에 빈 요청을 보내 응답의 시각만 읽습니다. 이 요청에는 <strong>이용자에 관한 값이 실리지 않습니다.</strong> 여느 웹페이지처럼 그 서버 기록에 접속 IP 주소가 남을 수 있습니다.</li>
+<li><strong>Game Center</strong> — 로그인하셨다면 최고 레벨이 Apple 의 Game Center 랭킹에 올라가고, 랭킹 화면에서 다른 플레이어의 별명과 순위를 받아 옵니다. 별명과 점수는 Apple 이 처리하며 다른 플레이어에게 보입니다. Game Center 이용은 <a href="https://www.apple.com/legal/privacy/">Apple 개인정보 처리방침</a>을 따르며, <em>설정 → Game Center</em> 에서 끄실 수 있습니다.</li>
+<li><strong>광고 요청</strong> — 앱을 쓰는 동안 광고 네트워크에 연결해 보상형 광고를 미리 받아 둡니다(4항).</li>
+<li><strong>스토어 결제</strong> — 가격을 보여 주거나 사거나 구입을 복원할 때 기기의 App Store 와 통신합니다.</li>
+<li><strong>이용자가 직접 누르는 링크</strong> — 평점 요청(App Store), 「개인정보 처리방침」(이 페이지, GitHub Pages), 「문의·제보」(메일 앱)는 기기에서 열리며, 그다음부터는 그 서비스의 방침이 적용됩니다.</li>
+</ul>
+<p>그림과 소리는 모두 앱 안에 있어 광고·결제·랭킹 말고는 인터넷 없이도 즐기실 수 있습니다.</p>
+
+<h2>6. 제3자 제공 · 국외 이전 · 판매</h2>
+<p>개인정보를 판매하지 않습니다. 필요한 정보는 아래 광고 사업자, Apple(결제·Game Center), GitHub Pages(방침)가 처리합니다. 처리 시 네트워크로 국외 서버에 전송될 수 있으며 국가·보관 기간은 각 사업자의 방침에 따릅니다.</p>
+<table>
+<tr><th>받는 곳</th><th>항목</th><th>목적</th></tr>
+<tr><td>Unity Technologies (LevelPlay / ironSource) 와 연결된 광고 파트너</td><td>광고 식별자, 기기·OS·앱 버전, 대략적 국가·언어, 광고 상호작용</td><td>광고 표시, 성과 측정, 광고 부정 사용 방지</td></tr>
+<tr><td>Apple Inc. (Game Center)</td><td>Game Center 별명, 최고 레벨 점수</td><td>랭킹 표시</td></tr>
+</table>
+<p>원하지 않으시면 추적 허용을 끄셔서 광고 식별자 제공을 막으실 수 있습니다(4항).</p>
+
+<h2>7. 게임 이용 안내</h2>
+<ul>
+<li>게임 진행은 기기에만 저장되므로, 앱을 지우거나 기기를 바꾸시면 되살릴 수 없습니다. 쓰면 없어지는 상품도 함께 사라집니다.</li>
+<li>오프라인 수입은 최대 쌓이는 시간이 정해져 있으며, 기기 시계를 바꿔도 늘어나지 않습니다.</li>
+<li>게임 안의 코인·생선·고양이는 현금으로 바꾸거나 다른 사람에게 넘길 수 없습니다.</li>
+<li>보상과 수치는 게임 균형을 위해 바뀔 수 있습니다.</li>
+</ul>
+
+<h2>8. 보관 기간과 삭제</h2>
+<p>기기 데이터는 앱을 지우실 때까지, 문의 메일은 답변·문제 해결에 필요한 동안 보관한 뒤 삭제합니다. 법령상 보존 의무가 있으면 해당 기간 보관합니다. 보유 정보 삭제는 아래 이메일로 요청하실 수 있습니다. 광고 데이터 삭제는 광고 사업자에게, Game Center 기록 삭제는 Apple 에 요청하시며 저희도 요청 경로를 안내해 드립니다.</p>
+<p><strong>파기 절차와 방법</strong> — 보관 기간이 끝나거나 목적을 이룬 정보는 지체 없이 지웁니다. 문의 메일은 메일함에서 영구 삭제합니다. 종이 문서는 만들지 않습니다.</p>
+<p><strong>안전성 확보 조치</strong> — 처리하는 정보를 최소로 줄이고, 메일 계정에는 운영자만 접근합니다. 개인정보가 유출·위조·변조·훼손되었거나 그럴 가능성을 알게 되면 지체 없이 해당 이용자에게 항목·경위·피해를 줄이는 방법·구제 신청 방법·연락처를 알리고 법령에 따라 신고합니다.</p>
+
+<h2>9. 아동</h2>
+<p>앱은 만 13세 미만 아동을 대상으로 하지 않으며, 저희는 아동의 개인정보를 알면서 수집하지 않습니다. 광고 식별자는 추적 허용을 끄시면 맞춤 광고에 쓰이지 않습니다.</p>
+
+<h2>10. 이용자의 권리</h2>
+<p>아래 이메일로 열람·정정·삭제·처리정지·동의 철회와 적용 법령에 따른 이동·처리 제한·이의 제기를 요청하실 수 있습니다. 받은 날부터 10일 안에 처리하거나 늦어지는 이유를 알려 드립니다. 법령에 따라 거절하거나 제한할 때는 그 이유와 이의 제기 방법을 함께 알려 드립니다. 법정대리인이나 위임받은 분도 위임장을 붙여 요청하실 수 있고, 만 14세 미만 아동의 법정대리인은 아동의 정보에 같은 권리를 가집니다. 계정을 만들지 않으므로 탈퇴 절차는 없습니다. 자동화된 결정, 민감정보·고유식별정보·가명정보 처리는 하지 않습니다.</p>
+
+<h2>11. 방침의 변경</h2>
+<p>이 방침이 바뀌면 이 페이지에 시행일을 고쳐 알립니다. 바뀐 방침은 이 페이지에 올린 날부터 효력이 생깁니다.</p>
+
+<h2>12. 문의</h2>
+<p>개인정보 보호책임자·열람 청구 접수처: Nemo Factory, 대한민국.</p>
+<p><a href="mailto:contact@nemofactory.co.kr">contact@nemofactory.co.kr</a></p>
+
+<h2>13. 권익침해 구제 방법</h2>
+<ul>
+<li>개인정보침해 신고센터 — <a href="https://privacy.kisa.or.kr">privacy.kisa.or.kr</a> / 국번없이 118</li>
+<li>개인정보 분쟁조정위원회 — <a href="https://www.kopico.go.kr">kopico.go.kr</a> / 1833-6972</li>
+<li>대검찰청 사이버수사과 — <a href="https://www.spo.go.kr">spo.go.kr</a> / 국번없이 1301</li>
+<li>경찰청 사이버수사국 — <a href="https://ecrm.police.go.kr">ecrm.police.go.kr</a> / 국번없이 182</li>
+</ul>
+
+<h2 data-gdpr="eea">유럽경제지역(EEA)·영국·스위스 이용자</h2>
+<ul>
+<li><strong>책임자</strong> — 저희가 직접 처리하는 얼마 안 되는 정보의 처리 책임자(컨트롤러)는 이 앱의 개발자(대한민국)입니다. 연락처: <a href="mailto:contact@nemofactory.co.kr">contact@nemofactory.co.kr</a>. 대한민국은 유럽연합 집행위원회와 영국의 적정성 결정을 받은 나라입니다.</li>
+<li><strong>처리 근거</strong> — 메일은 답장을 위해서만 씁니다(정당한 이익, 6조 1항 f호). 결제와 Game Center 는 애플이 별도의 책임자로서 처리하며, 앱은 구입하신 것을 열어 드리기 위해 스토어에 구입 여부를 확인합니다(계약 이행, 6조 1항 b호).</li>
+<li><strong>광고</strong> — 맞춤 광고는 동의하신 경우에만(6조 1항 a호), 비맞춤 광고와 광고 부정 사용 방지는 정당한 이익(6조 1항 f호)에 근거합니다. 광고 네트워크는 독립된 책임자로서 처리합니다. 동의는 언제든 철회할 수 있으며, 철회해도 그 전의 처리에는 영향이 없습니다.</li>
+<li><strong>아동</strong> — 사는 나라에서 보호자 동의가 필요한 나이(유럽경제지역 13~16세, 영국 13세) 미만이라면 보호자의 허락 없이 맞춤 광고에 동의하지 마세요.</li>
+<li><strong>국외 이전</strong> — 광고 네트워크와 애플은 EU–미국 데이터 프라이버시 프레임워크나 표준계약조항 같은 보호 장치에 따라 정보를 미국 등으로 옮길 수 있습니다.</li>
+<li><strong>민원</strong> — 사시거나 일하시는 나라의 개인정보 감독기관에 민원을 낼 수 있습니다.</li>
+</ul>
+</section>
+<section class="lang" data-lang="en">
+<h1>Cat Loft Privacy Policy</h1>
+
+<p><strong>Effective date:</strong> December 21, 2026<br /><strong>Contact:</strong> contact@nemofactory.co.kr</p>
+
+<h2>1. Information we collect</h2>
+<p>Cat Loft is operated by Nemo Factory, Republic of Korea. The representative and privacy officer is Nemo Factory (contact@nemofactory.co.kr). There are no accounts, no sign-in and no separate analytics tools, and your game progress is never sent to our servers. The only information we receive directly is the email address, message and attachments you send when you contact us. The ad SDK collects and uses advertising identifiers, device information, approximate location, ad interactions and diagnostics (Section 4), and Game Center is handled by Apple (Section 5). We never receive card numbers or passwords.</p>
+
+<h2>2. Stored only on your device</h2>
+<p>Game progress such as cats, coins, fish, level and missions; sound and vibration settings; purchased items and delivery records (including transaction IDs so the same purchase is never delivered twice); remaining boost and pass time; and when to ask for a rating are stored on your device. We do not send these records to our servers and there is no cloud save. Deleting the app deletes your game progress, and it cannot be recovered. Permanent items (Auto Merge and Remove Ads) can be recovered with Restore Purchases.</p>
+
+<h2>3. App permissions</h2>
+<table>
+<tr><th>Permission</th><th>Why</th></tr>
+<tr><td><strong>Allow Tracking</strong> (optional, ATT)</td><td>To use the advertising identifier (IDFA) for personalized ads (Section 4). If you decline, everything still works and you see non-personalized ads instead</td></tr>
+<tr><td><strong>Game Center</strong> (optional)</td><td>To post your best level to the leaderboard and show other players' ranks (Section 5). You can play the full game without signing in</td></tr>
+</table>
+<p>The app does not access the camera, microphone, photos, location, contacts, calendar or health data, and never asks for those permissions.</p>
+
+<h2>4. Ads and purchases</h2>
+<ul>
+<li><strong>The only ads are rewarded video ads</strong> — they play <strong>only when you tap an ad button yourself</strong> to get a 2x income boost or a 2x gift, and you receive the reward when the ad finishes. There are no interstitial or banner ads.</li>
+<li><strong>Ad network</strong> — Ads are shown through Unity's <strong>LevelPlay (formerly ironSource)</strong>, and ad partners connected to LevelPlay fill them.</li>
+<li><strong>What is read</strong> — Advertising identifiers (IDFA, IDFV), device information such as device, OS, app version and language, approximate country and city estimated from your IP address, records of ads viewed or tapped, and ad code diagnostics. <strong>The ad network reads these directly from your device; we neither receive nor store them.</strong></li>
+<li><strong>Tracking consent</strong> — Apple's <strong>App Tracking Transparency (ATT)</strong> prompt appears once when you first open the app. If you don't allow it, you see non-personalized ads and every feature still works. You can change this anytime in <em>Settings → Privacy &amp; Security → Tracking</em>.</li>
+<li><strong>After buying Remove Ads</strong> — tapping an ad button gives you the reward right away without an ad.</li>
+</ul>
+<p><strong>Users in the EEA, UK and Switzerland</strong><br />In these regions the app asks, <strong>before requesting any ad</strong>, whether ad partners may use your device for personalized ads. "Decline" is as easy as "Accept", and every feature works either way. If you decline, only non-personalized ads are shown. Personalized ads are based on <strong>your consent</strong> (GDPR Art. 6(1)(a)); non-personalized ads and ad-fraud prevention are based on <strong>legitimate interests</strong> (Art. 6(1)(f)). Ad networks may transfer data to the United States and elsewhere under their own safeguards such as Standard Contractual Clauses.</p>
+<p>Ad networks process data under their own policies — <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity/LevelPlay Privacy Policy</a>.</p>
+<p><strong>Purchases</strong> — Fish packs and the 10x gift are used up when used; 2x income boosts (4 hours, 24 hours, 7 days) and passes end when their time runs out; Auto Merge and Remove Ads are permanent. Nothing is a subscription and nothing renews automatically. Payments are handled by the App Store, and Apple receives and processes payment details such as card numbers. <strong>We never see, receive or store them.</strong> Refunds are requested from Apple, and refunded items can no longer be used in the app. Terms of use follow Apple's Standard License Agreement (<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">EULA</a>).</p>
+
+<h2>5. Every request the app sends</h2>
+<ul>
+<li><strong>Time check</strong> — When the app opens or returns to the foreground, it sends an empty request to apple.com (or google.com if that fails) and reads only the time in the response, so mission and pass dates and offline earnings are counted correctly. <strong>No information about you is included.</strong> As with any web page, your IP address may appear in that server's logs.</li>
+<li><strong>Game Center</strong> — If you are signed in, your best level is posted to Apple's Game Center leaderboard, and the leaderboard screen loads other players' nicknames and ranks. Nicknames and scores are processed by Apple and visible to other players. Game Center follows the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a> and can be turned off in <em>Settings → Game Center</em>.</li>
+<li><strong>Ad requests</strong> — While you use the app, it connects to the ad network to preload rewarded ads (Section 4).</li>
+<li><strong>Store purchases</strong> — The app talks to the App Store on your device to show prices, buy, and restore purchases.</li>
+<li><strong>Links you tap</strong> — Rating requests (App Store), "Privacy Policy" (this page, GitHub Pages) and "Contact" (your mail app) open on your device, and from then on that service's policy applies.</li>
+</ul>
+<p>All art and sound are inside the app, so apart from ads, purchases and the leaderboard you can play without an internet connection.</p>
+
+<h2>6. Sharing, international transfers and sale</h2>
+<p>We do not sell personal information. The ad companies below, Apple (payments and Game Center) and GitHub Pages (this policy) process the information they need. Data may be transferred to servers abroad; countries and retention periods follow each company's policy.</p>
+<table>
+<tr><th>Recipient</th><th>Data</th><th>Purpose</th></tr>
+<tr><td>Unity Technologies (LevelPlay / ironSource) and its connected ad partners</td><td>Advertising identifiers, device/OS/app version, approximate country and language, ad interactions</td><td>Showing ads, measuring performance, preventing ad fraud</td></tr>
+<tr><td>Apple Inc. (Game Center)</td><td>Game Center nickname, best-level score</td><td>Leaderboard</td></tr>
+</table>
+<p>You can stop sharing the advertising identifier by turning off Allow Tracking (Section 4).</p>
+
+<h2>7. Game notes</h2>
+<ul>
+<li>Game progress is stored only on your device, so it cannot be recovered if you delete the app or change devices. Consumable items are lost with it.</li>
+<li>Offline earnings accumulate up to a set maximum time and do not increase if you change the device clock.</li>
+<li>Coins, fish and cats in the game cannot be exchanged for money or transferred to others.</li>
+<li>Rewards and values may change to keep the game balanced.</li>
+</ul>
+
+<h2>8. Retention and deletion</h2>
+<p>Device data is kept until you delete the app; contact emails are kept as long as needed to answer and resolve your issue, then deleted. If the law requires retention, we keep data for that period. You can ask us by email to delete information we hold. Ad data deletion is requested from the ad companies and Game Center data from Apple; we will help you find the way.</p>
+<p><strong>Security</strong> — We keep the information we handle to a minimum, and only the operator can access the mail account. If we learn of a breach or possible breach, we will notify affected users without delay and report as required by law.</p>
+
+<h2>9. Children</h2>
+<p>The app is not directed to children under 13, and we do not knowingly collect children's personal information. If Allow Tracking is off, the advertising identifier is not used for personalized ads.</p>
+
+<h2>10. Your rights</h2>
+<p>You can email us to request access, correction, deletion, suspension of processing, withdrawal of consent, and portability, restriction or objection where applicable law provides. We will act within 10 days of receipt or tell you why it will take longer, and if we refuse or limit a request we will explain why and how to object. A legal guardian or authorized agent may also make requests. There are no accounts, so there is no account deletion process. We do not make automated decisions or process sensitive information.</p>
+
+<h2>11. Changes</h2>
+<p>If this policy changes, we will update the effective date on this page. The revised policy takes effect on the day it is posted here.</p>
+
+<h2>12. Contact</h2>
+<p>Privacy officer: Nemo Factory, Republic of Korea.</p>
+<p><a href="mailto:contact@nemofactory.co.kr">contact@nemofactory.co.kr</a></p>
+
+<h2 data-gdpr="eea">Users in the EEA, UK and Switzerland</h2>
+<ul>
+<li><strong>Controller</strong> — The controller of the little information we process directly is the developer of this app (Republic of Korea). Contact: <a href="mailto:contact@nemofactory.co.kr">contact@nemofactory.co.kr</a>. The Republic of Korea has adequacy decisions from the European Commission and the UK.</li>
+<li><strong>Legal bases</strong> — Emails are used only to reply (legitimate interests, Art. 6(1)(f)). Payments and Game Center are processed by Apple as a separate controller, and the app checks purchases with the store to unlock what you bought (contract, Art. 6(1)(b)).</li>
+<li><strong>Ads</strong> — Personalized ads only with consent (Art. 6(1)(a)); non-personalized ads and ad-fraud prevention under legitimate interests (Art. 6(1)(f)). Ad networks process data as independent controllers. You can withdraw consent at any time without affecting earlier processing.</li>
+<li><strong>Children</strong> — If you are under the age that requires parental consent in your country (13–16 in the EEA, 13 in the UK), do not consent to personalized ads without a parent's permission.</li>
+<li><strong>International transfers</strong> — Ad networks and Apple may transfer data to the United States and elsewhere under safeguards such as the EU–US Data Privacy Framework or Standard Contractual Clauses.</li>
+<li><strong>Complaints</strong> — You can complain to the data protection authority where you live or work.</li>
+</ul>
+</section>
+<footer>
+  ⓒ Nemo Factory · 문의 <a href="mailto:contact@nemofactory.co.kr">contact@nemofactory.co.kr</a><br>
+  <a href="../">전체 목록</a>
+</footer>
+</body>
+</html>
