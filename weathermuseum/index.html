@@ -88,7 +88,7 @@
 <section class="lang" data-lang="ko">
 <h1>ArtStory 개인정보 처리방침</h1>
 
-<p><strong>시행일:</strong> 2026년 12월 17일<br /><strong>문의:</strong> contact@nemofactory.co.kr</p>
+<p><strong>시행일:</strong> 2026년 12월 24일<br /><strong>문의:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>한 줄 요약</strong><br />ArtStory(옛 이름 아르토·날씨미술관)는 회원가입도 로그인도 없고, 이름·연락처 같은 개인정보를 받지 않습니다. 위치·사진·연락처에 접근하지 않습니다. 구독하지 않은 이용자에게는 광고가 나오며, 광고 네트워크가 무엇을 읽어 가는지는 4항에 적었습니다. 분석 도구는 없습니다.</p>
 
@@ -119,11 +119,12 @@
 
 <h2>3. 결제 · 금화 · 구독</h2>
 <p>영상 해설과 미술관 투어는 앱 안의 금화로 엽니다. 금화 묶음과 구독(멤버·큐레이터, 월·연)은 App Store·Google Play 결제로만 이루어지며, 카드번호 같은 결제 정보는 애플·구글이 직접 받아 처리합니다. 저희는 보지도, 받지도, 보관하지도 않습니다.</p>
+<p>구독하지 않은 이용자는 금화 창에서 보상형 광고를 보고 금화를 받을 수도 있습니다. 광고를 끝까지 보시면 한 번에 금화 1개를 드리며, 한 주에 3번까지 받으실 수 있습니다. 횟수는 매주 월요일 0시(기기에 설정된 시간대 기준)에 다시 채워집니다. 이 금화도 영상 해설과 미술관 투어를 여는 데 쓰며, 영상 해설을 여는 창에서 광고를 보시면 그 해설을 여는 데 바로 쓰입니다.</p>
 <p>구독은 기간이 끝나기 24시간 전까지 해지하지 않으면 같은 기간으로 자동 갱신되며, 요금은 스토어 계정으로 청구됩니다. 무료 체험이 있는 상품은 체험이 끝나는 날 첫 요금이 청구됩니다. 해지는 iPhone 은 설정 → Apple 계정 → 구독, Android 는 Google Play → 결제 및 정기 결제 에서 언제든 할 수 있습니다. iPhone 이용 약관은 Apple 의 표준 사용권 계약(EULA)을 따릅니다.</p>
 <p>환불된 결제로 받은 금화와 그 금화로 연 해설은 회수됩니다.</p>
 
 <h2>4. 광고</h2>
-<p>구독하지 않은 이용자에게만 광고가 나옵니다 — 화면 아래 띠 배너와, 이용자가 「광고 보고 보기」를 직접 누르셨을 때만 재생되는 보상형 동영상 광고입니다. 구독하시면 광고가 모두 사라집니다.</p>
+<p>구독하지 않은 이용자에게만 광고가 나옵니다 — 화면 아래 띠 배너와, 이용자가 「광고 보고 해설 보기」 등을 직접 누르셨을 때만 재생되는 보상형 동영상 광고입니다. 구독하시면 광고가 모두 사라집니다.</p>
 <ul>
 <li><strong>광고 네트워크</strong> — Unity 의 LevelPlay(구 ironSource) 를 통해 광고가 표시됩니다. LevelPlay 가 중개하는 다른 광고 네트워크가 함께 붙을 수 있습니다. LevelPlay 가 중개하는 광고 네트워크에는 Unity Ads, Liftoff Monetize, Meta Audience Network(Meta Platforms, Inc.)가 포함됩니다.</li>
 <li><strong>읽어 가는 것</strong> — 광고 식별자(IDFA·IDFV / 광고 ID), 기기·OS·앱 버전·언어 같은 기기 정보, 접속 IP 로 짐작한 대략적인 국가·도시, 광고를 본·누른 기록, 광고 코드의 동작 기록. 이 값은 광고 네트워크가 이용자의 기기에서 직접 읽어 가며, 저희는 받지도 보관하지도 않습니다.</li>
@@ -136,7 +137,7 @@
 
 <h2>5. 앱이 밖으로 보내는 요청 — 전부</h2>
 <ul>
-<li><strong>그림과 해설 받기 (Cloudflare)</strong> — 새 그림·해설 목록, 고른 언어의 번역, 그림 파일을 저희 그림 배포처(museum-art.art-cdn.workers.dev, Cloudflare 정적 파일)에서 받습니다. 받기만 하며 이용자의 어떤 값도 실어 보내지 않습니다. 같은 곳에 시각만 묻는 요청을 한 번 보내 구독 금화를 날짜에 맞게 드리는 데 씁니다.</li>
+<li><strong>그림과 해설 받기 (Cloudflare)</strong> — 새 그림·해설 목록, 고른 언어의 번역, 그림 파일을 저희 그림 배포처(museum-art.art-cdn.workers.dev, Cloudflare 정적 파일)에서 받습니다. 받기만 하며 이용자의 어떤 값도 실어 보내지 않습니다. 같은 곳에 시각만 묻는 요청을 한 번 보내 구독 금화를 날짜에 맞게 드리고 광고로 금화를 받은 횟수를 주마다 세는 데 씁니다.</li>
 <li><strong>버전 확인 (Netlify)</strong> — 앱을 켤 때 「지금 판을 계속 써도 되는지」와 광고 설정(광고를 급히 꺼야 할 때 쓰는 값)을 적어 둔 작은 파일 하나를 읽습니다. 읽기만 하며 이용자의 어떤 값도 실어 보내지 않습니다.</li>
 <li><strong>앱 업데이트 확인 (Expo)</strong> — 앱을 켤 때 새 화면 업데이트가 있는지 Expo 업데이트 서버에 묻습니다. 개인정보를 싣지 않습니다.</li>
 <li><strong>광고 요청</strong> — 구독하지 않은 이용자는 광고 네트워크에 연결해 광고를 받습니다(4항). 구독하신 뒤에는 광고 네트워크에 연결하지 않습니다.</li>
@@ -146,7 +147,7 @@
 <p>위 요청들이 닿는 서버의 기록에 이용자의 IP 주소와 접속 시각이 남을 수 있으며, 그 기록은 각 업체가 자사 방침에 따라 처리합니다. 그림 공유는 이용자가 공유 단추를 누를 때 기기의 공유 창으로 그림과 앱 링크를 넘길 뿐, 앱이 따로 보내는 것은 없습니다.</p>
 
 <h2>6. 기기에만 저장되는 것</h2>
-<p>받아 둔 그림·해설 목록과 그림 파일, 금화 장부(산 금화·구독 금화·연 해설), 구독 단계, 즐겨찾기, 무료로 읽은 글, 이어 보기 자리, 고른 언어·자막 크기·음악·알림 설정, 홈 화면 위젯에 보일 오늘의 그림, 서버 시각을 마지막으로 받은 기록(구독 금화를 날짜에 맞게 드리려고), 앱 평가를 여쭌 기록(처음 켠 날·여쭌 횟수·마지막 시각), 광고 부정 클릭을 막으려고 남기는 광고 누름 기록, 내려받은 광고 설정 사본입니다. 기기 안에만 있으며 앱을 지우면 함께 지워집니다. 이용자를 알아볼 수 있는 값은 들어 있지 않습니다.</p>
+<p>받아 둔 그림·해설 목록과 그림 파일, 금화 장부(산 금화·구독 금화·광고로 받은 금화·그 주에 광고로 받은 횟수·연 해설), 구독 단계, 즐겨찾기, 무료로 읽은 글, 이어 보기 자리, 고른 언어·자막 크기·음악·알림 설정, 홈 화면 위젯에 보일 오늘의 그림, 서버 시각을 마지막으로 받은 기록(구독 금화를 날짜에 맞게 드리고 광고로 금화를 받은 횟수를 주마다 세려고), 앱 평가를 여쭌 기록(처음 켠 날·여쭌 횟수·마지막 시각), 광고 부정 클릭을 막으려고 남기는 광고 누름 기록, 내려받은 광고 설정 사본입니다. 기기 안에만 있으며 앱을 지우면 함께 지워집니다. 이용자를 알아볼 수 있는 값은 들어 있지 않습니다.</p>
 <p>유럽경제지역(EEA)·영국·스위스에서는 맞춤 광고 동의 여부(4항)도 기기에 저장됩니다.</p>
 
 <h2>7. 제3자 제공 · 처리 위탁 · 국외 이전 · 판매</h2>
@@ -215,7 +216,7 @@
 <section class="lang" data-lang="en">
 <h1>ArtStory Privacy Policy</h1>
 
-<p><strong>Effective date:</strong> December 17, 2026<br /><strong>Contact:</strong> contact@nemofactory.co.kr</p>
+<p><strong>Effective date:</strong> December 24, 2026<br /><strong>Contact:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>In short</strong><br />ArtStory (formerly Weather Museum) has no sign-up or log-in, and we don't collect personal information such as your name or contact details. The app doesn't access your location, photos or contacts. Users without a subscription see ads; section 4 explains what the ad network reads. There are no analytics tools.</p>
 
@@ -246,6 +247,7 @@
 
 <h2>3. Payments, coins and subscriptions</h2>
 <p>Video stories and museum tours are unlocked with in-app coins. Coin packs and subscriptions (Member and Curator, monthly or yearly) are paid only through the App Store or Google Play. Payment details such as card numbers are handled directly by Apple and Google; we never see, receive or store them.</p>
+<p>Users without a subscription can also earn coins by watching rewarded ads in the coin window. Each ad watched to the end gives 1 coin, up to 3 times a week. The count resets every Monday at 00:00 in your device's time zone. These coins also unlock video stories and museum tours; if you watch the ad in the window for unlocking a video story, the coin is used right away to unlock that story.</p>
 <p>Subscriptions renew automatically for the same period unless cancelled at least 24 hours before the period ends, and are charged to your store account. For plans with a free trial, the first charge is made when the trial ends. You can cancel at any time — on iPhone in Settings → Apple Account → Subscriptions, on Android in Google Play → Payments &amp; subscriptions. On iPhone, Apple's Standard End User License Agreement (EULA) applies.</p>
 <p>Coins received from a refunded purchase, and stories unlocked with those coins, are taken back.</p>
 
@@ -263,7 +265,7 @@
 
 <h2>5. Every request the app sends</h2>
 <ul>
-<li><strong>Paintings and stories (Cloudflare)</strong> — The app downloads the painting and story list, translations for your chosen language, and image files from our art host (museum-art.art-cdn.workers.dev, Cloudflare static files). These are downloads only; none of your data is sent. One request to the same host asks only for the current time, so subscription coins are given on the right date.</li>
+<li><strong>Paintings and stories (Cloudflare)</strong> — The app downloads the painting and story list, translations for your chosen language, and image files from our art host (museum-art.art-cdn.workers.dev, Cloudflare static files). These are downloads only; none of your data is sent. One request to the same host asks only for the current time, so subscription coins are given on the right date and coins earned from ads are counted by week.</li>
 <li><strong>Version check (Netlify)</strong> — When the app starts, it reads one small file stating whether the current version may keep running and the ad settings (used to switch ads off in an emergency). It only reads; none of your data is sent.</li>
 <li><strong>App update check (Expo)</strong> — When the app starts, it asks Expo's update server whether a new screen update is available. No personal information is included.</li>
 <li><strong>Ad requests</strong> — Users without a subscription connect to the ad network to receive ads (section 4). After you subscribe, the app no longer connects to the ad network.</li>
@@ -273,7 +275,7 @@
 <p>The servers these requests reach may log your IP address and access time; each provider handles those logs under its own policy. Sharing a painting only hands the image and an app link to your device's share sheet when you tap Share; the app sends nothing else.</p>
 
 <h2>6. Data stored only on your device</h2>
-<p>The downloaded painting list and image files, your coin ledger (purchased coins, subscription coins, unlocked stories), subscription tier, favorites, free reads, resume positions, chosen language, caption size, music and notification settings, the Painting of the Day for the home screen widget, the last server time received (so subscription coins arrive on the right date), a record of when we asked you to rate the app (first launch date, number of asks, last time), a record of ad taps kept to prevent ad fraud, and a copy of the downloaded ad settings. These stay on your device and are deleted when you delete the app. None of them identifies you.</p>
+<p>The downloaded painting list and image files, your coin ledger (purchased coins, subscription coins, coins earned from ads, how many times you earned them that week, unlocked stories), subscription tier, favorites, free reads, resume positions, chosen language, caption size, music and notification settings, the Painting of the Day for the home screen widget, the last server time received (so subscription coins arrive on the right date and coins earned from ads are counted by week), a record of when we asked you to rate the app (first launch date, number of asks, last time), a record of ad taps kept to prevent ad fraud, and a copy of the downloaded ad settings. These stay on your device and are deleted when you delete the app. None of them identifies you.</p>
 <p>In the EEA, the UK and Switzerland, whether you accepted or declined personalized ads (section 4) is also stored on your device.</p>
 
 <h2>7. Sharing, processors, international transfer and sale</h2>
@@ -343,7 +345,7 @@
 <section class="lang" data-lang="ja">
 <h1>ArtStoryプライバシーポリシー</h1>
 
-<p><strong>施行日:</strong> 2026年12月17日<br /><strong>お問い合わせ:</strong> contact@nemofactory.co.kr</p>
+<p><strong>施行日:</strong> 2026年12月24日<br /><strong>お問い合わせ:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>ひとことで</strong><br />ArtStory（旧名 Weather Museum）には会員登録もログインもなく、氏名や連絡先などの個人情報をお預かりしません。位置情報・写真・連絡先にはアクセスしません。サブスクリプションに登録していない利用者には広告が表示され、広告ネットワークが何を読み取るかは第4条に記載しています。分析ツールはありません。</p>
 
@@ -374,6 +376,7 @@
 
 <h2>3. 決済・金貨・サブスクリプション</h2>
 <p>映像解説と美術館ツアーは、アプリ内の金貨で開きます。金貨パックとサブスクリプション（メンバー・キュレーター、月額・年額）は App Store・Google Play の決済でのみ行われ、カード番号などの決済情報は Apple・Google が直接受け取って処理します。当社は見ることも、受け取ることも、保管することもありません。</p>
+<p>サブスクリプションに登録していない利用者は、金貨の画面でリワード広告を見て金貨を受け取ることもできます。広告を最後まで見ると1回につき金貨1枚を受け取れ、1週間に3回までです。回数は毎週月曜日の0時（端末に設定されたタイムゾーン）に元に戻ります。この金貨も映像解説と美術館ツアーを開くために使い、映像解説を開く画面で広告を見た場合は、その解説を開くためにすぐ使われます。</p>
 <p>サブスクリプションは、期間終了の24時間前までに解約しない限り同じ期間で自動更新され、料金はストアのアカウントに請求されます。無料体験がある商品は、体験が終わる日に最初の料金が請求されます。解約は、iPhone では設定 → Apple アカウント → サブスクリプション、Android では Google Play → お支払いと定期購入 からいつでもできます。iPhone の利用規約は Apple の標準使用許諾契約（EULA）に従います。</p>
 <p>返金された決済で受け取った金貨と、その金貨で開いた解説は回収されます。</p>
 
@@ -391,7 +394,7 @@
 
 <h2>5. アプリが外部に送るリクエスト — すべて</h2>
 <ul>
-<li><strong>絵と解説の取得（Cloudflare）</strong> — 新しい絵・解説の一覧、選んだ言語の翻訳、絵のファイルを当社の配信元（museum-art.art-cdn.workers.dev、Cloudflare の静的ファイル）から受け取ります。受け取るだけで、利用者のいかなる値も送りません。同じ配信元に時刻だけを尋ねるリクエストを一度送り、サブスクリプションの金貨を正しい日付でお渡しするために使います。</li>
+<li><strong>絵と解説の取得（Cloudflare）</strong> — 新しい絵・解説の一覧、選んだ言語の翻訳、絵のファイルを当社の配信元（museum-art.art-cdn.workers.dev、Cloudflare の静的ファイル）から受け取ります。受け取るだけで、利用者のいかなる値も送りません。同じ配信元に時刻だけを尋ねるリクエストを一度送り、サブスクリプションの金貨を正しい日付でお渡しし、広告で金貨を受け取った回数を週ごとに数えるために使います。</li>
 <li><strong>バージョン確認 (Netlify)</strong> — アプリを開くとき、「いまのバージョンを使い続けてよいか」と広告設定（広告を急いで止める必要があるときに使う値）を記した小さなファイルを一つ読みます。読むだけで、利用者のいかなる値も送りません。</li>
 <li><strong>アプリのアップデート確認（Expo）</strong> — アプリを開くとき、新しい画面のアップデートがあるかを Expo のアップデートサーバーに問い合わせます。個人情報は含みません。</li>
 <li><strong>広告リクエスト</strong> — サブスクリプションに登録していない利用者は、広告ネットワークに接続して広告を受け取ります（第4条）。登録後は広告ネットワークに接続しません。</li>
@@ -401,7 +404,7 @@
 <p>上記のリクエストが届くサーバーの記録には、利用者の IP アドレスと接続時刻が残ることがあり、その記録は各社が自社のポリシーに従って取り扱います。絵の共有は、利用者が共有ボタンをタップしたときに端末の共有画面へ絵とアプリのリンクを渡すだけで、アプリが別途送るものはありません。</p>
 
 <h2>6. 端末にだけ保存されるもの</h2>
-<p>受け取った絵・解説の一覧と絵のファイル、金貨の台帳（購入した金貨・サブスクリプションの金貨・開いた解説）、サブスクリプションの段階、お気に入り、無料で読んだ記事、続きから見る位置、選んだ言語・字幕の大きさ・音楽・通知の設定、ホーム画面ウィジェットに表示する今日の絵、最後に受け取ったサーバーの時刻（サブスクリプションの金貨を正しい日付でお渡しするため）、アプリの評価をお願いした記録（初回起動日・お願いした回数・最後の日時）、広告不正を防ぐために残す広告タップの記録、受け取った広告設定の控えです。これらは端末の中にだけあり、アプリを削除すると一緒に消えます。利用者を特定できる値は含まれていません。</p>
+<p>受け取った絵・解説の一覧と絵のファイル、金貨の台帳（購入した金貨・サブスクリプションの金貨・広告で受け取った金貨・その週に広告で受け取った回数・開いた解説）、サブスクリプションの段階、お気に入り、無料で読んだ記事、続きから見る位置、選んだ言語・字幕の大きさ・音楽・通知の設定、ホーム画面ウィジェットに表示する今日の絵、最後に受け取ったサーバーの時刻（サブスクリプションの金貨を正しい日付でお渡しし、広告で金貨を受け取った回数を週ごとに数えるため）、アプリの評価をお願いした記録（初回起動日・お願いした回数・最後の日時）、広告不正を防ぐために残す広告タップの記録、受け取った広告設定の控えです。これらは端末の中にだけあり、アプリを削除すると一緒に消えます。利用者を特定できる値は含まれていません。</p>
 <p>欧州経済領域（EEA）・英国・スイスでは、パーソナライズ広告に同意したか拒否したか（第4条）も端末に保存されます。</p>
 
 <h2>7. 第三者提供・委託先・国外移転・販売</h2>
@@ -468,7 +471,7 @@
 <section class="lang" data-lang="zhHant">
 <h1>ArtStory 隱私權政策</h1>
 
-<p><strong>生效日期：</strong>2026年12月17日<br /><strong>聯絡方式：</strong>contact@nemofactory.co.kr</p>
+<p><strong>生效日期：</strong>2026年12月24日<br /><strong>聯絡方式：</strong>contact@nemofactory.co.kr</p>
 
 <p><strong>一句話摘要</strong><br />ArtStory（舊名 Weather Museum）沒有會員註冊也沒有登入，不會向你索取姓名、聯絡方式等個人資料。不會存取你的位置、照片或聯絡人。未訂閱的使用者會看到廣告，廣告聯播網會讀取哪些資料，寫在第 4 條。沒有分析工具。</p>
 
@@ -499,6 +502,7 @@
 
 <h2>3. 付款、金幣與訂閱</h2>
 <p>影片解說與美術館導覽以 App 內的金幣解鎖。金幣組合與訂閱（會員、策展人，月訂、年訂）只能透過 App Store 和 Google Play 付款，信用卡號碼等付款資訊由 Apple 和 Google 直接接收處理。我們不會看到、收到或保存。</p>
+<p>未訂閱的使用者也可以在金幣視窗觀看獎勵式廣告來取得金幣。每完整看完一次廣告可獲得 1 枚金幣，每週最多 3 次。次數在每週一 0 點（以裝置設定的時區為準）重新計算。這些金幣同樣用於解鎖影片解說與美術館導覽；若是在解鎖影片解說的視窗觀看廣告，金幣會立即用於解鎖該解說。</p>
 <p>訂閱若未在期間結束前 24 小時取消，會以相同期間自動續訂，費用向你的商店帳號收取。提供免費試用的方案，會在試用結束當天收取第一筆費用。你隨時可以取消：iPhone 在設定 → Apple 帳號 → 訂閱項目，Android 在 Google Play → 付款和訂閱。iPhone 的使用條款依 Apple 標準授權合約（EULA）辦理。</p>
 <p>以已退款的付款取得的金幣，以及用這些金幣解鎖的解說，將會被收回。</p>
 
@@ -516,7 +520,7 @@
 
 <h2>5. App 對外發出的請求——全部</h2>
 <ul>
-<li><strong>下載畫作與解說（Cloudflare）</strong>——從我們的畫作發布處（museum-art.art-cdn.workers.dev，Cloudflare 靜態檔案）下載新的畫作與解說清單、所選語言的翻譯，以及畫作檔案。只會下載，不會附帶你的任何資料。App 會向同一處發出一次只詢問目前時間的請求，用來在正確的日期發放訂閱金幣。</li>
+<li><strong>下載畫作與解說（Cloudflare）</strong>——從我們的畫作發布處（museum-art.art-cdn.workers.dev，Cloudflare 靜態檔案）下載新的畫作與解說清單、所選語言的翻譯，以及畫作檔案。只會下載，不會附帶你的任何資料。App 會向同一處發出一次只詢問目前時間的請求，用來在正確的日期發放訂閱金幣，並按週計算透過廣告取得金幣的次數。</li>
 <li><strong>版本確認（Netlify）</strong>——開啟 App 時，會讀取一個小檔案，上面記載「目前的版本是否可以繼續使用」以及廣告設定（需要緊急關閉廣告時使用的值）。只會讀取，不會附帶你的任何資料。</li>
 <li><strong>App 更新確認（Expo）</strong>——開啟 App 時，會向 Expo 更新伺服器詢問是否有新的畫面更新。不包含個人資料。</li>
 <li><strong>廣告請求</strong>——未訂閱的使用者會連線到廣告聯播網接收廣告（第 4 條）。訂閱之後，App 就不再連線到廣告聯播網。</li>
@@ -526,7 +530,7 @@
 <p>上述請求所連到的伺服器紀錄中，可能會留下你的 IP 位址與連線時間，這些紀錄由各公司依其政策處理。分享畫作時，只是在你點一下分享按鈕時，把畫作與 App 連結交給裝置的分享視窗，App 不會另外傳送任何東西。</p>
 
 <h2>6. 只儲存在裝置上的資料</h2>
-<p>下載的畫作與解說清單和畫作檔案、金幣帳本（購買的金幣、訂閱金幣、已解鎖的解說）、訂閱等級、收藏、免費閱讀過的文章、繼續觀看的位置、所選語言、字幕大小、音樂與通知設定，以及要顯示在主畫面小工具上的今日畫作、最近一次收到的伺服器時間（用於在正確的日期發放訂閱金幣）、請你為 App 評分的紀錄（首次啟動日期、請求次數、最近一次時間）、為防止廣告詐騙而保留的廣告點擊紀錄，以及已下載的廣告設定副本。這些資料只存在裝置中，刪除 App 時會一併刪除。其中不包含可識別你身分的值。</p>
+<p>下載的畫作與解說清單和畫作檔案、金幣帳本（購買的金幣、訂閱金幣、透過廣告取得的金幣、當週透過廣告取得金幣的次數、已解鎖的解說）、訂閱等級、收藏、免費閱讀過的文章、繼續觀看的位置、所選語言、字幕大小、音樂與通知設定，以及要顯示在主畫面小工具上的今日畫作、最近一次收到的伺服器時間（用於在正確的日期發放訂閱金幣，並按週計算透過廣告取得金幣的次數）、請你為 App 評分的紀錄（首次啟動日期、請求次數、最近一次時間）、為防止廣告詐騙而保留的廣告點擊紀錄，以及已下載的廣告設定副本。這些資料只存在裝置中，刪除 App 時會一併刪除。其中不包含可識別你身分的值。</p>
 <p>在歐洲經濟區（EEA）、英國與瑞士，你是否同意個人化廣告（第 4 條）也會儲存在裝置上。</p>
 
 <h2>7. 提供第三方、受託處理者、跨境傳輸、出售</h2>
@@ -593,7 +597,7 @@
 <section class="lang" data-lang="es">
 <h1>Política de privacidad de ArtStory</h1>
 
-<p><strong>Vigente desde:</strong> 17 de diciembre de 2026<br /><strong>Contacto:</strong> contact@nemofactory.co.kr</p>
+<p><strong>Vigente desde:</strong> 24 de diciembre de 2026<br /><strong>Contacto:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>En resumen</strong><br />ArtStory (antes Weather Museum) no tiene registro ni inicio de sesión, y no recopilamos información personal como tu nombre o tus datos de contacto. La app no accede a tu ubicación, tus fotos ni tus contactos. Los usuarios sin suscripción ven anuncios; la sección 4 explica lo que lee la red publicitaria. No hay herramientas de análisis.</p>
 
@@ -624,6 +628,7 @@
 
 <h2>3. Pagos, monedas y suscripciones</h2>
 <p>Los relatos en video y los recorridos por museos se desbloquean con monedas de la app. Los paquetes de monedas y las suscripciones (Member y Curator, mensuales o anuales) se pagan solo a través de App Store o Google Play. Los datos de pago, como el número de tarjeta, los gestionan directamente Apple y Google; nosotros nunca los vemos, recibimos ni guardamos.</p>
+<p>Los usuarios sin suscripción también pueden conseguir monedas viendo anuncios con recompensa en la ventana de monedas. Cada anuncio visto hasta el final da 1 moneda, hasta 3 veces por semana. El recuento se reinicia cada lunes a las 00:00, según la zona horaria de tu dispositivo. Estas monedas también sirven para desbloquear relatos en video y recorridos por museos; si ves el anuncio en la ventana para desbloquear un relato en video, la moneda se usa de inmediato para desbloquear ese relato.</p>
 <p>Las suscripciones se renuevan automáticamente por el mismo periodo, salvo que se cancelen al menos 24 horas antes de que termine el periodo, y se cobran a tu cuenta de la tienda. En los planes con prueba gratuita, el primer cobro se realiza cuando termina la prueba. Puedes cancelar en cualquier momento: en iPhone, en Ajustes → Cuenta de Apple → Suscripciones; en Android, en Google Play → Pagos y suscripciones. En iPhone se aplica el Contrato de Licencia de Usuario Final (EULA) estándar de Apple.</p>
 <p>Las monedas recibidas por una compra reembolsada, y los relatos desbloqueados con esas monedas, se retiran.</p>
 
@@ -641,7 +646,7 @@
 
 <h2>5. Todas las solicitudes que envía la app</h2>
 <ul>
-<li><strong>Pinturas y relatos (Cloudflare)</strong> — La app descarga la lista de pinturas y relatos, las traducciones del idioma que elegiste y los archivos de imagen desde nuestro servidor de arte (museum-art.art-cdn.workers.dev, archivos estáticos de Cloudflare). Son solo descargas; no se envía ninguno de tus datos. Una solicitud al mismo servidor pide solo la hora actual, para que las monedas de la suscripción se entreguen en la fecha correcta.</li>
+<li><strong>Pinturas y relatos (Cloudflare)</strong> — La app descarga la lista de pinturas y relatos, las traducciones del idioma que elegiste y los archivos de imagen desde nuestro servidor de arte (museum-art.art-cdn.workers.dev, archivos estáticos de Cloudflare). Son solo descargas; no se envía ninguno de tus datos. Una solicitud al mismo servidor pide solo la hora actual, para que las monedas de la suscripción se entreguen en la fecha correcta y las monedas conseguidas con anuncios se cuenten por semana.</li>
 <li><strong>Verificación de versión (Netlify)</strong> — Al iniciarse, la app lee un pequeño archivo que indica si la versión actual puede seguir funcionando y la configuración de anuncios (usada para desactivar los anuncios en caso de emergencia). Solo lee; no se envía ninguno de tus datos.</li>
 <li><strong>Verificación de actualizaciones de la app (Expo)</strong> — Al iniciarse, la app pregunta al servidor de actualizaciones de Expo si hay una nueva actualización de pantallas. No incluye información personal.</li>
 <li><strong>Solicitudes de anuncios</strong> — Los usuarios sin suscripción se conectan a la red publicitaria para recibir anuncios (sección 4). Después de suscribirte, la app ya no se conecta a la red publicitaria.</li>
@@ -651,7 +656,7 @@
 <p>Los servidores a los que llegan estas solicitudes pueden registrar tu dirección IP y la hora de acceso; cada proveedor trata esos registros según su propia política. Compartir una pintura solo entrega la imagen y un enlace a la app a la hoja de compartir de tu dispositivo cuando tocas Compartir; la app no envía nada más.</p>
 
 <h2>6. Datos guardados solo en tu dispositivo</h2>
-<p>La lista de pinturas y los archivos de imagen descargados, tu registro de monedas (monedas compradas, monedas de suscripción, relatos desbloqueados), el nivel de suscripción, los favoritos, las lecturas gratuitas, los puntos donde te quedaste, el idioma elegido, el tamaño de los subtítulos, los ajustes de música y notificaciones, la Pintura del Día para el widget de la pantalla de inicio, la última hora recibida del servidor (para que las monedas de suscripción lleguen en la fecha correcta), un registro de cuándo te pedimos que valoraras la app (fecha del primer inicio, número de peticiones, última vez), un registro de toques en anuncios que se guarda para evitar el fraude publicitario y una copia de los ajustes de anuncios descargados. Todo esto se queda en tu dispositivo y se elimina cuando borras la app. Nada de ello te identifica.</p>
+<p>La lista de pinturas y los archivos de imagen descargados, tu registro de monedas (monedas compradas, monedas de suscripción, monedas conseguidas con anuncios, cuántas veces las conseguiste esa semana, relatos desbloqueados), el nivel de suscripción, los favoritos, las lecturas gratuitas, los puntos donde te quedaste, el idioma elegido, el tamaño de los subtítulos, los ajustes de música y notificaciones, la Pintura del Día para el widget de la pantalla de inicio, la última hora recibida del servidor (para que las monedas de suscripción lleguen en la fecha correcta y las monedas conseguidas con anuncios se cuenten por semana), un registro de cuándo te pedimos que valoraras la app (fecha del primer inicio, número de peticiones, última vez), un registro de toques en anuncios que se guarda para evitar el fraude publicitario y una copia de los ajustes de anuncios descargados. Todo esto se queda en tu dispositivo y se elimina cuando borras la app. Nada de ello te identifica.</p>
 <p>En el EEE, el Reino Unido y Suiza, también se guarda en tu dispositivo si aceptaste o rechazaste los anuncios personalizados (sección 4).</p>
 
 <h2>7. Cesión a terceros, encargados del tratamiento, transferencia internacional y venta</h2>
@@ -718,7 +723,7 @@
 <section class="lang" data-lang="ptBR">
 <h1>Política de Privacidade do ArtStory</h1>
 
-<p><strong>Vigência:</strong> 17 de dezembro de 2026<br /><strong>Contato:</strong> contact@nemofactory.co.kr</p>
+<p><strong>Vigência:</strong> 24 de dezembro de 2026<br /><strong>Contato:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>Em resumo</strong><br />O ArtStory (antigo Weather Museum) não tem cadastro nem login, e não coletamos informações pessoais como seu nome ou contato. O app não acessa sua localização, suas fotos nem seus contatos. Usuários sem assinatura veem anúncios; a seção 4 explica o que a rede de anúncios lê. Não há ferramentas de análise.</p>
 
@@ -749,6 +754,7 @@
 
 <h2>3. Pagamentos, moedas e assinaturas</h2>
 <p>Histórias em vídeo e tours por museus são desbloqueados com moedas do app. Pacotes de moedas e assinaturas (Member e Curator, mensais ou anuais) são pagos somente pela App Store ou pelo Google Play. Dados de pagamento, como o número do cartão, são tratados diretamente pela Apple e pelo Google; nós nunca os vemos, recebemos ou armazenamos.</p>
+<p>Usuários sem assinatura também podem ganhar moedas assistindo a anúncios premiados na janela de moedas. Cada anúncio assistido até o fim dá 1 moeda, até 3 vezes por semana. A contagem é reiniciada toda segunda-feira à 0h00, no fuso horário do seu dispositivo. Essas moedas também servem para desbloquear histórias em vídeo e tours por museus; se você assistir ao anúncio na janela para desbloquear uma história em vídeo, a moeda é usada na hora para desbloquear essa história.</p>
 <p>As assinaturas são renovadas automaticamente pelo mesmo período, a menos que sejam canceladas pelo menos 24 horas antes do fim do período, e são cobradas na sua conta da loja. Nos planos com teste gratuito, a primeira cobrança é feita quando o teste termina. Você pode cancelar a qualquer momento — no iPhone, em Ajustes → Conta Apple → Assinaturas; no Android, em Google Play → Pagamentos e assinaturas. No iPhone, aplica-se o Contrato de Licença de Usuário Final (EULA) padrão da Apple.</p>
 <p>As moedas recebidas em uma compra reembolsada, e as histórias desbloqueadas com essas moedas, são retiradas.</p>
 
@@ -766,7 +772,7 @@
 
 <h2>5. Todas as solicitações que o app envia</h2>
 <ul>
-<li><strong>Pinturas e histórias (Cloudflare)</strong> — O app baixa a lista de pinturas e histórias, as traduções do idioma escolhido e os arquivos de imagem do nosso servidor de arte (museum-art.art-cdn.workers.dev, arquivos estáticos da Cloudflare). São apenas downloads; nenhum dado seu é enviado. Uma solicitação ao mesmo servidor pede apenas a hora atual, para que as moedas da assinatura sejam entregues na data certa.</li>
+<li><strong>Pinturas e histórias (Cloudflare)</strong> — O app baixa a lista de pinturas e histórias, as traduções do idioma escolhido e os arquivos de imagem do nosso servidor de arte (museum-art.art-cdn.workers.dev, arquivos estáticos da Cloudflare). São apenas downloads; nenhum dado seu é enviado. Uma solicitação ao mesmo servidor pede apenas a hora atual, para que as moedas da assinatura sejam entregues na data certa e as moedas ganhas com anúncios sejam contadas por semana.</li>
 <li><strong>Verificação de versão (Netlify)</strong> — Ao iniciar, o app lê um pequeno arquivo que informa se a versão atual pode continuar funcionando e as configurações de anúncios (usadas para desligar os anúncios em caso de emergência). Ele apenas lê; nenhum dado seu é enviado.</li>
 <li><strong>Verificação de atualização do app (Expo)</strong> — Ao iniciar, o app pergunta ao servidor de atualizações da Expo se há uma nova atualização de telas disponível. Nenhuma informação pessoal é incluída.</li>
 <li><strong>Solicitações de anúncios</strong> — Usuários sem assinatura se conectam à rede de anúncios para receber anúncios (seção 4). Depois que você assina, o app não se conecta mais à rede de anúncios.</li>
@@ -776,7 +782,7 @@
 <p>Os servidores alcançados por essas solicitações podem registrar seu endereço IP e o horário de acesso; cada provedor trata esses registros conforme sua própria política. Compartilhar uma pintura apenas entrega a imagem e um link do app à janela de compartilhamento do seu aparelho quando você toca em Compartilhar; o app não envia mais nada.</p>
 
 <h2>6. Dados salvos só no seu aparelho</h2>
-<p>A lista de pinturas e os arquivos de imagem baixados, seu registro de moedas (moedas compradas, moedas de assinatura, histórias desbloqueadas), o nível de assinatura, os favoritos, as leituras gratuitas, os pontos onde você parou, o idioma escolhido, o tamanho da legenda, as configurações de música e notificações, e a Pintura do Dia para o widget da tela de início, o último horário recebido do servidor (para que as moedas de assinatura cheguem na data certa), um registro de quando pedimos que você avaliasse o app (data da primeira abertura, número de pedidos, última vez), um registro de toques em anúncios mantido para prevenir fraude publicitária e uma cópia das configurações de anúncios baixadas. Esses dados ficam no seu aparelho e são apagados quando você exclui o app. Nenhum deles identifica você.</p>
+<p>A lista de pinturas e os arquivos de imagem baixados, seu registro de moedas (moedas compradas, moedas de assinatura, moedas ganhas com anúncios, quantas vezes você as ganhou naquela semana, histórias desbloqueadas), o nível de assinatura, os favoritos, as leituras gratuitas, os pontos onde você parou, o idioma escolhido, o tamanho da legenda, as configurações de música e notificações, e a Pintura do Dia para o widget da tela de início, o último horário recebido do servidor (para que as moedas de assinatura cheguem na data certa e as moedas ganhas com anúncios sejam contadas por semana), um registro de quando pedimos que você avaliasse o app (data da primeira abertura, número de pedidos, última vez), um registro de toques em anúncios mantido para prevenir fraude publicitária e uma cópia das configurações de anúncios baixadas. Esses dados ficam no seu aparelho e são apagados quando você exclui o app. Nenhum deles identifica você.</p>
 <p>No EEE, no Reino Unido e na Suíça, também fica salvo no seu aparelho se você aceitou ou recusou os anúncios personalizados (seção 4).</p>
 
 <h2>7. Compartilhamento com terceiros, operadores, transferência internacional e venda</h2>
@@ -843,7 +849,7 @@
 <section class="lang" data-lang="fr">
 <h1>Politique de confidentialité d’ArtStory</h1>
 
-<p><strong>Date d’entrée en vigueur :</strong> 17 décembre 2026<br /><strong>Contact :</strong> contact@nemofactory.co.kr</p>
+<p><strong>Date d’entrée en vigueur :</strong> 24 décembre 2026<br /><strong>Contact :</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>En bref</strong><br />ArtStory (anciennement Weather Museum) n’a ni inscription ni connexion, et nous ne collectons aucune donnée personnelle comme votre nom ou vos coordonnées. L’app n’accède ni à votre position, ni à vos photos, ni à vos contacts. Les utilisateurs sans abonnement voient des publicités ; la section 4 explique ce que lit le réseau publicitaire. Il n’y a aucun outil d’analyse.</p>
 
@@ -874,6 +880,7 @@
 
 <h2>3. Paiements, pièces et abonnements</h2>
 <p>Les récits vidéo et les visites de musées se débloquent avec des pièces dans l’app. Les packs de pièces et les abonnements (Member et Curator, mensuels ou annuels) se paient uniquement via l’App Store ou Google Play. Les informations de paiement, comme le numéro de carte, sont traitées directement par Apple et Google ; nous ne les voyons, ne les recevons ni ne les conservons jamais.</p>
+<p>Les utilisateurs sans abonnement peuvent aussi obtenir des pièces en regardant des publicités avec récompense dans la fenêtre des pièces. Chaque publicité regardée jusqu’au bout donne 1 pièce, jusqu’à 3 fois par semaine. Le compteur est remis à zéro chaque lundi à 0 h 00, selon le fuseau horaire de votre appareil. Ces pièces servent aussi à débloquer les récits vidéo et les visites de musées ; si vous regardez la publicité dans la fenêtre de déblocage d’un récit vidéo, la pièce est aussitôt utilisée pour débloquer ce récit.</p>
 <p>Les abonnements se renouvellent automatiquement pour la même durée, sauf résiliation au moins 24 heures avant la fin de la période, et sont facturés sur votre compte de la boutique. Pour les formules avec essai gratuit, le premier prélèvement a lieu à la fin de l’essai. Vous pouvez résilier à tout moment — sur iPhone dans Réglages → Compte Apple → Abonnements, sur Android dans Google Play → Paiements et abonnements. Sur iPhone, le Contrat de licence d’utilisateur final (EULA) standard d’Apple s’applique.</p>
 <p>Les pièces reçues lors d’un achat remboursé, ainsi que les récits débloqués avec ces pièces, sont retirés.</p>
 
@@ -891,7 +898,7 @@
 
 <h2>5. Toutes les requêtes envoyées par l’app</h2>
 <ul>
-<li><strong>Tableaux et récits (Cloudflare)</strong> — L’app télécharge la liste des tableaux et des récits, les traductions dans la langue choisie et les fichiers d’images depuis notre hébergement d’œuvres (museum-art.art-cdn.workers.dev, fichiers statiques Cloudflare). Ce sont uniquement des téléchargements ; aucune de vos données n’est envoyée. Une requête vers le même hébergement demande seulement l’heure actuelle, afin que les pièces d’abonnement soient attribuées à la bonne date.</li>
+<li><strong>Tableaux et récits (Cloudflare)</strong> — L’app télécharge la liste des tableaux et des récits, les traductions dans la langue choisie et les fichiers d’images depuis notre hébergement d’œuvres (museum-art.art-cdn.workers.dev, fichiers statiques Cloudflare). Ce sont uniquement des téléchargements ; aucune de vos données n’est envoyée. Une requête vers le même hébergement demande seulement l’heure actuelle, afin que les pièces d’abonnement soient attribuées à la bonne date et que les pièces obtenues grâce aux publicités soient comptées par semaine.</li>
 <li><strong>Vérification de version (Netlify)</strong> — Au démarrage, l’app lit un petit fichier indiquant si la version actuelle peut continuer à fonctionner, ainsi que les réglages publicitaires (utilisés pour couper les publicités en cas d’urgence). Elle ne fait que lire ; aucune de vos données n’est envoyée.</li>
 <li><strong>Vérification des mises à jour de l’app (Expo)</strong> — Au démarrage, l’app demande au serveur de mises à jour d’Expo si une nouvelle mise à jour des écrans est disponible. Aucune donnée personnelle n’est incluse.</li>
 <li><strong>Requêtes publicitaires</strong> — Les utilisateurs sans abonnement se connectent au réseau publicitaire pour recevoir des publicités (section 4). Une fois abonné, l’app ne se connecte plus au réseau publicitaire.</li>
@@ -901,7 +908,7 @@
 <p>Les serveurs atteints par ces requêtes peuvent enregistrer votre adresse IP et l’heure d’accès ; chaque fournisseur traite ces journaux selon sa propre politique. Partager un tableau ne fait que transmettre l’image et un lien vers l’app à la feuille de partage de votre appareil lorsque vous touchez Partager ; l’app n’envoie rien d’autre.</p>
 
 <h2>6. Données enregistrées uniquement sur votre appareil</h2>
-<p>La liste des tableaux et les fichiers d’images téléchargés, votre registre de pièces (pièces achetées, pièces d’abonnement, récits débloqués), le niveau d’abonnement, les favoris, les lectures gratuites, les points de reprise, la langue choisie, la taille des sous-titres, les réglages de musique et de notifications, le Tableau du jour pour le widget de l’écran d’accueil, la dernière heure reçue du serveur (pour que les pièces d’abonnement arrivent à la bonne date), une trace du moment où nous vous avons demandé de noter l’app (date du premier lancement, nombre de demandes, dernière fois), une trace des touches sur les publicités conservée pour prévenir la fraude publicitaire, et une copie des réglages publicitaires téléchargés. Ces données restent sur votre appareil et sont supprimées lorsque vous supprimez l’app. Aucune d’entre elles ne vous identifie.</p>
+<p>La liste des tableaux et les fichiers d’images téléchargés, votre registre de pièces (pièces achetées, pièces d’abonnement, pièces obtenues grâce aux publicités, nombre de fois où vous en avez obtenu ainsi dans la semaine, récits débloqués), le niveau d’abonnement, les favoris, les lectures gratuites, les points de reprise, la langue choisie, la taille des sous-titres, les réglages de musique et de notifications, le Tableau du jour pour le widget de l’écran d’accueil, la dernière heure reçue du serveur (pour que les pièces d’abonnement arrivent à la bonne date et que les pièces obtenues grâce aux publicités soient comptées par semaine), une trace du moment où nous vous avons demandé de noter l’app (date du premier lancement, nombre de demandes, dernière fois), une trace des touches sur les publicités conservée pour prévenir la fraude publicitaire, et une copie des réglages publicitaires téléchargés. Ces données restent sur votre appareil et sont supprimées lorsque vous supprimez l’app. Aucune d’entre elles ne vous identifie.</p>
 <p>Dans l’EEE, au Royaume-Uni et en Suisse, votre acceptation ou votre refus des publicités personnalisées (section 4) est également enregistré sur votre appareil.</p>
 
 <h2>7. Communication à des tiers, sous-traitants, transfert international et vente</h2>
@@ -968,7 +975,7 @@
 <section class="lang" data-lang="id">
 <h1>Kebijakan Privasi ArtStory</h1>
 
-<p><strong>Berlaku sejak:</strong> 17 Desember 2026<br /><strong>Kontak:</strong> contact@nemofactory.co.kr</p>
+<p><strong>Berlaku sejak:</strong> 24 Desember 2026<br /><strong>Kontak:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>Ringkasnya</strong><br />ArtStory (sebelumnya Weather Museum) tidak memiliki pendaftaran maupun login, dan kami tidak mengumpulkan informasi pribadi seperti nama atau kontak Anda. Aplikasi tidak mengakses lokasi, foto, atau kontak Anda. Pengguna tanpa langganan melihat iklan; bagian 4 menjelaskan apa yang dibaca jaringan iklan. Tidak ada alat analitik.</p>
 
@@ -999,6 +1006,7 @@
 
 <h2>3. Pembayaran, koin, dan langganan</h2>
 <p>Kisah video dan tur museum dibuka dengan koin di dalam aplikasi. Paket koin dan langganan (Member dan Curator, bulanan atau tahunan) hanya dibayar melalui App Store atau Google Play. Detail pembayaran seperti nomor kartu ditangani langsung oleh Apple dan Google; kami tidak pernah melihat, menerima, atau menyimpannya.</p>
+<p>Pengguna tanpa langganan juga dapat memperoleh koin dengan menonton iklan berhadiah di jendela koin. Setiap iklan yang ditonton sampai selesai memberikan 1 koin, maksimal 3 kali seminggu. Hitungan dimulai ulang setiap hari Senin pukul 00.00 menurut zona waktu perangkat Anda. Koin ini juga digunakan untuk membuka kisah video dan tur museum; jika Anda menonton iklan di jendela untuk membuka sebuah kisah video, koin langsung digunakan untuk membuka kisah tersebut.</p>
 <p>Langganan diperpanjang otomatis untuk periode yang sama kecuali dibatalkan paling lambat 24 jam sebelum periode berakhir, dan ditagihkan ke akun toko Anda. Untuk paket dengan uji coba gratis, tagihan pertama dikenakan saat uji coba berakhir. Anda dapat membatalkan kapan saja — di iPhone melalui Pengaturan → Akun Apple → Langganan, di Android melalui Google Play → Pembayaran &amp; langganan. Di iPhone, berlaku Perjanjian Lisensi Pengguna Akhir (EULA) Standar Apple.</p>
 <p>Koin yang diterima dari pembelian yang dikembalikan dananya, beserta kisah yang dibuka dengan koin tersebut, akan ditarik kembali.</p>
 
@@ -1016,7 +1024,7 @@
 
 <h2>5. Semua permintaan yang dikirim aplikasi</h2>
 <ul>
-<li><strong>Lukisan dan kisah (Cloudflare)</strong> — Aplikasi mengunduh daftar lukisan dan kisah, terjemahan untuk bahasa yang Anda pilih, dan file gambar dari host karya seni kami (museum-art.art-cdn.workers.dev, file statis Cloudflare). Ini hanya unduhan; tidak ada data Anda yang dikirim. Satu permintaan ke host yang sama hanya menanyakan waktu saat ini, agar koin langganan diberikan pada tanggal yang tepat.</li>
+<li><strong>Lukisan dan kisah (Cloudflare)</strong> — Aplikasi mengunduh daftar lukisan dan kisah, terjemahan untuk bahasa yang Anda pilih, dan file gambar dari host karya seni kami (museum-art.art-cdn.workers.dev, file statis Cloudflare). Ini hanya unduhan; tidak ada data Anda yang dikirim. Satu permintaan ke host yang sama hanya menanyakan waktu saat ini, agar koin langganan diberikan pada tanggal yang tepat dan koin dari iklan dihitung per minggu.</li>
 <li><strong>Pemeriksaan versi (Netlify)</strong> — Saat aplikasi dimulai, aplikasi membaca satu file kecil yang menyatakan apakah versi saat ini boleh tetap berjalan, serta pengaturan iklan (digunakan untuk mematikan iklan dalam keadaan darurat). Aplikasi hanya membaca; tidak ada data Anda yang dikirim.</li>
 <li><strong>Pemeriksaan pembaruan aplikasi (Expo)</strong> — Saat aplikasi dimulai, aplikasi menanyakan ke server pembaruan Expo apakah ada pembaruan layar baru. Tidak ada informasi pribadi yang disertakan.</li>
 <li><strong>Permintaan iklan</strong> — Pengguna tanpa langganan terhubung ke jaringan iklan untuk menerima iklan (bagian 4). Setelah Anda berlangganan, aplikasi tidak lagi terhubung ke jaringan iklan.</li>
@@ -1026,7 +1034,7 @@
 <p>Server yang dituju permintaan-permintaan ini dapat mencatat alamat IP dan waktu akses Anda; setiap penyedia menangani catatan tersebut sesuai kebijakannya sendiri. Membagikan lukisan hanya menyerahkan gambar dan tautan aplikasi ke lembar berbagi perangkat Anda saat Anda mengetuk Bagikan; aplikasi tidak mengirim apa pun selain itu.</p>
 
 <h2>6. Data yang hanya disimpan di perangkat Anda</h2>
-<p>Daftar lukisan dan file gambar yang diunduh, buku koin Anda (koin yang dibeli, koin langganan, kisah yang dibuka), tingkat langganan, favorit, bacaan gratis, posisi lanjut menonton, bahasa pilihan, ukuran teks, pengaturan musik dan notifikasi, Lukisan Hari Ini untuk widget layar utama, waktu server terakhir yang diterima (agar koin langganan tiba pada tanggal yang tepat), catatan kapan kami meminta Anda menilai aplikasi (tanggal peluncuran pertama, jumlah permintaan, terakhir kali), catatan ketukan iklan yang disimpan untuk mencegah penipuan iklan, serta salinan pengaturan iklan yang diunduh. Semua ini tetap di perangkat Anda dan terhapus saat Anda menghapus aplikasi. Tidak ada yang dapat mengidentifikasi Anda.</p>
+<p>Daftar lukisan dan file gambar yang diunduh, buku koin Anda (koin yang dibeli, koin langganan, koin dari iklan, berapa kali Anda memperolehnya pada minggu itu, kisah yang dibuka), tingkat langganan, favorit, bacaan gratis, posisi lanjut menonton, bahasa pilihan, ukuran teks, pengaturan musik dan notifikasi, Lukisan Hari Ini untuk widget layar utama, waktu server terakhir yang diterima (agar koin langganan tiba pada tanggal yang tepat dan koin dari iklan dihitung per minggu), catatan kapan kami meminta Anda menilai aplikasi (tanggal peluncuran pertama, jumlah permintaan, terakhir kali), catatan ketukan iklan yang disimpan untuk mencegah penipuan iklan, serta salinan pengaturan iklan yang diunduh. Semua ini tetap di perangkat Anda dan terhapus saat Anda menghapus aplikasi. Tidak ada yang dapat mengidentifikasi Anda.</p>
 <p>Di EEA, Inggris, dan Swiss, pilihan Anda untuk menyetujui atau menolak iklan yang dipersonalisasi (bagian 4) juga disimpan di perangkat Anda.</p>
 
 <h2>7. Pemberian kepada pihak ketiga, pemroses, transfer ke luar negeri, penjualan</h2>
@@ -1093,7 +1101,7 @@
 <section class="lang" data-lang="ms">
 <h1>Dasar Privasi ArtStory</h1>
 
-<p><strong>Berkuat kuasa:</strong> 17 Disember 2026<br /><strong>Hubungi:</strong> contact@nemofactory.co.kr</p>
+<p><strong>Berkuat kuasa:</strong> 24 Disember 2026<br /><strong>Hubungi:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>Secara ringkas</strong><br />ArtStory (dahulunya Weather Museum) tiada pendaftaran dan tiada log masuk, dan kami tidak mengumpul maklumat peribadi seperti nama atau butiran hubungan anda. Apl tidak mengakses lokasi, foto atau kenalan anda. Pengguna tanpa langganan melihat iklan; seksyen 4 menerangkan apa yang dibaca oleh rangkaian iklan. Tiada alat analitik.</p>
 
@@ -1124,6 +1132,7 @@
 
 <h2>3. Pembayaran, syiling dan langganan</h2>
 <p>Kisah video dan lawatan muzium dibuka dengan syiling dalam apl. Pek syiling dan langganan (Member dan Curator, bulanan atau tahunan) dibayar hanya melalui App Store atau Google Play. Butiran pembayaran seperti nombor kad dikendalikan terus oleh Apple dan Google; kami tidak pernah melihat, menerima atau menyimpannya.</p>
+<p>Pengguna tanpa langganan juga boleh memperoleh syiling dengan menonton iklan berganjaran dalam tetingkap syiling. Setiap iklan yang ditonton hingga tamat memberikan 1 syiling, sehingga 3 kali seminggu. Kiraan bermula semula setiap hari Isnin pada pukul 00:00 mengikut zon waktu peranti anda. Syiling ini juga digunakan untuk membuka kisah video dan lawatan muzium; jika anda menonton iklan dalam tetingkap untuk membuka sesuatu kisah video, syiling itu terus digunakan untuk membuka kisah tersebut.</p>
 <p>Langganan diperbaharui secara automatik bagi tempoh yang sama melainkan dibatalkan sekurang-kurangnya 24 jam sebelum tempoh tamat, dan dicaj ke akaun kedai anda. Bagi pelan dengan percubaan percuma, caj pertama dibuat apabila percubaan tamat. Anda boleh membatalkan pada bila-bila masa — pada iPhone di Tetapan → Akaun Apple → Langganan, pada Android di Google Play → Pembayaran &amp; langganan. Pada iPhone, Perjanjian Lesen Pengguna Akhir (EULA) Standard Apple terpakai.</p>
 <p>Syiling yang diterima daripada pembelian yang dibayar balik, dan kisah yang dibuka dengan syiling tersebut, akan ditarik balik.</p>
 
@@ -1141,7 +1150,7 @@
 
 <h2>5. Semua permintaan yang dihantar oleh apl</h2>
 <ul>
-<li><strong>Lukisan dan kisah (Cloudflare)</strong> — Apl memuat turun senarai lukisan dan kisah, terjemahan bagi bahasa pilihan anda, dan fail imej daripada hos karya seni kami (museum-art.art-cdn.workers.dev, fail statik Cloudflare). Ini hanya muat turun; tiada data anda dihantar. Satu permintaan ke hos yang sama hanya bertanya waktu semasa, supaya syiling langganan diberikan pada tarikh yang betul.</li>
+<li><strong>Lukisan dan kisah (Cloudflare)</strong> — Apl memuat turun senarai lukisan dan kisah, terjemahan bagi bahasa pilihan anda, dan fail imej daripada hos karya seni kami (museum-art.art-cdn.workers.dev, fail statik Cloudflare). Ini hanya muat turun; tiada data anda dihantar. Satu permintaan ke hos yang sama hanya bertanya waktu semasa, supaya syiling langganan diberikan pada tarikh yang betul dan syiling daripada iklan dikira mengikut minggu.</li>
 <li><strong>Semakan versi (Netlify)</strong> — Apabila apl dimulakan, ia membaca satu fail kecil yang menyatakan sama ada versi semasa boleh terus berjalan, serta tetapan iklan (digunakan untuk mematikan iklan dalam kecemasan). Ia hanya membaca; tiada data anda dihantar.</li>
 <li><strong>Semakan kemas kini apl (Expo)</strong> — Apabila apl dimulakan, ia bertanya kepada pelayan kemas kini Expo sama ada kemas kini skrin baharu tersedia. Tiada maklumat peribadi disertakan.</li>
 <li><strong>Permintaan iklan</strong> — Pengguna tanpa langganan bersambung ke rangkaian iklan untuk menerima iklan (seksyen 4). Selepas anda melanggan, apl tidak lagi bersambung ke rangkaian iklan.</li>
@@ -1151,7 +1160,7 @@
 <p>Pelayan yang dicapai oleh permintaan ini mungkin merekodkan alamat IP dan masa akses anda; setiap penyedia mengendalikan log tersebut di bawah dasarnya sendiri. Berkongsi lukisan hanya menyerahkan imej dan pautan apl kepada helaian kongsi peranti anda apabila anda mengetik Kongsi; apl tidak menghantar apa-apa lagi.</p>
 
 <h2>6. Data yang disimpan pada peranti anda sahaja</h2>
-<p>Senarai lukisan dan fail imej yang dimuat turun, lejar syiling anda (syiling yang dibeli, syiling langganan, kisah yang dibuka), peringkat langganan, kegemaran, bacaan percuma, kedudukan sambung tonton, bahasa pilihan, saiz sari kata, tetapan muzik dan pemberitahuan, Lukisan Hari Ini untuk widget skrin utama, masa pelayan terakhir yang diterima (supaya syiling langganan tiba pada tarikh yang betul), rekod bila kami meminta anda menilai apl (tarikh pelancaran pertama, bilangan permintaan, kali terakhir), rekod ketikan iklan yang disimpan untuk mencegah penipuan iklan, serta salinan tetapan iklan yang dimuat turun. Semua ini kekal pada peranti anda dan dipadam apabila anda memadam apl. Tiada satu pun yang mengenal pasti anda.</p>
+<p>Senarai lukisan dan fail imej yang dimuat turun, lejar syiling anda (syiling yang dibeli, syiling langganan, syiling daripada iklan, berapa kali anda memperolehnya pada minggu itu, kisah yang dibuka), peringkat langganan, kegemaran, bacaan percuma, kedudukan sambung tonton, bahasa pilihan, saiz sari kata, tetapan muzik dan pemberitahuan, Lukisan Hari Ini untuk widget skrin utama, masa pelayan terakhir yang diterima (supaya syiling langganan tiba pada tarikh yang betul dan syiling daripada iklan dikira mengikut minggu), rekod bila kami meminta anda menilai apl (tarikh pelancaran pertama, bilangan permintaan, kali terakhir), rekod ketikan iklan yang disimpan untuk mencegah penipuan iklan, serta salinan tetapan iklan yang dimuat turun. Semua ini kekal pada peranti anda dan dipadam apabila anda memadam apl. Tiada satu pun yang mengenal pasti anda.</p>
 <p>Di EEA, UK dan Switzerland, sama ada anda bersetuju atau menolak iklan yang diperibadikan (seksyen 4) juga disimpan pada peranti anda.</p>
 
 <h2>7. Pemberian kepada pihak ketiga, pemproses, pemindahan ke luar negara, penjualan</h2>
@@ -1218,7 +1227,7 @@
 <section class="lang" data-lang="vi">
 <h1>Chính sách quyền riêng tư của ArtStory</h1>
 
-<p><strong>Ngày hiệu lực:</strong> 17 tháng 12 năm 2026<br /><strong>Liên hệ:</strong> contact@nemofactory.co.kr</p>
+<p><strong>Ngày hiệu lực:</strong> 24 tháng 12 năm 2026<br /><strong>Liên hệ:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>Tóm tắt một dòng</strong><br />ArtStory (tên cũ Weather Museum) không có đăng ký hay đăng nhập, và không yêu cầu thông tin cá nhân như tên hay thông tin liên hệ của bạn. Ứng dụng không truy cập vị trí, ảnh hay danh bạ của bạn. Người dùng chưa đăng ký gói sẽ thấy quảng cáo; mạng quảng cáo đọc những gì được nêu ở mục 4. Không có công cụ phân tích.</p>
 
@@ -1249,6 +1258,7 @@
 
 <h2>3. Thanh toán, xu và gói đăng ký</h2>
 <p>Video thuyết minh và chuyến tham quan bảo tàng được mở bằng xu trong ứng dụng. Gói xu và gói đăng ký (Thành viên và Giám tuyển, theo tháng hoặc theo năm) chỉ được thanh toán qua App Store hoặc Google Play. Thông tin thanh toán như số thẻ do Apple và Google trực tiếp nhận và xử lý; chúng tôi không thấy, không nhận và không lưu giữ.</p>
+<p>Người dùng chưa đăng ký gói cũng có thể nhận xu bằng cách xem quảng cáo có thưởng trong cửa sổ xu. Mỗi quảng cáo được xem đến hết cho 1 xu, tối đa 3 lần mỗi tuần. Số lần được tính lại vào 00:00 thứ Hai hằng tuần theo múi giờ của thiết bị. Số xu này cũng được dùng để mở video thuyết minh và chuyến tham quan bảo tàng; nếu bạn xem quảng cáo trong cửa sổ mở một video thuyết minh, xu sẽ được dùng ngay để mở video đó.</p>
 <p>Gói đăng ký tự động gia hạn với cùng thời hạn trừ khi được huỷ ít nhất 24 giờ trước khi kỳ hiện tại kết thúc, và được tính phí vào tài khoản cửa hàng của bạn. Với các gói có dùng thử miễn phí, khoản phí đầu tiên được tính vào ngày kết thúc dùng thử. Bạn có thể huỷ bất cứ lúc nào — trên iPhone tại Cài đặt → Tài khoản Apple → Đăng ký, trên Android tại Google Play → Thanh toán và gói thuê bao. Trên iPhone, Thoả thuận cấp phép người dùng cuối tiêu chuẩn của Apple (EULA) được áp dụng.</p>
 <p>Xu nhận được từ khoản thanh toán đã hoàn tiền, cùng các bài thuyết minh đã mở bằng số xu đó, sẽ bị thu hồi.</p>
 
@@ -1266,7 +1276,7 @@
 
 <h2>5. Mọi yêu cầu mà ứng dụng gửi ra ngoài</h2>
 <ul>
-<li><strong>Tải tranh và bài thuyết minh (Cloudflare)</strong> — Ứng dụng tải danh sách tranh và bài thuyết minh mới, bản dịch theo ngôn ngữ bạn chọn, và tệp tranh từ nơi phân phối tranh của chúng tôi (museum-art.art-cdn.workers.dev, tệp tĩnh trên Cloudflare). Chỉ tải về; không gửi kèm bất kỳ dữ liệu nào của bạn. Ứng dụng gửi một yêu cầu tới cùng nơi đó chỉ để hỏi giờ hiện tại, nhằm trao xu của gói đăng ký đúng ngày.</li>
+<li><strong>Tải tranh và bài thuyết minh (Cloudflare)</strong> — Ứng dụng tải danh sách tranh và bài thuyết minh mới, bản dịch theo ngôn ngữ bạn chọn, và tệp tranh từ nơi phân phối tranh của chúng tôi (museum-art.art-cdn.workers.dev, tệp tĩnh trên Cloudflare). Chỉ tải về; không gửi kèm bất kỳ dữ liệu nào của bạn. Ứng dụng gửi một yêu cầu tới cùng nơi đó chỉ để hỏi giờ hiện tại, nhằm trao xu của gói đăng ký đúng ngày và đếm số lần nhận xu từ quảng cáo theo tuần.</li>
 <li><strong>Kiểm tra phiên bản (Netlify)</strong> — Khi mở ứng dụng, ứng dụng đọc một tệp nhỏ ghi "phiên bản hiện tại có được tiếp tục dùng hay không" và cài đặt quảng cáo (giá trị dùng khi cần tắt quảng cáo khẩn cấp). Chỉ đọc; không gửi kèm bất kỳ dữ liệu nào của bạn.</li>
 <li><strong>Kiểm tra cập nhật ứng dụng (Expo)</strong> — Khi mở ứng dụng, ứng dụng hỏi máy chủ cập nhật của Expo xem có bản cập nhật màn hình mới không. Không kèm thông tin cá nhân.</li>
 <li><strong>Yêu cầu quảng cáo</strong> — Người dùng chưa đăng ký gói kết nối với mạng quảng cáo để nhận quảng cáo (mục 4). Sau khi bạn đăng ký, ứng dụng không còn kết nối với mạng quảng cáo.</li>
@@ -1276,7 +1286,7 @@
 <p>Máy chủ mà các yêu cầu trên tới có thể ghi lại địa chỉ IP và thời điểm truy cập của bạn; mỗi nhà cung cấp xử lý các bản ghi đó theo chính sách riêng. Việc chia sẻ tranh chỉ là chuyển ảnh và liên kết ứng dụng tới bảng chia sẻ của thiết bị khi bạn chạm nút Chia sẻ; ứng dụng không gửi gì khác.</p>
 
 <h2>6. Những gì chỉ lưu trên thiết bị</h2>
-<p>Danh sách tranh và bài thuyết minh đã tải cùng tệp tranh, sổ xu (xu đã mua, xu từ gói đăng ký, bài thuyết minh đã mở), cấp gói đăng ký, mục yêu thích, bài đã đọc miễn phí, vị trí xem tiếp, ngôn ngữ đã chọn, cỡ phụ đề, cài đặt nhạc và thông báo, và Bức tranh hôm nay cho tiện ích màn hình chính, thời gian máy chủ nhận được gần nhất (để xu từ gói đăng ký được cấp đúng ngày), bản ghi về lần chúng tôi đề nghị bạn đánh giá ứng dụng (ngày mở lần đầu, số lần đề nghị, lần gần nhất), bản ghi các lần chạm quảng cáo được giữ để phòng chống gian lận quảng cáo, và bản sao cài đặt quảng cáo đã tải về. Những dữ liệu này chỉ nằm trên thiết bị và bị xoá cùng khi bạn xoá ứng dụng. Không có giá trị nào trong đó nhận dạng được bạn.</p>
+<p>Danh sách tranh và bài thuyết minh đã tải cùng tệp tranh, sổ xu (xu đã mua, xu từ gói đăng ký, xu nhận từ quảng cáo, số lần nhận xu từ quảng cáo trong tuần đó, bài thuyết minh đã mở), cấp gói đăng ký, mục yêu thích, bài đã đọc miễn phí, vị trí xem tiếp, ngôn ngữ đã chọn, cỡ phụ đề, cài đặt nhạc và thông báo, và Bức tranh hôm nay cho tiện ích màn hình chính, thời gian máy chủ nhận được gần nhất (để xu từ gói đăng ký được cấp đúng ngày và số lần nhận xu từ quảng cáo được đếm theo tuần), bản ghi về lần chúng tôi đề nghị bạn đánh giá ứng dụng (ngày mở lần đầu, số lần đề nghị, lần gần nhất), bản ghi các lần chạm quảng cáo được giữ để phòng chống gian lận quảng cáo, và bản sao cài đặt quảng cáo đã tải về. Những dữ liệu này chỉ nằm trên thiết bị và bị xoá cùng khi bạn xoá ứng dụng. Không có giá trị nào trong đó nhận dạng được bạn.</p>
 <p>Tại EEA, Vương quốc Anh và Thụy Sĩ, việc bạn đã đồng ý hay từ chối quảng cáo được cá nhân hoá (mục 4) cũng được lưu trên thiết bị.</p>
 
 <h2>7. Cung cấp cho bên thứ ba, bên xử lý, chuyển ra nước ngoài, bán</h2>
@@ -1343,7 +1353,7 @@
 <section class="lang" data-lang="th">
 <h1>นโยบายความเป็นส่วนตัวของ ArtStory</h1>
 
-<p><strong>มีผลบังคับใช้:</strong> 17 ธันวาคม 2026<br /><strong>ติดต่อ:</strong> contact@nemofactory.co.kr</p>
+<p><strong>มีผลบังคับใช้:</strong> 24 ธันวาคม 2026<br /><strong>ติดต่อ:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>สรุปสั้น ๆ</strong><br />ArtStory (ชื่อเดิม Weather Museum) ไม่มีการสมัครสมาชิกและไม่มีการเข้าสู่ระบบ และไม่ขอข้อมูลส่วนบุคคลอย่างชื่อหรือช่องทางติดต่อของคุณ แอปไม่เข้าถึงตำแหน่ง รูปภาพ หรือรายชื่อติดต่อของคุณ ผู้ใช้ที่ไม่ได้สมัครสมาชิกรายเดือนหรือรายปีจะเห็นโฆษณา ส่วนสิ่งที่เครือข่ายโฆษณาอ่านไปได้เขียนไว้ในข้อ 4 ไม่มีเครื่องมือวิเคราะห์</p>
 
@@ -1374,6 +1384,7 @@
 
 <h2>3. การชำระเงิน เหรียญ และการสมัครสมาชิก</h2>
 <p>วิดีโอบรรยายและทัวร์พิพิธภัณฑ์ปลดล็อกด้วยเหรียญในแอป แพ็กเหรียญและการสมัครสมาชิก (สมาชิก และภัณฑารักษ์ แบบรายเดือนหรือรายปี) ชำระได้ผ่าน App Store หรือ Google Play เท่านั้น ข้อมูลการชำระเงินอย่างหมายเลขบัตรจะได้รับและดำเนินการโดย Apple และ Google โดยตรง เราไม่เห็น ไม่ได้รับ และไม่เก็บข้อมูลเหล่านั้น</p>
+<p>ผู้ใช้ที่ไม่ได้สมัครสมาชิกยังรับเหรียญได้ด้วยการดูโฆษณาแบบให้รางวัลในหน้าต่างเหรียญ เมื่อดูโฆษณาจนจบจะได้รับครั้งละ 1 เหรียญ สูงสุด 3 ครั้งต่อสัปดาห์ จำนวนครั้งจะเริ่มนับใหม่ทุกวันจันทร์ เวลา 00:00 น. ตามเขตเวลาของอุปกรณ์ เหรียญเหล่านี้ใช้ปลดล็อกวิดีโอบรรยายและทัวร์พิพิธภัณฑ์ได้เช่นกัน และหากคุณดูโฆษณาในหน้าต่างสำหรับปลดล็อกวิดีโอบรรยาย เหรียญจะถูกใช้ปลดล็อกวิดีโอนั้นทันที</p>
 <p>การสมัครสมาชิกจะต่ออายุอัตโนมัติในระยะเวลาเท่าเดิม เว้นแต่จะยกเลิกอย่างน้อย 24 ชั่วโมงก่อนสิ้นสุดรอบ และจะเรียกเก็บเงินจากบัญชีสโตร์ของคุณ สำหรับแพ็กเกจที่มีช่วงทดลองใช้ฟรี จะเรียกเก็บเงินครั้งแรกในวันที่ช่วงทดลองใช้สิ้นสุด คุณยกเลิกได้ทุกเมื่อ บน iPhone ที่ การตั้งค่า → บัญชี Apple → การสมัครใช้งาน บน Android ที่ Google Play → การชำระเงินและการสมัครใช้บริการ บน iPhone จะใช้ข้อตกลงสิทธิ์การใช้งานสำหรับผู้ใช้ปลายทางมาตรฐานของ Apple (EULA)</p>
 <p>เหรียญที่ได้รับจากการชำระเงินที่ได้รับเงินคืนแล้ว และบทบรรยายที่ปลดล็อกด้วยเหรียญเหล่านั้น จะถูกเรียกคืน</p>
 
@@ -1391,7 +1402,7 @@
 
 <h2>5. คำขอทั้งหมดที่แอปส่งออกไป</h2>
 <ul>
-<li><strong>การดาวน์โหลดภาพวาดและบทบรรยาย (Cloudflare)</strong> — แอปดาวน์โหลดรายการภาพวาดและบทบรรยายใหม่ คำแปลในภาษาที่คุณเลือก และไฟล์ภาพวาด จากแหล่งเผยแพร่ภาพวาดของเรา (museum-art.art-cdn.workers.dev, ไฟล์แบบสแตติกบน Cloudflare) เป็นการดาวน์โหลดเท่านั้น ไม่มีการส่งข้อมูลใด ๆ ของคุณไป แอปส่งคำขอหนึ่งครั้งไปยังแหล่งเดียวกันเพื่อถามเพียงเวลาปัจจุบัน เพื่อให้เหรียญของการสมัครสมาชิกตรงตามวันที่</li>
+<li><strong>การดาวน์โหลดภาพวาดและบทบรรยาย (Cloudflare)</strong> — แอปดาวน์โหลดรายการภาพวาดและบทบรรยายใหม่ คำแปลในภาษาที่คุณเลือก และไฟล์ภาพวาด จากแหล่งเผยแพร่ภาพวาดของเรา (museum-art.art-cdn.workers.dev, ไฟล์แบบสแตติกบน Cloudflare) เป็นการดาวน์โหลดเท่านั้น ไม่มีการส่งข้อมูลใด ๆ ของคุณไป แอปส่งคำขอหนึ่งครั้งไปยังแหล่งเดียวกันเพื่อถามเพียงเวลาปัจจุบัน เพื่อให้เหรียญของการสมัครสมาชิกตรงตามวันที่ และเพื่อนับจำนวนครั้งที่ได้รับเหรียญจากโฆษณาเป็นรายสัปดาห์</li>
 <li><strong>การตรวจสอบเวอร์ชัน (Netlify)</strong> — เมื่อเปิดแอป แอปจะอ่านไฟล์เล็ก ๆ หนึ่งไฟล์ที่ระบุว่า "เวอร์ชันปัจจุบันใช้งานต่อได้หรือไม่" และการตั้งค่าโฆษณา (ค่าที่ใช้เมื่อต้องปิดโฆษณาอย่างเร่งด่วน) เป็นการอ่านเท่านั้น ไม่มีการส่งข้อมูลใด ๆ ของคุณไป</li>
 <li><strong>การตรวจสอบอัปเดตแอป (Expo)</strong> — เมื่อเปิดแอป แอปจะถามเซิร์ฟเวอร์อัปเดตของ Expo ว่ามีอัปเดตหน้าจอใหม่หรือไม่ ไม่มีข้อมูลส่วนบุคคลรวมอยู่ด้วย</li>
 <li><strong>คำขอโฆษณา</strong> — ผู้ใช้ที่ไม่ได้สมัครสมาชิกจะเชื่อมต่อกับเครือข่ายโฆษณาเพื่อรับโฆษณา (ข้อ 4) หลังจากสมัครสมาชิกแล้ว แอปจะไม่เชื่อมต่อกับเครือข่ายโฆษณาอีก</li>
@@ -1401,7 +1412,7 @@
 <p>บันทึกของเซิร์ฟเวอร์ที่คำขอข้างต้นไปถึงอาจมีที่อยู่ IP และเวลาที่เชื่อมต่อของคุณ ซึ่งผู้ให้บริการแต่ละรายจะจัดการตามนโยบายของตน การแชร์ภาพวาดเป็นเพียงการส่งภาพและลิงก์แอปไปยังหน้าต่างแชร์ของอุปกรณ์เมื่อคุณแตะปุ่มแชร์ แอปไม่ได้ส่งสิ่งใดเพิ่มเติม</p>
 
 <h2>6. สิ่งที่เก็บไว้ในอุปกรณ์เท่านั้น</h2>
-<p>รายการภาพวาดและบทบรรยายที่ดาวน์โหลดไว้และไฟล์ภาพวาด สมุดบัญชีเหรียญ (เหรียญที่ซื้อ เหรียญจากการสมัครสมาชิก บทบรรยายที่ปลดล็อกแล้ว) ระดับการสมัครสมาชิก รายการโปรด บทความที่อ่านฟรีแล้ว ตำแหน่งที่ดูค้างไว้ ภาษาที่เลือก ขนาดคำบรรยาย การตั้งค่าเพลงและการแจ้งเตือน และภาพวาดของวันนี้สำหรับวิดเจ็ตหน้าจอโฮม เวลาเซิร์ฟเวอร์ล่าสุดที่ได้รับ (เพื่อให้เหรียญจากการสมัครสมาชิกมาถึงในวันที่ถูกต้อง) บันทึกว่าเราขอให้คุณให้คะแนนแอปเมื่อใด (วันที่เปิดครั้งแรก จำนวนครั้งที่ขอ ครั้งล่าสุด) บันทึกการแตะโฆษณาที่เก็บไว้เพื่อป้องกันการทุจริตโฆษณา และสำเนาการตั้งค่าโฆษณาที่ดาวน์โหลดไว้ ข้อมูลเหล่านี้อยู่ในอุปกรณ์เท่านั้น และจะถูกลบไปพร้อมกันเมื่อลบแอป ไม่มีค่าใดที่ระบุตัวคุณได้</p>
+<p>รายการภาพวาดและบทบรรยายที่ดาวน์โหลดไว้และไฟล์ภาพวาด สมุดบัญชีเหรียญ (เหรียญที่ซื้อ เหรียญจากการสมัครสมาชิก เหรียญที่ได้จากโฆษณา จำนวนครั้งที่ได้รับเหรียญจากโฆษณาในสัปดาห์นั้น บทบรรยายที่ปลดล็อกแล้ว) ระดับการสมัครสมาชิก รายการโปรด บทความที่อ่านฟรีแล้ว ตำแหน่งที่ดูค้างไว้ ภาษาที่เลือก ขนาดคำบรรยาย การตั้งค่าเพลงและการแจ้งเตือน และภาพวาดของวันนี้สำหรับวิดเจ็ตหน้าจอโฮม เวลาเซิร์ฟเวอร์ล่าสุดที่ได้รับ (เพื่อให้เหรียญจากการสมัครสมาชิกมาถึงในวันที่ถูกต้อง และเพื่อนับจำนวนครั้งที่ได้รับเหรียญจากโฆษณาเป็นรายสัปดาห์) บันทึกว่าเราขอให้คุณให้คะแนนแอปเมื่อใด (วันที่เปิดครั้งแรก จำนวนครั้งที่ขอ ครั้งล่าสุด) บันทึกการแตะโฆษณาที่เก็บไว้เพื่อป้องกันการทุจริตโฆษณา และสำเนาการตั้งค่าโฆษณาที่ดาวน์โหลดไว้ ข้อมูลเหล่านี้อยู่ในอุปกรณ์เท่านั้น และจะถูกลบไปพร้อมกันเมื่อลบแอป ไม่มีค่าใดที่ระบุตัวคุณได้</p>
 <p>ในเขตเศรษฐกิจยุโรป (EEA) สหราชอาณาจักร และสวิตเซอร์แลนด์ จะเก็บไว้ในอุปกรณ์ด้วยว่าคุณยอมรับหรือปฏิเสธโฆษณาที่ปรับให้เหมาะกับคุณ (ข้อ 4)</p>
 
 <h2>7. การให้ข้อมูลแก่บุคคลที่สาม ผู้ประมวลผลข้อมูล การโอนไปต่างประเทศ และการขาย</h2>
@@ -1468,7 +1479,7 @@
 <section class="lang" data-lang="hi">
 <h1>ArtStory गोपनीयता नीति</h1>
 
-<p><strong>प्रभावी तिथि:</strong> 17 दिसंबर 2026<br /><strong>संपर्क:</strong> contact@nemofactory.co.kr</p>
+<p><strong>प्रभावी तिथि:</strong> 24 दिसंबर 2026<br /><strong>संपर्क:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>संक्षेप में</strong><br />ArtStory (पहले का नाम Weather Museum) में न साइन-अप है, न लॉगिन, और हम आपका नाम या संपर्क जैसी कोई व्यक्तिगत जानकारी एकत्र नहीं करते। ऐप आपके स्थान, फ़ोटो या संपर्कों तक नहीं पहुँचता। जिन उपयोगकर्ताओं के पास सब्सक्रिप्शन नहीं है, उन्हें विज्ञापन दिखते हैं; विज्ञापन नेटवर्क क्या पढ़ता है, यह खंड 4 में लिखा है। कोई एनालिटिक्स टूल नहीं है।</p>
 
@@ -1499,6 +1510,7 @@
 
 <h2>3. भुगतान, सिक्के और सब्सक्रिप्शन</h2>
 <p>वीडियो कहानियाँ और संग्रहालय टूर ऐप के सिक्कों से खोले जाते हैं। सिक्कों के पैक और सब्सक्रिप्शन (मेंबर और क्यूरेटर, मासिक या वार्षिक) का भुगतान केवल App Store या Google Play के ज़रिए होता है। कार्ड नंबर जैसी भुगतान जानकारी Apple और Google सीधे संभालते हैं; हम इसे न कभी देखते हैं, न प्राप्त करते हैं, न रखते हैं।</p>
+<p>जिन उपयोगकर्ताओं के पास सब्सक्रिप्शन नहीं है, वे सिक्कों की विंडो में रिवॉर्ड विज्ञापन देखकर भी सिक्के पा सकते हैं। अंत तक देखे गए हर विज्ञापन पर 1 सिक्का मिलता है, हफ़्ते में ज़्यादा से ज़्यादा 3 बार। यह गिनती हर सोमवार 00:00 बजे, आपके डिवाइस के समय क्षेत्र के अनुसार, फिर से शुरू होती है। ये सिक्के भी वीडियो कहानियाँ और संग्रहालय टूर खोलने के काम आते हैं; अगर आप किसी वीडियो कहानी को खोलने वाली विंडो में विज्ञापन देखते हैं, तो सिक्का तुरंत उसी कहानी को खोलने में इस्तेमाल हो जाता है।</p>
 <p>सब्सक्रिप्शन अवधि ख़त्म होने से कम से कम 24 घंटे पहले रद्द न किया जाए, तो उसी अवधि के लिए अपने-आप नवीनीकृत होता है, और शुल्क आपके स्टोर खाते से लिया जाता है। जिन प्लान में मुफ़्त ट्रायल है, उनमें पहला शुल्क ट्रायल ख़त्म होने पर लिया जाता है। आप इसे कभी भी रद्द कर सकते हैं — iPhone पर सेटिंग्ज़ → Apple खाता → सब्सक्रिप्शन में, और Android पर Google Play → पेमेंट और सदस्यताएं में। iPhone पर Apple का मानक अंतिम उपयोगकर्ता लाइसेंस अनुबंध (EULA) लागू होता है।</p>
 <p>रिफ़ंड की गई ख़रीदारी से मिले सिक्के, और उन सिक्कों से खोली गई कहानियाँ, वापस ले ली जाती हैं।</p>
 
@@ -1516,7 +1528,7 @@
 
 <h2>5. ऐप द्वारा भेजे जाने वाले सभी अनुरोध</h2>
 <ul>
-<li><strong>चित्र और कहानियाँ (Cloudflare)</strong> — ऐप चित्रों और कहानियों की सूची, आपकी चुनी भाषा के अनुवाद, और चित्र फ़ाइलें हमारे आर्ट होस्ट (museum-art.art-cdn.workers.dev, Cloudflare स्थिर फ़ाइलें) से डाउनलोड करता है। ये केवल डाउनलोड हैं; आपका कोई भी डेटा नहीं भेजा जाता। उसी होस्ट को भेजा जाने वाला एक अनुरोध केवल मौजूदा समय पूछता है, ताकि सब्सक्रिप्शन के सिक्के सही तारीख़ पर दिए जा सकें।</li>
+<li><strong>चित्र और कहानियाँ (Cloudflare)</strong> — ऐप चित्रों और कहानियों की सूची, आपकी चुनी भाषा के अनुवाद, और चित्र फ़ाइलें हमारे आर्ट होस्ट (museum-art.art-cdn.workers.dev, Cloudflare स्थिर फ़ाइलें) से डाउनलोड करता है। ये केवल डाउनलोड हैं; आपका कोई भी डेटा नहीं भेजा जाता। उसी होस्ट को भेजा जाने वाला एक अनुरोध केवल मौजूदा समय पूछता है, ताकि सब्सक्रिप्शन के सिक्के सही तारीख़ पर दिए जा सकें और विज्ञापनों से मिले सिक्कों की गिनती हफ़्ते के हिसाब से हो सके।</li>
 <li><strong>वर्ज़न जाँच (Netlify)</strong> — ऐप शुरू होने पर यह एक छोटी फ़ाइल पढ़ता है, जिसमें लिखा होता है कि मौजूदा वर्ज़न चलता रह सकता है या नहीं, और विज्ञापन सेटिंग (आपात स्थिति में विज्ञापन बंद करने के लिए इस्तेमाल)। यह केवल पढ़ता है; आपका कोई भी डेटा नहीं भेजा जाता।</li>
 <li><strong>ऐप अपडेट जाँच (Expo)</strong> — ऐप शुरू होने पर यह Expo के अपडेट सर्वर से पूछता है कि कोई नया स्क्रीन अपडेट उपलब्ध है या नहीं। इसमें कोई व्यक्तिगत जानकारी नहीं होती।</li>
 <li><strong>विज्ञापन अनुरोध</strong> — जिन उपयोगकर्ताओं के पास सब्सक्रिप्शन नहीं है, वे विज्ञापन पाने के लिए विज्ञापन नेटवर्क से जुड़ते हैं (खंड 4)। सब्सक्राइब करने के बाद ऐप विज्ञापन नेटवर्क से नहीं जुड़ता।</li>
@@ -1526,7 +1538,7 @@
 <p>जिन सर्वरों तक ये अनुरोध पहुँचते हैं, वे आपका IP पता और पहुँच का समय लॉग कर सकते हैं; हर प्रदाता इन लॉग को अपनी नीति के अनुसार संभालता है। किसी चित्र को साझा करने पर, जब आप साझा करें पर टैप करते हैं, तो केवल चित्र और ऐप का लिंक आपके डिवाइस की शेयर शीट को दिया जाता है; ऐप और कुछ नहीं भेजता।</p>
 
 <h2>6. केवल आपके डिवाइस पर सहेजा जाने वाला डेटा</h2>
-<p>डाउनलोड की गई चित्र सूची और चित्र फ़ाइलें, आपका सिक्कों का खाता (ख़रीदे गए सिक्के, सब्सक्रिप्शन के सिक्के, खोली गई कहानियाँ), सब्सक्रिप्शन स्तर, पसंदीदा, मुफ़्त में पढ़ी गई सामग्री, आगे देखने की जगहें, चुनी गई भाषा, कैप्शन का आकार, संगीत और सूचना सेटिंग्ज़, होम स्क्रीन विजेट के लिए आज का चित्र, सर्वर से मिला आख़िरी समय (ताकि सब्सक्रिप्शन के सिक्के सही तारीख़ पर मिलें), हमने आपसे ऐप को रेटिंग देने को कब कहा इसका रिकॉर्ड (पहली बार खोलने की तारीख़, कितनी बार कहा, आख़िरी बार), विज्ञापन धोखाधड़ी रोकने के लिए रखा गया विज्ञापन-टैप का रिकॉर्ड, और डाउनलोड की गई विज्ञापन सेटिंग की एक प्रति। ये आपके डिवाइस पर ही रहते हैं और ऐप हटाने पर मिट जाते हैं। इनमें से कोई भी आपकी पहचान नहीं करता।</p>
+<p>डाउनलोड की गई चित्र सूची और चित्र फ़ाइलें, आपका सिक्कों का खाता (ख़रीदे गए सिक्के, सब्सक्रिप्शन के सिक्के, विज्ञापनों से मिले सिक्के, उस हफ़्ते विज्ञापनों से कितनी बार सिक्के मिले, खोली गई कहानियाँ), सब्सक्रिप्शन स्तर, पसंदीदा, मुफ़्त में पढ़ी गई सामग्री, आगे देखने की जगहें, चुनी गई भाषा, कैप्शन का आकार, संगीत और सूचना सेटिंग्ज़, होम स्क्रीन विजेट के लिए आज का चित्र, सर्वर से मिला आख़िरी समय (ताकि सब्सक्रिप्शन के सिक्के सही तारीख़ पर मिलें और विज्ञापनों से मिले सिक्कों की गिनती हफ़्ते के हिसाब से हो), हमने आपसे ऐप को रेटिंग देने को कब कहा इसका रिकॉर्ड (पहली बार खोलने की तारीख़, कितनी बार कहा, आख़िरी बार), विज्ञापन धोखाधड़ी रोकने के लिए रखा गया विज्ञापन-टैप का रिकॉर्ड, और डाउनलोड की गई विज्ञापन सेटिंग की एक प्रति। ये आपके डिवाइस पर ही रहते हैं और ऐप हटाने पर मिट जाते हैं। इनमें से कोई भी आपकी पहचान नहीं करता।</p>
 <p>EEA, यूके और स्विट्ज़रलैंड में, आपने वैयक्तिकृत विज्ञापनों को स्वीकार किया या अस्वीकार (खंड 4), यह भी आपके डिवाइस पर सहेजा जाता है।</p>
 
 <h2>7. साझाकरण, प्रोसेसर, अंतरराष्ट्रीय स्थानांतरण और बिक्री</h2>
@@ -1593,7 +1605,7 @@
 <section class="lang" data-lang="ar" dir="rtl">
 <h1>سياسة الخصوصية لتطبيق ArtStory</h1>
 
-<p><strong>تاريخ السريان:</strong> 17 ديسمبر 2026<br /><strong>التواصل:</strong> contact@nemofactory.co.kr</p>
+<p><strong>تاريخ السريان:</strong> 24 ديسمبر 2026<br /><strong>التواصل:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>باختصار</strong><br />لا يتطلب ArtStory (المعروف سابقًا باسم Weather Museum) تسجيلًا ولا تسجيل دخول، ولا نجمع معلومات شخصية مثل اسمك أو بيانات التواصل معك. لا يصل التطبيق إلى موقعك أو صورك أو جهات اتصالك. تظهر الإعلانات للمستخدمين غير المشتركين، ويوضّح القسم 4 ما تقرؤه شبكة الإعلانات. لا توجد أدوات تحليلات.</p>
 
@@ -1624,6 +1636,7 @@
 
 <h2>3. المدفوعات والعملات الذهبية والاشتراكات</h2>
 <p>تُفتح قصص الفيديو وجولات المتاحف بالعملات الذهبية داخل التطبيق. لا يتم الدفع لحزم العملات والاشتراكات (العضو والقيّم، شهريًا أو سنويًا) إلا عبر App Store أو Google Play. تتولى Apple وGoogle مباشرةً بيانات الدفع مثل أرقام البطاقات، ونحن لا نراها ولا نتلقاها ولا نحتفظ بها أبدًا.</p>
+<p>يمكن للمستخدمين غير المشتركين أيضًا الحصول على العملات الذهبية بمشاهدة إعلانات بمكافأة في نافذة العملات. كل إعلان تشاهده حتى نهايته يمنحك عملة واحدة، بحد أقصى 3 مرات في الأسبوع. ويُعاد احتساب عدد المرات كل يوم اثنين عند الساعة 00:00 حسب المنطقة الزمنية لجهازك. تُستخدم هذه العملات أيضًا لفتح قصص الفيديو وجولات المتاحف؛ وإذا شاهدت الإعلان في نافذة فتح إحدى قصص الفيديو، تُستخدم العملة فورًا لفتح تلك القصة.</p>
 <p>تتجدد الاشتراكات تلقائيًا للمدة نفسها ما لم تُلغَ قبل انتهاء المدة بـ 24 ساعة على الأقل، وتُحصَّل الرسوم من حسابك في المتجر. في الخطط التي تتضمن تجربة مجانية، تُحصَّل أول رسوم عند انتهاء التجربة. يمكنك الإلغاء في أي وقت — على iPhone من الإعدادات ← حساب Apple ← الاشتراكات، وعلى Android من Google Play ← الدفعات والاشتراكات. على iPhone تسري اتفاقية ترخيص المستخدم النهائي القياسية من Apple (EULA).</p>
 <p>تُسترَد العملات الذهبية التي حصلت عليها من عملية شراء مُستردّة، وكذلك القصص التي فُتحت بتلك العملات.</p>
 
@@ -1641,7 +1654,7 @@
 
 <h2>5. كل الطلبات التي يرسلها التطبيق</h2>
 <ul>
-<li><strong>اللوحات والقصص (Cloudflare)</strong> — ينزّل التطبيق قائمة اللوحات والقصص، والترجمات للغة التي اخترتها، وملفات الصور من مضيف الأعمال الفنية لدينا (museum-art.art-cdn.workers.dev، ملفات ثابتة على Cloudflare). هذه تنزيلات فقط، ولا تُرسَل أي من بياناتك. وهناك طلب واحد إلى المضيف نفسه يسأل عن الوقت الحالي فقط، كي تُمنح عملات الاشتراك في التاريخ الصحيح.</li>
+<li><strong>اللوحات والقصص (Cloudflare)</strong> — ينزّل التطبيق قائمة اللوحات والقصص، والترجمات للغة التي اخترتها، وملفات الصور من مضيف الأعمال الفنية لدينا (museum-art.art-cdn.workers.dev، ملفات ثابتة على Cloudflare). هذه تنزيلات فقط، ولا تُرسَل أي من بياناتك. وهناك طلب واحد إلى المضيف نفسه يسأل عن الوقت الحالي فقط، كي تُمنح عملات الاشتراك في التاريخ الصحيح وتُحتسب العملات التي تحصل عليها من الإعلانات أسبوعيًا.</li>
 <li><strong>التحقق من الإصدار (Netlify)</strong> — عند بدء التطبيق يقرأ ملفًا صغيرًا واحدًا يذكر ما إذا كان الإصدار الحالي يمكنه الاستمرار في العمل، إلى جانب إعدادات الإعلانات (تُستخدم لإيقاف الإعلانات في حالات الطوارئ). يُقرأ فقط، ولا تُرسَل أي من بياناتك.</li>
 <li><strong>التحقق من تحديثات التطبيق (Expo)</strong> — عند بدء التطبيق يسأل خادم تحديثات Expo عمّا إذا كان هناك تحديث جديد للشاشات. لا يتضمن أي معلومات شخصية.</li>
 <li><strong>طلبات الإعلانات</strong> — يتصل المستخدمون غير المشتركين بشبكة الإعلانات لتلقي الإعلانات (القسم 4). وبعد الاشتراك لا يتصل التطبيق بشبكة الإعلانات.</li>
@@ -1651,7 +1664,7 @@
 <p>قد تسجّل الخوادم التي تصلها هذه الطلبات عنوان IP الخاص بك ووقت الوصول، ويتعامل كل مزوّد مع هذه السجلات وفق سياسته الخاصة. مشاركة لوحة لا تفعل سوى تسليم الصورة ورابط التطبيق إلى ورقة المشاركة في جهازك عند النقر على «مشاركة»، ولا يرسل التطبيق أي شيء آخر.</p>
 
 <h2>6. البيانات المحفوظة على جهازك فقط</h2>
-<p>قائمة اللوحات المنزَّلة وملفات الصور، وسجل عملاتك (العملات المشتراة، وعملات الاشتراك، والقصص المفتوحة)، ومستوى الاشتراك، والمفضّلات، وما قرأته مجانًا، ومواضع الاستئناف، واللغة المختارة، وحجم الترجمة النصية، وإعدادات الموسيقى والإشعارات، ولوحة اليوم لأداة الشاشة الرئيسية، وآخر وقت استلمناه من الخادم (حتى تصل عملات الاشتراك في التاريخ الصحيح)، وسجل بالمرات التي طلبنا فيها منك تقييم التطبيق (تاريخ أول تشغيل وعدد الطلبات وآخر مرة)، وسجل بالنقرات على الإعلانات يُحفظ لمنع الاحتيال الإعلاني، ونسخة من إعدادات الإعلانات المنزَّلة. تبقى هذه على جهازك وتُحذف عند حذف التطبيق. ولا يكشف أيٌّ منها هويتك.</p>
+<p>قائمة اللوحات المنزَّلة وملفات الصور، وسجل عملاتك (العملات المشتراة، وعملات الاشتراك، والعملات التي حصلت عليها من الإعلانات، وعدد مرات حصولك عليها في ذلك الأسبوع، والقصص المفتوحة)، ومستوى الاشتراك، والمفضّلات، وما قرأته مجانًا، ومواضع الاستئناف، واللغة المختارة، وحجم الترجمة النصية، وإعدادات الموسيقى والإشعارات، ولوحة اليوم لأداة الشاشة الرئيسية، وآخر وقت استلمناه من الخادم (حتى تصل عملات الاشتراك في التاريخ الصحيح وتُحتسب العملات التي تحصل عليها من الإعلانات أسبوعيًا)، وسجل بالمرات التي طلبنا فيها منك تقييم التطبيق (تاريخ أول تشغيل وعدد الطلبات وآخر مرة)، وسجل بالنقرات على الإعلانات يُحفظ لمنع الاحتيال الإعلاني، ونسخة من إعدادات الإعلانات المنزَّلة. تبقى هذه على جهازك وتُحذف عند حذف التطبيق. ولا يكشف أيٌّ منها هويتك.</p>
 <p>في المنطقة الاقتصادية الأوروبية (EEA) والمملكة المتحدة وسويسرا، يُحفَظ على جهازك أيضًا ما إذا كنت قد وافقت على الإعلانات المخصّصة أو رفضتها (القسم 4).</p>
 
 <h2>7. المشاركة والمعالِجون والنقل الدولي والبيع</h2>
@@ -1718,7 +1731,7 @@
 <section class="lang" data-lang="zhHans">
 <h1>ArtStory 隐私政策</h1>
 
-<p><strong>生效日期：</strong>2026年12月17日<br /><strong>联系方式：</strong>contact@nemofactory.co.kr</p>
+<p><strong>生效日期：</strong>2026年12月24日<br /><strong>联系方式：</strong>contact@nemofactory.co.kr</p>
 
 <p><strong>一句话概要</strong><br />ArtStory（旧名 Weather Museum）没有注册也没有登录，不会向你索取姓名、联系方式等个人信息。不会访问你的位置、照片或通讯录。未订阅的用户会看到广告，广告网络会读取哪些信息，写在第 4 条。没有分析工具。</p>
 
@@ -1749,6 +1762,7 @@
 
 <h2>3. 支付、金币与订阅</h2>
 <p>视频解说和美术馆导览用应用内的金币解锁。金币礼包和订阅（会员、策展人，按月、按年）只能通过 App Store 和 Google Play 支付，银行卡号等支付信息由 Apple 和 Google 直接接收处理。我们不会看到、接收或保存。</p>
+<p>未订阅的用户也可以在金币窗口观看激励广告来获得金币。每完整看完一次广告可获得 1 枚金币，每周最多 3 次。次数在每周一 0 点（以设备设置的时区为准）重新计算。这些金币同样用于解锁视频解说和美术馆导览；如果是在解锁视频解说的窗口观看广告，金币会立即用于解锁该解说。</p>
 <p>订阅如未在周期结束前 24 小时取消，会按相同周期自动续订，费用从你的商店账号扣取。提供免费试用的方案，会在试用结束当天收取第一笔费用。你可以随时取消：iPhone 在设置 → Apple 账户 → 订阅，Android 在 Google Play → 付款和订阅。iPhone 的使用条款依照 Apple 标准许可协议（EULA）执行。</p>
 <p>通过已退款的付款获得的金币，以及用这些金币解锁的解说，将被收回。</p>
 
@@ -1766,7 +1780,7 @@
 
 <h2>5. 应用对外发出的请求——全部</h2>
 <ul>
-<li><strong>下载画作与解说（Cloudflare）</strong>——从我们的画作分发处（museum-art.art-cdn.workers.dev，Cloudflare 静态文件）下载新的画作与解说列表、所选语言的翻译，以及画作文件。只下载，不附带你的任何数据。应用会向同一处发出一次只询问当前时间的请求，用来在正确的日期发放订阅金币。</li>
+<li><strong>下载画作与解说（Cloudflare）</strong>——从我们的画作分发处（museum-art.art-cdn.workers.dev，Cloudflare 静态文件）下载新的画作与解说列表、所选语言的翻译，以及画作文件。只下载，不附带你的任何数据。应用会向同一处发出一次只询问当前时间的请求，用来在正确的日期发放订阅金币，并按周统计通过广告获得金币的次数。</li>
 <li><strong>版本确认（Netlify）</strong>——打开应用时，会读取一个小文件，里面记录了「当前版本是否可以继续使用」以及广告设置（需要紧急关闭广告时使用的值）。只读取，不附带你的任何数据。</li>
 <li><strong>应用更新确认（Expo）</strong>——打开应用时，会向 Expo 更新服务器询问是否有新的界面更新。不包含个人信息。</li>
 <li><strong>广告请求</strong>——未订阅的用户会连接广告网络接收广告（第 4 条）。订阅之后，应用不再连接广告网络。</li>
@@ -1776,7 +1790,7 @@
 <p>上述请求所到达的服务器记录中，可能会留下你的 IP 地址和访问时间，这些记录由各公司按其政策处理。分享画作时，只是在你点按分享按钮时，把画作和应用链接交给设备的分享面板，应用不会另外发送任何东西。</p>
 
 <h2>6. 只保存在设备上的数据</h2>
-<p>下载的画作与解说列表和画作文件、金币账本（购买的金币、订阅金币、已解锁的解说）、订阅等级、收藏、免费读过的文章、继续观看的位置、所选语言、字幕大小、音乐和通知设置，以及要显示在主屏幕小组件上的今日画作、最近一次收到的服务器时间（用于在正确的日期发放订阅金币）、请你评分的记录（首次启动日期、请求次数、最近一次时间）、为防止广告欺诈而保留的广告点击记录，以及已下载的广告设置副本。这些数据只存在于设备中，删除应用时会一并删除。其中不包含能识别你身份的值。</p>
+<p>下载的画作与解说列表和画作文件、金币账本（购买的金币、订阅金币、通过广告获得的金币、当周通过广告获得金币的次数、已解锁的解说）、订阅等级、收藏、免费读过的文章、继续观看的位置、所选语言、字幕大小、音乐和通知设置，以及要显示在主屏幕小组件上的今日画作、最近一次收到的服务器时间（用于在正确的日期发放订阅金币，并按周统计通过广告获得金币的次数）、请你评分的记录（首次启动日期、请求次数、最近一次时间）、为防止广告欺诈而保留的广告点击记录，以及已下载的广告设置副本。这些数据只存在于设备中，删除应用时会一并删除。其中不包含能识别你身份的值。</p>
 <p>在欧洲经济区（EEA）、英国和瑞士，你是否同意个性化广告（第 4 条）也会保存在设备上。</p>
 
 <h2>7. 向第三方提供、处理方、跨境传输、出售</h2>
@@ -1843,7 +1857,7 @@
 <section class="lang" data-lang="bn">
 <h1>ArtStory গোপনীয়তা নীতি</h1>
 
-<p><strong>কার্যকর:</strong> 17 ডিসেম্বর 2026<br /><strong>যোগাযোগ:</strong> contact@nemofactory.co.kr</p>
+<p><strong>কার্যকর:</strong> 24 ডিসেম্বর 2026<br /><strong>যোগাযোগ:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>সংক্ষেপে</strong><br />ArtStory (আগের নাম Weather Museum)-এ কোনো সাইন-আপ বা লগইন নেই, এবং আমরা আপনার নাম বা যোগাযোগের তথ্যের মতো কোনো ব্যক্তিগত তথ্য সংগ্রহ করি না। অ্যাপটি আপনার অবস্থান, ছবি বা পরিচিতিতে প্রবেশ করে না। যাঁদের সাবস্ক্রিপশন নেই তাঁরা বিজ্ঞাপন দেখেন; বিজ্ঞাপন নেটওয়ার্ক কী পড়ে তা অনুচ্ছেদ 4-এ লেখা আছে। কোনো অ্যানালিটিক্স টুল নেই।</p>
 
@@ -1874,6 +1888,7 @@
 
 <h2>3. পেমেন্ট, কয়েন ও সাবস্ক্রিপশন</h2>
 <p>ভিডিও গল্প ও জাদুঘর ট্যুর অ্যাপের কয়েন দিয়ে খোলা হয়। কয়েন প্যাক ও সাবস্ক্রিপশন (মেম্বার ও কিউরেটর, মাসিক বা বার্ষিক)-এর পেমেন্ট শুধু App Store বা Google Play-এর মাধ্যমে হয়। কার্ড নম্বরের মতো পেমেন্ট তথ্য Apple ও Google সরাসরি সামলায়; আমরা কখনো তা দেখি না, পাই না, সংরক্ষণও করি না।</p>
+<p>সাবস্ক্রিপশন ছাড়া ব্যবহারকারীরা কয়েনের উইন্ডোতে রিওয়ার্ড বিজ্ঞাপন দেখেও কয়েন পেতে পারেন। শেষ পর্যন্ত দেখা প্রতিটি বিজ্ঞাপনের জন্য 1টি কয়েন পাওয়া যায়, সপ্তাহে সর্বোচ্চ 3 বার। আপনার ডিভাইসের টাইম জোন অনুযায়ী প্রতি সোমবার 00:00-টায় এই গণনা নতুন করে শুরু হয়। এই কয়েন দিয়েও ভিডিও গল্প ও জাদুঘর ট্যুর খোলা যায়; কোনো ভিডিও গল্প খোলার উইন্ডোতে বিজ্ঞাপন দেখলে কয়েনটি সঙ্গে সঙ্গে সেই গল্প খুলতে ব্যবহৃত হয়।</p>
 <p>মেয়াদ শেষ হওয়ার অন্তত 24 ঘণ্টা আগে বাতিল না করলে সাবস্ক্রিপশন একই মেয়াদের জন্য স্বয়ংক্রিয়ভাবে নবায়ন হয়, এবং চার্জ আপনার স্টোর অ্যাকাউন্টে হয়। যেসব প্ল্যানে বিনামূল্যে ট্রায়াল আছে, সেগুলোতে ট্রায়াল শেষ হলে প্রথম চার্জ হয়। আপনি যেকোনো সময় বাতিল করতে পারেন — iPhone-এ Settings → Apple Account → Subscriptions-এ, Android-এ Google Play → Payments &amp; subscriptions-এ। iPhone-এ Apple-এর স্ট্যান্ডার্ড এন্ড ইউজার লাইসেন্স চুক্তি (EULA) প্রযোজ্য।</p>
 <p>রিফান্ড করা কেনাকাটা থেকে পাওয়া কয়েন, এবং সেই কয়েন দিয়ে খোলা গল্প, ফিরিয়ে নেওয়া হয়।</p>
 
@@ -1891,7 +1906,7 @@
 
 <h2>5. অ্যাপ যে সব অনুরোধ পাঠায়</h2>
 <ul>
-<li><strong>ছবি ও গল্প (Cloudflare)</strong> — অ্যাপটি ছবি ও গল্পের তালিকা, আপনার বেছে নেওয়া ভাষার অনুবাদ, এবং ছবির ফাইল আমাদের আর্ট হোস্ট (museum-art.art-cdn.workers.dev, Cloudflare স্ট্যাটিক ফাইল) থেকে ডাউনলোড করে। এগুলো শুধু ডাউনলোড; আপনার কোনো ডেটা পাঠানো হয় না। একই হোস্টে একটি অনুরোধ শুধু বর্তমান সময় জানতে চায়, যাতে সাবস্ক্রিপশনের কয়েন সঠিক তারিখে দেওয়া যায়।</li>
+<li><strong>ছবি ও গল্প (Cloudflare)</strong> — অ্যাপটি ছবি ও গল্পের তালিকা, আপনার বেছে নেওয়া ভাষার অনুবাদ, এবং ছবির ফাইল আমাদের আর্ট হোস্ট (museum-art.art-cdn.workers.dev, Cloudflare স্ট্যাটিক ফাইল) থেকে ডাউনলোড করে। এগুলো শুধু ডাউনলোড; আপনার কোনো ডেটা পাঠানো হয় না। একই হোস্টে একটি অনুরোধ শুধু বর্তমান সময় জানতে চায়, যাতে সাবস্ক্রিপশনের কয়েন সঠিক তারিখে দেওয়া যায় এবং বিজ্ঞাপন থেকে পাওয়া কয়েন সপ্তাহ অনুযায়ী গোনা যায়।</li>
 <li><strong>সংস্করণ যাচাই (Netlify)</strong> — অ্যাপ চালু হলে এটি একটি ছোট ফাইল পড়ে, যাতে লেখা থাকে বর্তমান সংস্করণ চালু থাকতে পারবে কি না, এবং বিজ্ঞাপন সেটিং (জরুরি অবস্থায় বিজ্ঞাপন বন্ধ করতে ব্যবহৃত)। এটি শুধু পড়ে; আপনার কোনো ডেটা পাঠানো হয় না।</li>
 <li><strong>অ্যাপ আপডেট যাচাই (Expo)</strong> — অ্যাপ চালু হলে এটি Expo-র আপডেট সার্ভারকে জিজ্ঞেস করে নতুন কোনো স্ক্রিন আপডেট আছে কি না। এতে কোনো ব্যক্তিগত তথ্য থাকে না।</li>
 <li><strong>বিজ্ঞাপন অনুরোধ</strong> — সাবস্ক্রিপশন ছাড়া ব্যবহারকারীরা বিজ্ঞাপন পেতে বিজ্ঞাপন নেটওয়ার্কের সঙ্গে সংযুক্ত হন (অনুচ্ছেদ 4)। সাবস্ক্রাইব করার পর অ্যাপটি আর বিজ্ঞাপন নেটওয়ার্কের সঙ্গে সংযুক্ত হয় না।</li>
@@ -1901,7 +1916,7 @@
 <p>এই অনুরোধগুলো যে সার্ভারে পৌঁছায় সেগুলো আপনার IP ঠিকানা ও প্রবেশের সময় লগ করতে পারে; প্রতিটি প্রদানকারী নিজের নীতি অনুযায়ী সেই লগ সামলায়। কোনো ছবি শেয়ার করলে, আপনি শেয়ার-এ ট্যাপ করার সময় শুধু ছবি ও অ্যাপের লিংক আপনার ডিভাইসের শেয়ার শিটে দেওয়া হয়; অ্যাপটি আর কিছু পাঠায় না।</p>
 
 <h2>6. শুধু আপনার ডিভাইসে সংরক্ষিত ডেটা</h2>
-<p>ডাউনলোড করা ছবির তালিকা ও ছবির ফাইল, আপনার কয়েনের খাতা (কেনা কয়েন, সাবস্ক্রিপশনের কয়েন, খোলা গল্প), সাবস্ক্রিপশনের স্তর, পছন্দের তালিকা, বিনামূল্যে পড়া লেখা, আবার দেখা শুরুর অবস্থান, বেছে নেওয়া ভাষা, ক্যাপশনের আকার, সংগীত ও নোটিফিকেশন সেটিং, হোম স্ক্রিন উইজেটের জন্য আজকের ছবি, সার্ভার থেকে পাওয়া শেষ সময় (যাতে সাবস্ক্রিপশনের কয়েন সঠিক তারিখে আসে), কখন আমরা আপনাকে অ্যাপ রেটিং দিতে বলেছি তার রেকর্ড (প্রথমবার চালুর তারিখ, কতবার বলা হয়েছে, শেষবার), বিজ্ঞাপন জালিয়াতি ঠেকাতে রাখা বিজ্ঞাপন-ট্যাপের রেকর্ড, এবং ডাউনলোড করা বিজ্ঞাপন সেটিংয়ের একটি কপি। এগুলো আপনার ডিভাইসেই থাকে এবং অ্যাপ মুছলে মুছে যায়। এগুলোর কোনোটিই আপনাকে শনাক্ত করে না।</p>
+<p>ডাউনলোড করা ছবির তালিকা ও ছবির ফাইল, আপনার কয়েনের খাতা (কেনা কয়েন, সাবস্ক্রিপশনের কয়েন, বিজ্ঞাপন থেকে পাওয়া কয়েন, সেই সপ্তাহে বিজ্ঞাপন থেকে কতবার কয়েন পেয়েছেন, খোলা গল্প), সাবস্ক্রিপশনের স্তর, পছন্দের তালিকা, বিনামূল্যে পড়া লেখা, আবার দেখা শুরুর অবস্থান, বেছে নেওয়া ভাষা, ক্যাপশনের আকার, সংগীত ও নোটিফিকেশন সেটিং, হোম স্ক্রিন উইজেটের জন্য আজকের ছবি, সার্ভার থেকে পাওয়া শেষ সময় (যাতে সাবস্ক্রিপশনের কয়েন সঠিক তারিখে আসে এবং বিজ্ঞাপন থেকে পাওয়া কয়েন সপ্তাহ অনুযায়ী গোনা যায়), কখন আমরা আপনাকে অ্যাপ রেটিং দিতে বলেছি তার রেকর্ড (প্রথমবার চালুর তারিখ, কতবার বলা হয়েছে, শেষবার), বিজ্ঞাপন জালিয়াতি ঠেকাতে রাখা বিজ্ঞাপন-ট্যাপের রেকর্ড, এবং ডাউনলোড করা বিজ্ঞাপন সেটিংয়ের একটি কপি। এগুলো আপনার ডিভাইসেই থাকে এবং অ্যাপ মুছলে মুছে যায়। এগুলোর কোনোটিই আপনাকে শনাক্ত করে না।</p>
 <p>ইউরোপীয় অর্থনৈতিক অঞ্চল (EEA), যুক্তরাজ্য ও সুইজারল্যান্ডে আপনি ব্যক্তিগতকৃত বিজ্ঞাপনে সম্মতি দিয়েছেন নাকি প্রত্যাখ্যান করেছেন (অনুচ্ছেদ 4), সেটিও আপনার ডিভাইসে সংরক্ষিত থাকে।</p>
 
 <h2>7. শেয়ার, প্রসেসর, আন্তর্জাতিক স্থানান্তর ও বিক্রি</h2>
@@ -1968,7 +1983,7 @@
 <section class="lang" data-lang="ur" dir="rtl">
 <h1>ArtStory رازداری کی پالیسی</h1>
 
-<p><strong>نافذ العمل:</strong> 17 دسمبر 2026<br /><strong>رابطہ:</strong> contact@nemofactory.co.kr</p>
+<p><strong>نافذ العمل:</strong> 24 دسمبر 2026<br /><strong>رابطہ:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>مختصراً</strong><br />ArtStory (پہلے کا نام Weather Museum) میں نہ سائن اپ ہے نہ لاگ اِن، اور ہم آپ کا نام یا رابطے کی تفصیلات جیسی کوئی ذاتی معلومات جمع نہیں کرتے۔ ایپ آپ کے مقام، تصاویر یا رابطوں تک رسائی نہیں کرتی۔ جن صارفین کے پاس سبسکرپشن نہیں، انہیں اشتہارات دکھائے جاتے ہیں؛ اشتہاری نیٹ ورک کیا پڑھتا ہے، یہ حصہ 4 میں بیان کیا گیا ہے۔ کوئی تجزیاتی ٹول نہیں ہے۔</p>
 
@@ -1999,6 +2014,7 @@
 
 <h2>3. ادائیگیاں، سکے اور سبسکرپشنز</h2>
 <p>ویڈیو کہانیاں اور میوزیم ٹور ایپ کے سکوں سے کھولے جاتے ہیں۔ سکوں کے پیک اور سبسکرپشنز (ممبر اور کیوریٹر، ماہانہ یا سالانہ) کی ادائیگی صرف App Store یا Google Play کے ذریعے ہوتی ہے۔ کارڈ نمبر جیسی ادائیگی کی تفصیلات Apple اور Google براہِ راست سنبھالتے ہیں؛ ہم انہیں نہ کبھی دیکھتے ہیں، نہ وصول کرتے ہیں، نہ محفوظ کرتے ہیں۔</p>
+<p>جن صارفین کے پاس سبسکرپشن نہیں، وہ سکوں کی ونڈو میں انعامی اشتہار دیکھ کر بھی سکے حاصل کر سکتے ہیں۔ آخر تک دیکھے گئے ہر اشتہار پر 1 سکہ ملتا ہے، ہفتے میں زیادہ سے زیادہ 3 بار۔ یہ گنتی ہر پیر کو 00:00 بجے، آپ کے آلے کے ٹائم زون کے مطابق، دوبارہ شروع ہوتی ہے۔ یہ سکے بھی ویڈیو کہانیاں اور میوزیم ٹور کھولنے کے کام آتے ہیں؛ اگر آپ کسی ویڈیو کہانی کو کھولنے والی ونڈو میں اشتہار دیکھیں تو سکہ فوراً اسی کہانی کو کھولنے میں استعمال ہو جاتا ہے۔</p>
 <p>اگر مدت ختم ہونے سے کم از کم 24 گھنٹے پہلے منسوخ نہ کی جائے تو سبسکرپشن اسی مدت کے لیے خود بخود تجدید ہو جاتی ہے، اور رقم آپ کے اسٹور اکاؤنٹ سے وصول کی جاتی ہے۔ جن پلانز میں مفت ٹرائل ہے، ان میں پہلی وصولی ٹرائل ختم ہونے پر ہوتی ہے۔ آپ کسی بھی وقت منسوخ کر سکتے ہیں — iPhone پر Settings → Apple Account → Subscriptions میں، اور Android پر Google Play → Payments &amp; subscriptions میں۔ iPhone پر Apple کا معیاری اینڈ یوزر لائسنس معاہدہ (EULA) لاگو ہوتا ہے۔</p>
 <p>ریفنڈ شدہ خریداری سے ملنے والے سکے، اور ان سکوں سے کھولی گئی کہانیاں، واپس لے لی جاتی ہیں۔</p>
 
@@ -2016,7 +2032,7 @@
 
 <h2>5. ایپ کی بھیجی جانے والی تمام درخواستیں</h2>
 <ul>
-<li><strong>تصاویر اور کہانیاں (Cloudflare)</strong> — ایپ تصاویر اور کہانیوں کی فہرست، آپ کی منتخب زبان کے ترجمے، اور تصویری فائلیں ہمارے آرٹ ہوسٹ (museum-art.art-cdn.workers.dev، Cloudflare کی جامد فائلیں) سے ڈاؤن لوڈ کرتی ہے۔ یہ صرف ڈاؤن لوڈ ہیں؛ آپ کا کوئی ڈیٹا نہیں بھیجا جاتا۔ اسی ہوسٹ کو بھیجی جانے والی ایک درخواست صرف موجودہ وقت پوچھتی ہے، تاکہ سبسکرپشن کے سکے درست تاریخ پر دیے جائیں۔</li>
+<li><strong>تصاویر اور کہانیاں (Cloudflare)</strong> — ایپ تصاویر اور کہانیوں کی فہرست، آپ کی منتخب زبان کے ترجمے، اور تصویری فائلیں ہمارے آرٹ ہوسٹ (museum-art.art-cdn.workers.dev، Cloudflare کی جامد فائلیں) سے ڈاؤن لوڈ کرتی ہے۔ یہ صرف ڈاؤن لوڈ ہیں؛ آپ کا کوئی ڈیٹا نہیں بھیجا جاتا۔ اسی ہوسٹ کو بھیجی جانے والی ایک درخواست صرف موجودہ وقت پوچھتی ہے، تاکہ سبسکرپشن کے سکے درست تاریخ پر دیے جائیں اور اشتہارات سے ملے سکوں کی گنتی ہفتہ وار ہو۔</li>
 <li><strong>ورژن کی جانچ (Netlify)</strong> — ایپ شروع ہونے پر ایک چھوٹی فائل پڑھتی ہے جس میں لکھا ہوتا ہے کہ موجودہ ورژن چلتا رہ سکتا ہے یا نہیں، اور اشتہاری ترتیبات (ہنگامی صورت میں اشتہارات بند کرنے کے لیے استعمال ہوتی ہیں)۔ یہ صرف پڑھتی ہے؛ آپ کا کوئی ڈیٹا نہیں بھیجا جاتا۔</li>
 <li><strong>ایپ اپ ڈیٹ کی جانچ (Expo)</strong> — ایپ شروع ہونے پر Expo کے اپ ڈیٹ سرور سے پوچھتی ہے کہ کوئی نئی اسکرین اپ ڈیٹ دستیاب ہے یا نہیں۔ اس میں کوئی ذاتی معلومات شامل نہیں ہوتیں۔</li>
 <li><strong>اشتہاری درخواستیں</strong> — سبسکرپشن کے بغیر صارفین اشتہارات وصول کرنے کے لیے اشتہاری نیٹ ورک سے جڑتے ہیں (حصہ 4)۔ سبسکرائب کرنے کے بعد ایپ اشتہاری نیٹ ورک سے نہیں جڑتی۔</li>
@@ -2026,7 +2042,7 @@
 <p>جن سرورز تک یہ درخواستیں پہنچتی ہیں وہ آپ کا IP پتہ اور رسائی کا وقت لاگ کر سکتے ہیں؛ ہر فراہم کنندہ ان لاگز کو اپنی پالیسی کے مطابق سنبھالتا ہے۔ کسی تصویر کو شیئر کرنے پر، جب آپ شیئر پر ٹیپ کرتے ہیں تو صرف تصویر اور ایپ کا لنک آپ کی ڈیوائس کی شیئر شیٹ کو دیا جاتا ہے؛ ایپ اور کچھ نہیں بھیجتی۔</p>
 
 <h2>6. صرف آپ کی ڈیوائس پر محفوظ ڈیٹا</h2>
-<p>ڈاؤن لوڈ کی گئی تصاویر کی فہرست اور تصویری فائلیں، آپ کا سکوں کا کھاتہ (خریدے گئے سکے، سبسکرپشن کے سکے، کھولی گئی کہانیاں)، سبسکرپشن کا درجہ، پسندیدہ، مفت پڑھی گئی تحریریں، دوبارہ شروع کرنے کے مقامات، منتخب زبان، کیپشن کا سائز، موسیقی اور اطلاعات کی ترتیبات، اور ہوم اسکرین وجٹ کے لیے آج کی تصویر، آخری موصول شدہ سرور کا وقت (تاکہ سبسکرپشن کے سکے درست تاریخ پر ملیں)، اس بات کا ریکارڈ کہ ہم نے آپ سے ایپ کی ریٹنگ کب مانگی (پہلی بار کھولنے کی تاریخ، مانگنے کی تعداد، آخری بار)، اشتہاری دھوکہ دہی روکنے کے لیے رکھا گیا اشتہار پر ٹیپ کا ریکارڈ، اور ڈاؤن لوڈ کی گئی اشتہاری ترتیبات کی نقل۔ یہ آپ کی ڈیوائس پر ہی رہتے ہیں اور ایپ حذف کرنے پر مٹ جاتے ہیں۔ ان میں سے کوئی بھی آپ کی شناخت نہیں کرتا۔</p>
+<p>ڈاؤن لوڈ کی گئی تصاویر کی فہرست اور تصویری فائلیں، آپ کا سکوں کا کھاتہ (خریدے گئے سکے، سبسکرپشن کے سکے، اشتہارات سے ملے سکے، اس ہفتے اشتہارات سے کتنی بار سکے ملے، کھولی گئی کہانیاں)، سبسکرپشن کا درجہ، پسندیدہ، مفت پڑھی گئی تحریریں، دوبارہ شروع کرنے کے مقامات، منتخب زبان، کیپشن کا سائز، موسیقی اور اطلاعات کی ترتیبات، اور ہوم اسکرین وجٹ کے لیے آج کی تصویر، آخری موصول شدہ سرور کا وقت (تاکہ سبسکرپشن کے سکے درست تاریخ پر ملیں اور اشتہارات سے ملے سکوں کی گنتی ہفتہ وار ہو)، اس بات کا ریکارڈ کہ ہم نے آپ سے ایپ کی ریٹنگ کب مانگی (پہلی بار کھولنے کی تاریخ، مانگنے کی تعداد، آخری بار)، اشتہاری دھوکہ دہی روکنے کے لیے رکھا گیا اشتہار پر ٹیپ کا ریکارڈ، اور ڈاؤن لوڈ کی گئی اشتہاری ترتیبات کی نقل۔ یہ آپ کی ڈیوائس پر ہی رہتے ہیں اور ایپ حذف کرنے پر مٹ جاتے ہیں۔ ان میں سے کوئی بھی آپ کی شناخت نہیں کرتا۔</p>
 <p>EEA، برطانیہ اور سوئٹزرلینڈ میں یہ بھی آپ کی ڈیوائس پر محفوظ ہوتا ہے کہ آپ نے ذاتی نوعیت کے اشتہارات کو منظور کیا یا انکار کیا (حصہ 4)۔</p>
 
 <h2>7. شیئرنگ، پروسیسرز، بین الاقوامی منتقلی اور فروخت</h2>
@@ -2093,7 +2109,7 @@
 <section class="lang" data-lang="fil">
 <h1>Patakaran sa Privacy ng ArtStory</h1>
 
-<p><strong>Petsa ng bisa:</strong> Disyembre 17, 2026<br /><strong>Makipag-ugnayan:</strong> contact@nemofactory.co.kr</p>
+<p><strong>Petsa ng bisa:</strong> Disyembre 24, 2026<br /><strong>Makipag-ugnayan:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>Sa madaling salita</strong><br />Walang sign-up at walang login ang ArtStory (dating Weather Museum), at hindi kami nangongolekta ng personal na impormasyon gaya ng pangalan o contact details mo. Hindi ina-access ng app ang lokasyon, mga larawan o mga contact mo. May ads para sa mga user na walang subscription; ipinapaliwanag sa seksyon 4 kung ano ang binabasa ng ad network. Walang analytics tool.</p>
 
@@ -2124,6 +2140,7 @@
 
 <h2>3. Mga bayad, coin at subscription</h2>
 <p>Binubuksan ang mga video story at museum tour gamit ang mga coin sa loob ng app. Ang mga coin pack at subscription (Member at Curator, buwanan o taunan) ay binabayaran lang sa pamamagitan ng App Store o Google Play. Ang mga detalye ng bayad gaya ng card number ay direktang hinahawakan ng Apple at Google; hindi namin kailanman nakikita, natatanggap o iniimbak ang mga ito.</p>
+<p>Ang mga user na walang subscription ay puwede ring makakuha ng coin sa panonood ng rewarded ad sa window ng mga coin. Bawat ad na pinanood hanggang dulo ay nagbibigay ng 1 coin, hanggang 3 beses kada linggo. Nagsisimula ulit ang bilang tuwing Lunes nang 00:00 ayon sa time zone ng device mo. Ginagamit din ang mga coin na ito para buksan ang mga video story at museum tour; kung pinanood mo ang ad sa window para sa pagbubukas ng isang video story, gagamitin agad ang coin para buksan ang story na iyon.</p>
 <p>Awtomatikong nire-renew ang mga subscription para sa parehong haba ng panahon maliban kung kanselahin nang hindi bababa sa 24 oras bago matapos ang panahon, at sinisingil ito sa store account mo. Sa mga plan na may free trial, ang unang singil ay ginagawa kapag natapos ang trial. Puwede kang magkansela anumang oras — sa iPhone sa Settings → Apple Account → Subscriptions, sa Android sa Google Play → Payments &amp; subscriptions. Sa iPhone, ang Standard End User License Agreement (EULA) ng Apple ang umiiral.</p>
 <p>Ang mga coin na natanggap mula sa isang binayad-pabalik (refunded) na pagbili, at ang mga story na binuksan gamit ang mga coin na iyon, ay babawiin.</p>
 
@@ -2141,7 +2158,7 @@
 
 <h2>5. Bawat request na ipinapadala ng app palabas — lahat</h2>
 <ul>
-<li><strong>Mga painting at story (Cloudflare)</strong> — Dina-download ng app ang listahan ng mga painting at story, mga salin para sa wikang pinili mo, at mga image file mula sa art host namin (museum-art.art-cdn.workers.dev, mga static file ng Cloudflare). Pag-download lang ito; walang data mo na ipinapadala. Isang request sa parehong host ang nagtatanong lang ng kasalukuyang oras, para maibigay ang mga subscription coin sa tamang petsa.</li>
+<li><strong>Mga painting at story (Cloudflare)</strong> — Dina-download ng app ang listahan ng mga painting at story, mga salin para sa wikang pinili mo, at mga image file mula sa art host namin (museum-art.art-cdn.workers.dev, mga static file ng Cloudflare). Pag-download lang ito; walang data mo na ipinapadala. Isang request sa parehong host ang nagtatanong lang ng kasalukuyang oras, para maibigay ang mga subscription coin sa tamang petsa at mabilang kada linggo ang mga coin na nakuha sa ads.</li>
 <li><strong>Pag-check ng bersyon (Netlify)</strong> — Pagbukas ng app, binabasa nito ang isang maliit na file na nagsasabi kung puwedeng magpatuloy ang kasalukuyang bersyon, at ang mga ad setting (ginagamit para patayin ang ads kapag may emergency). Nagbabasa lang ito; walang data mo na ipinapadala.</li>
 <li><strong>Pag-check ng update ng app (Expo)</strong> — Pagbukas ng app, tinatanong nito ang update server ng Expo kung may bagong screen update. Walang kasamang personal na impormasyon.</li>
 <li><strong>Mga ad request</strong> — Kumokonekta sa ad network ang mga user na walang subscription para makatanggap ng ads (seksyon 4). Pagkatapos mong mag-subscribe, hindi na kumokonekta ang app sa ad network.</li>
@@ -2151,7 +2168,7 @@
 <p>Puwedeng mag-log ng IP address at oras ng access mo ang mga server na naaabot ng mga request na ito; hinahawakan ng bawat provider ang mga log na iyon ayon sa sarili nitong patakaran. Ang pag-share ng painting ay nag-aabot lang ng larawan at link ng app sa share sheet ng device mo kapag tinap mo ang Share; wala nang iba pang ipinapadala ang app.</p>
 
 <h2>6. Ang nakaimbak lang sa device mo</h2>
-<p>Ang na-download na listahan ng mga painting at mga image file, ang coin ledger mo (mga biniling coin, subscription coin, mga binuksang story), antas ng subscription, mga favorite, mga libreng nabasa, mga posisyon kung saan ka huminto, napiling wika, laki ng caption, mga setting ng music at notification, ang Painting of the Day para sa home screen widget, ang huling oras ng server na natanggap (para dumating sa tamang petsa ang mga subscription coin), tala kung kailan ka namin hiniling na i-rate ang app (petsa ng unang pagbukas, bilang ng paghiling, huling beses), tala ng mga ad tap na itinatago para maiwasan ang ad fraud, at kopya ng na-download na ad settings. Nananatili ang mga ito sa device mo at nabubura kapag binura mo ang app. Wala sa mga ito ang makakakilala sa iyo.</p>
+<p>Ang na-download na listahan ng mga painting at mga image file, ang coin ledger mo (mga biniling coin, subscription coin, mga coin na nakuha sa ads, kung ilang beses kang nakakuha nito sa linggong iyon, mga binuksang story), antas ng subscription, mga favorite, mga libreng nabasa, mga posisyon kung saan ka huminto, napiling wika, laki ng caption, mga setting ng music at notification, ang Painting of the Day para sa home screen widget, ang huling oras ng server na natanggap (para dumating sa tamang petsa ang mga subscription coin at mabilang kada linggo ang mga coin na nakuha sa ads), tala kung kailan ka namin hiniling na i-rate ang app (petsa ng unang pagbukas, bilang ng paghiling, huling beses), tala ng mga ad tap na itinatago para maiwasan ang ad fraud, at kopya ng na-download na ad settings. Nananatili ang mga ito sa device mo at nabubura kapag binura mo ang app. Wala sa mga ito ang makakakilala sa iyo.</p>
 <p>Sa EEA, UK at Switzerland, nakaimbak din sa device mo kung pumayag ka o tumanggi sa personalized ads (seksyon 4).</p>
 
 <h2>7. Pagbibigay sa third party, mga processor, paglilipat sa ibang bansa, pagbebenta</h2>
@@ -2218,7 +2235,7 @@
 <section class="lang" data-lang="ta">
 <h1>ArtStory தனியுரிமைக் கொள்கை</h1>
 
-<p><strong>நடைமுறைக்கு வரும் நாள்:</strong> 17 டிசம்பர் 2026<br /><strong>தொடர்புக்கு:</strong> contact@nemofactory.co.kr</p>
+<p><strong>நடைமுறைக்கு வரும் நாள்:</strong> 24 டிசம்பர் 2026<br /><strong>தொடர்புக்கு:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>சுருக்கமாக</strong><br />ArtStory (முன்பு Weather Museum)-இல் பதிவுசெய்தலும் இல்லை, உள்நுழைவும் இல்லை; உங்கள் பெயர், தொடர்பு விவரங்கள் போன்ற தனிப்பட்ட தகவல் எதையும் நாங்கள் சேகரிப்பதில்லை. செயலி உங்கள் இருப்பிடம், புகைப்படங்கள் அல்லது தொடர்புகளை அணுகுவதில்லை. சந்தா இல்லாத பயனர்களுக்கு விளம்பரங்கள் காட்டப்படும்; விளம்பர நெட்வொர்க் எதைப் படிக்கிறது என்பது பிரிவு 4-இல் விளக்கப்பட்டுள்ளது. பகுப்பாய்வுக் கருவிகள் இல்லை.</p>
 
@@ -2249,6 +2266,7 @@
 
 <h2>3. கட்டணங்கள், நாணயங்கள் மற்றும் சந்தாக்கள்</h2>
 <p>வீடியோ கதைகளும் அருங்காட்சியகச் சுற்றுலாக்களும் செயலியின் நாணயங்களால் திறக்கப்படுகின்றன. நாணயத் தொகுப்புகளுக்கும் சந்தாக்களுக்கும் (மெம்பர், கியூரேட்டர் — மாதாந்திர அல்லது ஆண்டு) App Store அல்லது Google Play மூலம் மட்டுமே பணம் செலுத்தப்படுகிறது. அட்டை எண் போன்ற கட்டண விவரங்களை Apple-உம் Google-உம் நேரடியாகக் கையாளுகின்றன; அவற்றை நாங்கள் ஒருபோதும் பார்ப்பதுமில்லை, பெறுவதுமில்லை, சேமிப்பதுமில்லை.</p>
+<p>சந்தா இல்லாத பயனர்கள் நாணயச் சாளரத்தில் வெகுமதி விளம்பரங்களைப் பார்த்தும் நாணயங்களைப் பெறலாம். இறுதிவரை பார்க்கும் ஒவ்வொரு விளம்பரத்துக்கும் 1 நாணயம் கிடைக்கும்; வாரத்துக்கு அதிகபட்சம் 3 முறை. உங்கள் சாதனத்தின் நேர மண்டலப்படி ஒவ்வொரு திங்கட்கிழமையும் 00:00 மணிக்கு இந்த எண்ணிக்கை மீண்டும் தொடங்கும். இந்த நாணயங்களும் வீடியோ கதைகளையும் அருங்காட்சியகச் சுற்றுலாக்களையும் திறக்கப் பயன்படும்; ஒரு வீடியோ கதையைத் திறக்கும் சாளரத்தில் விளம்பரத்தைப் பார்த்தால், அந்த நாணயம் உடனே அந்தக் கதையைத் திறக்கப் பயன்படுத்தப்படும்.</p>
 <p>காலம் முடிவதற்குக் குறைந்தது 24 மணிநேரத்துக்கு முன் ரத்து செய்யாவிட்டால், சந்தா அதே காலத்துக்குத் தானாகப் புதுப்பிக்கப்படும்; கட்டணம் உங்கள் ஸ்டோர் கணக்கில் வசூலிக்கப்படும். இலவசச் சோதனைக் காலம் உள்ள திட்டங்களில், சோதனைக் காலம் முடியும்போது முதல் கட்டணம் வசூலிக்கப்படும். எப்போது வேண்டுமானாலும் ரத்து செய்யலாம் — iPhone-இல் Settings → Apple Account → Subscriptions-இல், Android-இல் Google Play → Payments &amp; subscriptions-இல். iPhone-இல் Apple-இன் நிலையான இறுதிப் பயனர் உரிம ஒப்பந்தம் (EULA) பொருந்தும்.</p>
 <p>பணம் திருப்பித் தரப்பட்ட வாங்குதலில் பெற்ற நாணயங்களும், அந்த நாணயங்களால் திறக்கப்பட்ட கதைகளும் திரும்பப் பெறப்படும்.</p>
 
@@ -2266,7 +2284,7 @@
 
 <h2>5. செயலி அனுப்பும் எல்லாக் கோரிக்கைகளும்</h2>
 <ul>
-<li><strong>ஓவியங்களும் கதைகளும் (Cloudflare)</strong> — செயலி ஓவியம் மற்றும் கதைப் பட்டியல், நீங்கள் தேர்ந்தெடுத்த மொழிக்கான மொழிபெயர்ப்புகள், படக் கோப்புகள் ஆகியவற்றை எங்கள் கலை ஹோஸ்டிலிருந்து (museum-art.art-cdn.workers.dev, Cloudflare நிலைக் கோப்புகள்) பதிவிறக்குகிறது. இவை பதிவிறக்கங்கள் மட்டுமே; உங்கள் தரவு எதுவும் அனுப்பப்படுவதில்லை. அதே ஹோஸ்டுக்கான ஒரு கோரிக்கை தற்போதைய நேரத்தை மட்டுமே கேட்கிறது; சந்தா நாணயங்கள் சரியான தேதியில் வழங்கப்படுவதற்காக.</li>
+<li><strong>ஓவியங்களும் கதைகளும் (Cloudflare)</strong> — செயலி ஓவியம் மற்றும் கதைப் பட்டியல், நீங்கள் தேர்ந்தெடுத்த மொழிக்கான மொழிபெயர்ப்புகள், படக் கோப்புகள் ஆகியவற்றை எங்கள் கலை ஹோஸ்டிலிருந்து (museum-art.art-cdn.workers.dev, Cloudflare நிலைக் கோப்புகள்) பதிவிறக்குகிறது. இவை பதிவிறக்கங்கள் மட்டுமே; உங்கள் தரவு எதுவும் அனுப்பப்படுவதில்லை. அதே ஹோஸ்டுக்கான ஒரு கோரிக்கை தற்போதைய நேரத்தை மட்டுமே கேட்கிறது; சந்தா நாணயங்கள் சரியான தேதியில் வழங்கப்படுவதற்காகவும், விளம்பரங்களில் பெற்ற நாணயங்கள் வாரந்தோறும் கணக்கிடப்படுவதற்காகவும்.</li>
 <li><strong>பதிப்புச் சரிபார்ப்பு (Netlify)</strong> — செயலி தொடங்கும்போது, தற்போதைய பதிப்பு தொடர்ந்து இயங்கலாமா என்பதையும் விளம்பர அமைப்புகளையும் (அவசரநிலையில் விளம்பரங்களை முடக்கப் பயன்படுபவை) குறிப்பிடும் ஒரு சிறிய கோப்பைப் படிக்கிறது. இது படிக்க மட்டுமே; உங்கள் தரவு எதுவும் அனுப்பப்படுவதில்லை.</li>
 <li><strong>செயலிப் புதுப்பிப்புச் சரிபார்ப்பு (Expo)</strong> — செயலி தொடங்கும்போது, புதிய திரைப் புதுப்பிப்பு உள்ளதா என்று Expo-இன் புதுப்பிப்புச் சேவையகத்திடம் கேட்கிறது. தனிப்பட்ட தகவல் எதுவும் சேர்க்கப்படுவதில்லை.</li>
 <li><strong>விளம்பரக் கோரிக்கைகள்</strong> — சந்தா இல்லாத பயனர்கள் விளம்பரங்களைப் பெற விளம்பர நெட்வொர்க்குடன் இணைகிறார்கள் (பிரிவு 4). சந்தா செலுத்திய பிறகு செயலி விளம்பர நெட்வொர்க்குடன் இணைவதில்லை.</li>
@@ -2276,7 +2294,7 @@
 <p>இந்தக் கோரிக்கைகள் சென்றடையும் சேவையகங்கள் உங்கள் IP முகவரியையும் அணுகல் நேரத்தையும் பதிவுசெய்யலாம்; ஒவ்வொரு வழங்குநரும் அந்தப் பதிவுகளைத் தனது சொந்தக் கொள்கையின்படி கையாளுகிறது. ஓவியத்தைப் பகிரும்போது, நீங்கள் பகிர் என்பதைத் தட்டும்போது படமும் செயலி இணைப்பும் மட்டுமே உங்கள் சாதனத்தின் பகிர்வுத் தாளுக்கு வழங்கப்படும்; செயலி வேறு எதையும் அனுப்புவதில்லை.</p>
 
 <h2>6. உங்கள் சாதனத்தில் மட்டும் சேமிக்கப்படும் தரவு</h2>
-<p>பதிவிறக்கிய ஓவியப் பட்டியலும் படக் கோப்புகளும், உங்கள் நாணயப் பேரேடு (வாங்கிய நாணயங்கள், சந்தா நாணயங்கள், திறக்கப்பட்ட கதைகள்), சந்தா நிலை, விருப்பங்கள், இலவசமாகப் படித்தவை, தொடரும் நிலைகள், தேர்ந்தெடுத்த மொழி, தலைப்புரை அளவு, இசை மற்றும் அறிவிப்பு அமைப்புகள், முகப்புத் திரை விட்ஜெட்டுக்கான இன்றைய ஓவியம், கடைசியாகப் பெற்ற சேவையக நேரம் (சந்தா நாணயங்கள் சரியான தேதியில் வர), செயலிக்கு மதிப்பீடு தருமாறு உங்களிடம் கேட்ட பதிவு (முதல் தொடக்கத் தேதி, கேட்ட எண்ணிக்கை, கடைசி நேரம்), விளம்பர மோசடியைத் தடுக்க வைக்கப்படும் விளம்பரத் தட்டல் பதிவு, மற்றும் பதிவிறக்கிய விளம்பர அமைப்புகளின் நகல். இவை உங்கள் சாதனத்திலேயே இருக்கும்; செயலியை நீக்கும்போது அழிக்கப்படும். இவற்றில் எதுவும் உங்களை அடையாளம் காட்டுவதில்லை.</p>
+<p>பதிவிறக்கிய ஓவியப் பட்டியலும் படக் கோப்புகளும், உங்கள் நாணயப் பேரேடு (வாங்கிய நாணயங்கள், சந்தா நாணயங்கள், விளம்பரங்களில் பெற்ற நாணயங்கள், அந்த வாரம் விளம்பரங்களில் எத்தனை முறை நாணயம் பெற்றீர்கள், திறக்கப்பட்ட கதைகள்), சந்தா நிலை, விருப்பங்கள், இலவசமாகப் படித்தவை, தொடரும் நிலைகள், தேர்ந்தெடுத்த மொழி, தலைப்புரை அளவு, இசை மற்றும் அறிவிப்பு அமைப்புகள், முகப்புத் திரை விட்ஜெட்டுக்கான இன்றைய ஓவியம், கடைசியாகப் பெற்ற சேவையக நேரம் (சந்தா நாணயங்கள் சரியான தேதியில் வரவும், விளம்பரங்களில் பெற்ற நாணயங்கள் வாரந்தோறும் கணக்கிடப்படவும்), செயலிக்கு மதிப்பீடு தருமாறு உங்களிடம் கேட்ட பதிவு (முதல் தொடக்கத் தேதி, கேட்ட எண்ணிக்கை, கடைசி நேரம்), விளம்பர மோசடியைத் தடுக்க வைக்கப்படும் விளம்பரத் தட்டல் பதிவு, மற்றும் பதிவிறக்கிய விளம்பர அமைப்புகளின் நகல். இவை உங்கள் சாதனத்திலேயே இருக்கும்; செயலியை நீக்கும்போது அழிக்கப்படும். இவற்றில் எதுவும் உங்களை அடையாளம் காட்டுவதில்லை.</p>
 <p>EEA, ஐக்கிய இராச்சியம், சுவிட்சர்லாந்தில் தனிப்பயனாக்கப்பட்ட விளம்பரங்களை நீங்கள் ஏற்றீர்களா மறுத்தீர்களா என்பதும் (பிரிவு 4) உங்கள் சாதனத்தில் சேமிக்கப்படும்.</p>
 
 <h2>7. பகிர்வு, செயலாக்குநர்கள், சர்வதேசப் பரிமாற்றம் மற்றும் விற்பனை</h2>
@@ -2343,7 +2361,7 @@
 <section class="lang" data-lang="te">
 <h1>ArtStory గోప్యతా విధానం</h1>
 
-<p><strong>అమలులోకి వచ్చే తేదీ:</strong> 17 డిసెంబర్ 2026<br /><strong>సంప్రదించండి:</strong> contact@nemofactory.co.kr</p>
+<p><strong>అమలులోకి వచ్చే తేదీ:</strong> 24 డిసెంబర్ 2026<br /><strong>సంప్రదించండి:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>క్లుప్తంగా</strong><br />ArtStory (గతంలో Weather Museum) లో సైన్-అప్ గానీ లాగిన్ గానీ లేవు; మీ పేరు, సంప్రదింపు వివరాల వంటి వ్యక్తిగత సమాచారం ఏదీ మేము సేకరించము. యాప్ మీ స్థానం, ఫోటోలు లేదా కాంటాక్ట్‌లను యాక్సెస్ చేయదు. సబ్‌స్క్రిప్షన్ లేని వినియోగదారులకు ప్రకటనలు కనిపిస్తాయి; ప్రకటన నెట్‌వర్క్ ఏమి చదువుతుందో విభాగం 4 లో వివరించాం. విశ్లేషణ సాధనాలు లేవు.</p>
 
@@ -2374,6 +2392,7 @@
 
 <h2>3. చెల్లింపులు, నాణేలు, సబ్‌స్క్రిప్షన్‌లు</h2>
 <p>వీడియో కథలు, మ్యూజియం టూర్‌లు యాప్‌లోని నాణేలతో తెరవబడతాయి. నాణేల ప్యాక్‌లు, సబ్‌స్క్రిప్షన్‌లు (మెంబర్, క్యూరేటర్ — నెలవారీ లేదా వార్షిక) App Store లేదా Google Play ద్వారా మాత్రమే చెల్లించబడతాయి. కార్డ్ నంబర్ల వంటి చెల్లింపు వివరాలను Apple, Google నేరుగా నిర్వహిస్తాయి; మేము వాటిని ఎప్పుడూ చూడము, స్వీకరించము, నిల్వ చేయము.</p>
+<p>సబ్‌స్క్రిప్షన్ లేని వినియోగదారులు నాణేల విండోలో రివార్డ్ ప్రకటనలు చూసి కూడా నాణేలు పొందవచ్చు. చివరి వరకు చూసిన ప్రతి ప్రకటనకు 1 నాణెం వస్తుంది, వారానికి గరిష్ఠంగా 3 సార్లు. మీ పరికరం టైమ్ జోన్ ప్రకారం ప్రతి సోమవారం 00:00 గంటలకు ఈ లెక్క మళ్లీ మొదలవుతుంది. ఈ నాణేలు కూడా వీడియో కథలు, మ్యూజియం టూర్‌లు తెరవడానికి ఉపయోగపడతాయి; ఒక వీడియో కథను తెరిచే విండోలో ప్రకటన చూస్తే, ఆ నాణెం వెంటనే ఆ కథను తెరవడానికి ఉపయోగించబడుతుంది.</p>
 <p>కాలవ్యవధి ముగియడానికి కనీసం 24 గంటల ముందు రద్దు చేయకపోతే, సబ్‌స్క్రిప్షన్ అదే కాలవ్యవధికి స్వయంచాలకంగా పునరుద్ధరించబడుతుంది, రుసుము మీ స్టోర్ ఖాతాకు వసూలు చేయబడుతుంది. ఉచిత ట్రయల్ ఉన్న ప్లాన్‌లలో, ట్రయల్ ముగిసినప్పుడు మొదటి రుసుము వసూలు అవుతుంది. మీరు ఎప్పుడైనా రద్దు చేయవచ్చు — iPhone లో Settings → Apple Account → Subscriptions లో, Android లో Google Play → Payments &amp; subscriptions లో. iPhone లో Apple ప్రామాణిక తుది వినియోగదారు లైసెన్స్ ఒప్పందం (EULA) వర్తిస్తుంది.</p>
 <p>రీఫండ్ చేసిన కొనుగోలు నుండి అందిన నాణేలు, ఆ నాణేలతో తెరిచిన కథలు తిరిగి తీసుకోబడతాయి.</p>
 
@@ -2391,7 +2410,7 @@
 
 <h2>5. యాప్ పంపే అన్ని అభ్యర్థనలు</h2>
 <ul>
-<li><strong>చిత్రాలు, కథలు (Cloudflare)</strong> — యాప్ చిత్రాలు మరియు కథల జాబితాను, మీరు ఎంచుకున్న భాష అనువాదాలను, చిత్ర ఫైల్‌లను మా ఆర్ట్ హోస్ట్ (museum-art.art-cdn.workers.dev, Cloudflare స్టాటిక్ ఫైల్‌లు) నుండి డౌన్‌లోడ్ చేస్తుంది. ఇవి డౌన్‌లోడ్‌లు మాత్రమే; మీ డేటా ఏదీ పంపబడదు. అదే హోస్ట్‌కు వెళ్లే ఒక అభ్యర్థన ప్రస్తుత సమయాన్ని మాత్రమే అడుగుతుంది, సబ్‌స్క్రిప్షన్ నాణేలు సరైన తేదీన ఇవ్వడానికి.</li>
+<li><strong>చిత్రాలు, కథలు (Cloudflare)</strong> — యాప్ చిత్రాలు మరియు కథల జాబితాను, మీరు ఎంచుకున్న భాష అనువాదాలను, చిత్ర ఫైల్‌లను మా ఆర్ట్ హోస్ట్ (museum-art.art-cdn.workers.dev, Cloudflare స్టాటిక్ ఫైల్‌లు) నుండి డౌన్‌లోడ్ చేస్తుంది. ఇవి డౌన్‌లోడ్‌లు మాత్రమే; మీ డేటా ఏదీ పంపబడదు. అదే హోస్ట్‌కు వెళ్లే ఒక అభ్యర్థన ప్రస్తుత సమయాన్ని మాత్రమే అడుగుతుంది, సబ్‌స్క్రిప్షన్ నాణేలు సరైన తేదీన ఇవ్వడానికి, ప్రకటనల ద్వారా వచ్చిన నాణేలను వారం వారీగా లెక్కించడానికి.</li>
 <li><strong>వెర్షన్ తనిఖీ (Netlify)</strong> — యాప్ ప్రారంభమైనప్పుడు, ప్రస్తుత వెర్షన్ కొనసాగవచ్చో లేదో మరియు ప్రకటన సెట్టింగ్‌లను (అత్యవసర పరిస్థితిలో ప్రకటనలను ఆపడానికి ఉపయోగించేవి) తెలిపే ఒక చిన్న ఫైల్‌ను చదువుతుంది. ఇది చదవడం మాత్రమే; మీ డేటా ఏదీ పంపబడదు.</li>
 <li><strong>యాప్ అప్‌డేట్ తనిఖీ (Expo)</strong> — యాప్ ప్రారంభమైనప్పుడు, కొత్త స్క్రీన్ అప్‌డేట్ అందుబాటులో ఉందో లేదో Expo అప్‌డేట్ సర్వర్‌ను అడుగుతుంది. వ్యక్తిగత సమాచారం ఏదీ ఉండదు.</li>
 <li><strong>ప్రకటన అభ్యర్థనలు</strong> — సబ్‌స్క్రిప్షన్ లేని వినియోగదారులు ప్రకటనలు పొందడానికి ప్రకటన నెట్‌వర్క్‌కు కనెక్ట్ అవుతారు (విభాగం 4). మీరు సబ్‌స్క్రైబ్ చేసిన తర్వాత యాప్ ప్రకటన నెట్‌వర్క్‌కు కనెక్ట్ కాదు.</li>
@@ -2401,7 +2420,7 @@
 <p>ఈ అభ్యర్థనలు చేరే సర్వర్‌లు మీ IP చిరునామాను, యాక్సెస్ సమయాన్ని లాగ్ చేయవచ్చు; ప్రతి ప్రొవైడర్ ఆ లాగ్‌లను తన సొంత విధానం ప్రకారం నిర్వహిస్తుంది. చిత్రాన్ని షేర్ చేసినప్పుడు, మీరు షేర్ నొక్కినప్పుడు చిత్రం మరియు యాప్ లింక్ మాత్రమే మీ పరికర షేర్ షీట్‌కు ఇవ్వబడతాయి; యాప్ మరేమీ పంపదు.</p>
 
 <h2>6. మీ పరికరంలో మాత్రమే నిల్వ అయ్యే డేటా</h2>
-<p>డౌన్‌లోడ్ చేసిన చిత్రాల జాబితా మరియు చిత్ర ఫైల్‌లు, మీ నాణేల ఖాతా (కొన్న నాణేలు, సబ్‌స్క్రిప్షన్ నాణేలు, తెరిచిన కథలు), సబ్‌స్క్రిప్షన్ స్థాయి, ఇష్టమైనవి, ఉచితంగా చదివినవి, కొనసాగించే స్థానాలు, ఎంచుకున్న భాష, ఉపశీర్షిక పరిమాణం, సంగీతం మరియు నోటిఫికేషన్ సెట్టింగ్‌లు, హోమ్ స్క్రీన్ విడ్జెట్ కోసం ఈరోజు చిత్రం, చివరిగా అందిన సర్వర్ సమయం (సబ్‌స్క్రిప్షన్ నాణేలు సరైన తేదీన రావడానికి), యాప్‌ను రేట్ చేయమని మేము మిమ్మల్ని అడిగిన రికార్డు (మొదటి ప్రారంభ తేదీ, అడిగిన సంఖ్య, చివరి సమయం), ప్రకటన మోసాన్ని నివారించడానికి ఉంచే ప్రకటన ట్యాప్‌ల రికార్డు, మరియు డౌన్‌లోడ్ చేసిన ప్రకటన సెట్టింగ్‌ల కాపీ. ఇవి మీ పరికరంలోనే ఉంటాయి, యాప్‌ను తొలగించినప్పుడు తొలగిపోతాయి. వీటిలో ఏదీ మిమ్మల్ని గుర్తించదు.</p>
+<p>డౌన్‌లోడ్ చేసిన చిత్రాల జాబితా మరియు చిత్ర ఫైల్‌లు, మీ నాణేల ఖాతా (కొన్న నాణేలు, సబ్‌స్క్రిప్షన్ నాణేలు, ప్రకటనల ద్వారా వచ్చిన నాణేలు, ఆ వారం ప్రకటనల ద్వారా ఎన్నిసార్లు నాణేలు పొందారు, తెరిచిన కథలు), సబ్‌స్క్రిప్షన్ స్థాయి, ఇష్టమైనవి, ఉచితంగా చదివినవి, కొనసాగించే స్థానాలు, ఎంచుకున్న భాష, ఉపశీర్షిక పరిమాణం, సంగీతం మరియు నోటిఫికేషన్ సెట్టింగ్‌లు, హోమ్ స్క్రీన్ విడ్జెట్ కోసం ఈరోజు చిత్రం, చివరిగా అందిన సర్వర్ సమయం (సబ్‌స్క్రిప్షన్ నాణేలు సరైన తేదీన రావడానికి, ప్రకటనల ద్వారా వచ్చిన నాణేలను వారం వారీగా లెక్కించడానికి), యాప్‌ను రేట్ చేయమని మేము మిమ్మల్ని అడిగిన రికార్డు (మొదటి ప్రారంభ తేదీ, అడిగిన సంఖ్య, చివరి సమయం), ప్రకటన మోసాన్ని నివారించడానికి ఉంచే ప్రకటన ట్యాప్‌ల రికార్డు, మరియు డౌన్‌లోడ్ చేసిన ప్రకటన సెట్టింగ్‌ల కాపీ. ఇవి మీ పరికరంలోనే ఉంటాయి, యాప్‌ను తొలగించినప్పుడు తొలగిపోతాయి. వీటిలో ఏదీ మిమ్మల్ని గుర్తించదు.</p>
 <p>EEA, యునైటెడ్ కింగ్‌డమ్, స్విట్జర్లాండ్‌లో మీరు వ్యక్తిగతీకరించిన ప్రకటనలకు అంగీకరించారా లేదా తిరస్కరించారా అనేది (విభాగం 4) కూడా మీ పరికరంలో నిల్వ అవుతుంది.</p>
 
 <h2>7. పంచుకోవడం, ప్రాసెసర్లు, అంతర్జాతీయ బదిలీ, అమ్మకం</h2>
@@ -2468,7 +2487,7 @@
 <section class="lang" data-lang="my">
 <h1>ArtStory ကိုယ်ရေးအချက်အလက်ဆိုင်ရာ မူဝါဒ</h1>
 
-<p><strong>အသက်ဝင်သည့်နေ့:</strong> 2026 ခုနှစ် ဒီဇင်ဘာ 17 ရက်<br /><strong>ဆက်သွယ်ရန်:</strong> contact@nemofactory.co.kr</p>
+<p><strong>အသက်ဝင်သည့်နေ့:</strong> 2026 ခုနှစ် ဒီဇင်ဘာ 24 ရက်<br /><strong>ဆက်သွယ်ရန်:</strong> contact@nemofactory.co.kr</p>
 
 <p><strong>တစ်ကြောင်းတည်းဖြင့်</strong><br />ArtStory (ယခင်အမည် Weather Museum) တွင် အကောင့်ဖွင့်ခြင်းနှင့် အကောင့်ဝင်ခြင်း မရှိပါ၊ သင့်အမည် သို့မဟုတ် ဆက်သွယ်ရန်အချက်အလက်ကဲ့သို့ ကိုယ်ရေးအချက်အလက်များကို မတောင်းပါ။ သင့်တည်နေရာ၊ ဓာတ်ပုံများ သို့မဟုတ် အဆက်အသွယ်များကို မဝင်ရောက်ပါ။ စာရင်းမသွင်းထားသော အသုံးပြုသူများသည် ကြော်ငြာများကို မြင်ရပါမည်၊ ကြော်ငြာကွန်ရက်က ဘာကို ဖတ်ယူသည်ကို အပိုင်း 4 တွင် ရေးထားပါသည်။ ခွဲခြမ်းစိတ်ဖြာရေး ကိရိယာ မရှိပါ။</p>
 
@@ -2499,6 +2518,7 @@
 
 <h2>3. ငွေပေးချေမှု၊ အကြွေစေ့နှင့် စာရင်းသွင်းမှု</h2>
 <p>ဗီဒီယို ရှင်းလင်းချက်များနှင့် ပြတိုက်လှည့်ခရီးများကို အက်ပ်အတွင်းရှိ အကြွေစေ့ဖြင့် ဖွင့်ပါသည်။ အကြွေစေ့အစုများနှင့် စာရင်းသွင်းမှုများ (အဖွဲ့ဝင်နှင့် ပြတိုက်မှူး၊ လစဉ် သို့မဟုတ် နှစ်စဉ်) ကို App Store သို့မဟုတ် Google Play မှတစ်ဆင့်သာ ပေးချေပါသည်။ ကတ်နံပါတ်ကဲ့သို့ ငွေပေးချေမှု အချက်အလက်များကို Apple နှင့် Google က တိုက်ရိုက် လက်ခံ ဆောင်ရွက်ပါသည်။ ကျွန်ုပ်တို့သည် ၎င်းတို့ကို မမြင်၊ မရယူ၊ မသိမ်းဆည်းပါ။</p>
+<p>စာရင်းမသွင်းထားသော အသုံးပြုသူများသည် အကြွေစေ့ဝင်းဒိုးတွင် ဆုလာဘ်ကြော်ငြာ ကြည့်၍လည်း အကြွေစေ့ ရယူနိုင်ပါသည်။ ကြော်ငြာကို အဆုံးထိ ကြည့်လျှင် တစ်ကြိမ်လျှင် အကြွေစေ့ 1 စေ့ ရရှိပြီး တစ်ပတ်လျှင် အများဆုံး 3 ကြိမ် ရယူနိုင်ပါသည်။ အကြိမ်ရေကို သင့်စက်၏ အချိန်ဇုန်အရ တနင်္လာနေ့တိုင်း 00:00 နာရီတွင် ပြန်လည်စတင် ရေတွက်ပါသည်။ ဤအကြွေစေ့များကိုလည်း ဗီဒီယို ရှင်းလင်းချက်များနှင့် ပြတိုက်လှည့်ခရီးများ ဖွင့်ရန် အသုံးပြုပြီး၊ ဗီဒီယို ရှင်းလင်းချက်တစ်ခုကို ဖွင့်သည့် ဝင်းဒိုးတွင် ကြော်ငြာကြည့်ပါက အကြွေစေ့ကို ထိုရှင်းလင်းချက် ဖွင့်ရန် ချက်ချင်း အသုံးပြုပါသည်။</p>
 <p>စာရင်းသွင်းမှုကို ကာလမကုန်မီ အနည်းဆုံး 24 နာရီ အလိုတွင် မပယ်ဖျက်ပါက တူညီသောကာလဖြင့် အလိုအလျောက် သက်တမ်းတိုးမည်ဖြစ်ပြီး သင့်စတိုးအကောင့်မှ ငွေကောက်ခံပါမည်။ အခမဲ့ အစမ်းသုံးကာလ ပါသော အစီအစဉ်များအတွက် အစမ်းသုံးကာလ ပြီးဆုံးသည့်နေ့တွင် ပထမဆုံး ငွေကောက်ခံပါမည်။ အချိန်မရွေး ပယ်ဖျက်နိုင်ပါသည် — iPhone တွင် ဆက်တင်များ → Apple အကောင့် → စာရင်းသွင်းမှုများ၊ Android တွင် Google Play → ငွေပေးချေမှုနှင့် စာရင်းသွင်းမှုများ။ iPhone တွင် Apple ၏ စံ အသုံးပြုသူ လိုင်စင်သဘောတူညီချက် (EULA) ကို လိုက်နာပါသည်။</p>
 <p>ငွေပြန်အမ်းထားသော ငွေပေးချေမှုမှ ရရှိသည့် အကြွေစေ့များနှင့် ထိုအကြွေစေ့များဖြင့် ဖွင့်ထားသော ရှင်းလင်းချက်များကို ပြန်လည်ရုပ်သိမ်းပါမည်။</p>
 
@@ -2516,7 +2536,7 @@
 
 <h2>5. အက်ပ်က အပြင်သို့ ပို့သော တောင်းဆိုမှုများ — အားလုံး</h2>
 <ul>
-<li><strong>ပန်းချီကားနှင့် ရှင်းလင်းချက် ရယူခြင်း (Cloudflare)</strong> — ပန်းချီကားနှင့် ရှင်းလင်းချက် စာရင်းအသစ်၊ သင်ရွေးထားသော ဘာသာစကား၏ ဘာသာပြန်နှင့် ပန်းချီကားဖိုင်များကို ကျွန်ုပ်တို့၏ ပန်းချီကား ဖြန့်ဝေရာ (museum-art.art-cdn.workers.dev၊ Cloudflare static ဖိုင်များ) မှ ဒေါင်းလုဒ်လုပ်ပါသည်။ ဒေါင်းလုဒ်သာ လုပ်ပြီး သင့်ဒေတာ မည်သည့်တန်ဖိုးမျှ မပို့ပါ။ စာရင်းသွင်းမှု အကြွေစေ့ကို မှန်ကန်သောနေ့တွင် ပေးနိုင်ရန် ထိုနေရာတည်းသို့ လက်ရှိအချိန်ကိုသာ မေးသော တောင်းဆိုမှု တစ်ကြိမ် ပို့ပါသည်။</li>
+<li><strong>ပန်းချီကားနှင့် ရှင်းလင်းချက် ရယူခြင်း (Cloudflare)</strong> — ပန်းချီကားနှင့် ရှင်းလင်းချက် စာရင်းအသစ်၊ သင်ရွေးထားသော ဘာသာစကား၏ ဘာသာပြန်နှင့် ပန်းချီကားဖိုင်များကို ကျွန်ုပ်တို့၏ ပန်းချီကား ဖြန့်ဝေရာ (museum-art.art-cdn.workers.dev၊ Cloudflare static ဖိုင်များ) မှ ဒေါင်းလုဒ်လုပ်ပါသည်။ ဒေါင်းလုဒ်သာ လုပ်ပြီး သင့်ဒေတာ မည်သည့်တန်ဖိုးမျှ မပို့ပါ။ စာရင်းသွင်းမှု အကြွေစေ့ကို မှန်ကန်သောနေ့တွင် ပေးနိုင်ရန်နှင့် ကြော်ငြာမှ အကြွေစေ့ရရှိသည့် အကြိမ်ရေကို အပတ်စဉ် ရေတွက်ရန် ထိုနေရာတည်းသို့ လက်ရှိအချိန်ကိုသာ မေးသော တောင်းဆိုမှု တစ်ကြိမ် ပို့ပါသည်။</li>
 <li><strong>ဗားရှင်း စစ်ဆေးခြင်း (Netlify)</strong> — အက်ပ်ဖွင့်သည့်အခါ "လက်ရှိဗားရှင်းကို ဆက်သုံးနိုင်သလား" နှင့် ကြော်ငြာဆက်တင်များ (ကြော်ငြာကို အရေးပေါ် ပိတ်ရသည့်အခါ သုံးသော တန်ဖိုး) ကို ရေးထားသော ဖိုင်ငယ်တစ်ခုကို ဖတ်ပါသည်။ ဖတ်ရုံသာဖြစ်ပြီး သင့်ဒေတာ မည်သည့်တန်ဖိုးမျှ မပို့ပါ။</li>
 <li><strong>အက်ပ် အပ်ဒိတ် စစ်ဆေးခြင်း (Expo)</strong> — အက်ပ်ဖွင့်သည့်အခါ စခရင် အပ်ဒိတ်အသစ် ရှိမရှိကို Expo ၏ အပ်ဒိတ်ဆာဗာထံ မေးပါသည်။ ကိုယ်ရေးအချက်အလက် မပါဝင်ပါ။</li>
 <li><strong>ကြော်ငြာ တောင်းဆိုမှု</strong> — စာရင်းမသွင်းထားသော အသုံးပြုသူများသည် ကြော်ငြာရယူရန် ကြော်ငြာကွန်ရက်နှင့် ချိတ်ဆက်ပါသည် (အပိုင်း 4)။ စာရင်းသွင်းပြီးနောက် အက်ပ်သည် ကြော်ငြာကွန်ရက်နှင့် မချိတ်ဆက်တော့ပါ။</li>
@@ -2526,7 +2546,7 @@
 <p>အထက်ပါ တောင်းဆိုမှုများ ရောက်ရှိသော ဆာဗာများ၏ မှတ်တမ်းတွင် သင့် IP လိပ်စာနှင့် ဝင်ရောက်ချိန် ကျန်ရစ်နိုင်ပြီး ထိုမှတ်တမ်းများကို ကုမ္ပဏီတစ်ခုစီက ၎င်းတို့၏ မူဝါဒအတိုင်း ကိုင်တွယ်ပါသည်။ ပန်းချီကား မျှဝေခြင်းသည် သင် မျှဝေရန် ခလုတ်ကို နှိပ်သည့်အခါ ပုံနှင့် အက်ပ်လင့်ခ်ကို စက်၏ မျှဝေဝင်းဒိုးသို့ လွှဲပေးရုံသာ ဖြစ်ပြီး အက်ပ်က သီးခြား ပို့သည့်အရာ မရှိပါ။</p>
 
 <h2>6. စက်ပေါ်တွင်သာ သိမ်းဆည်းထားသည့်အရာ</h2>
-<p>ဒေါင်းလုဒ်လုပ်ထားသော ပန်းချီကားနှင့် ရှင်းလင်းချက် စာရင်းနှင့် ပန်းချီကားဖိုင်များ၊ အကြွေစေ့ စာရင်း (ဝယ်ထားသော အကြွေစေ့၊ စာရင်းသွင်းမှု အကြွေစေ့၊ ဖွင့်ထားသော ရှင်းလင်းချက်များ)၊ စာရင်းသွင်းမှု အဆင့်၊ အကြိုက်ဆုံးများ၊ အခမဲ့ ဖတ်ပြီးသော စာများ၊ ဆက်ကြည့်ရန် နေရာ၊ ရွေးထားသော ဘာသာစကား၊ စာတန်းထိုး အရွယ်အစား၊ ဂီတနှင့် အသိပေးချက် ဆက်တင်များ၊ ပင်မစခရင် ဝစ်ဂျက်အတွက် ယနေ့ ပန်းချီကား၊ နောက်ဆုံး လက်ခံရရှိသော ဆာဗာအချိန် (စာရင်းသွင်းမှု အကြွေစေ့များကို မှန်ကန်သောနေ့တွင် ပေးနိုင်ရန်)၊ အက်ပ်ကို အဆင့်သတ်မှတ်ရန် သင့်ကို တောင်းဆိုခဲ့သည့် မှတ်တမ်း (ပထမဆုံး ဖွင့်သည့်နေ့၊ တောင်းဆိုသည့်အကြိမ်ရေ၊ နောက်ဆုံးအကြိမ်)၊ ကြော်ငြာလိမ်လည်မှု တားဆီးရန် သိမ်းထားသော ကြော်ငြာနှိပ်မှု မှတ်တမ်းနှင့် ဒေါင်းလုဒ်လုပ်ထားသော ကြော်ငြာဆက်တင်များ၏ မိတ္တူ။ ၎င်းတို့သည် စက်ပေါ်တွင်သာ ရှိပြီး အက်ပ်ကို ဖျက်လျှင် အတူ ပျက်သွားပါမည်။ သင့်ကို ခွဲခြားသိနိုင်သော တန်ဖိုး မပါဝင်ပါ။</p>
+<p>ဒေါင်းလုဒ်လုပ်ထားသော ပန်းချီကားနှင့် ရှင်းလင်းချက် စာရင်းနှင့် ပန်းချီကားဖိုင်များ၊ အကြွေစေ့ စာရင်း (ဝယ်ထားသော အကြွေစေ့၊ စာရင်းသွင်းမှု အကြွေစေ့၊ ကြော်ငြာမှ ရရှိသော အကြွေစေ့၊ ထိုအပတ်အတွင်း ကြော်ငြာမှ အကြွေစေ့ရရှိသည့် အကြိမ်ရေ၊ ဖွင့်ထားသော ရှင်းလင်းချက်များ)၊ စာရင်းသွင်းမှု အဆင့်၊ အကြိုက်ဆုံးများ၊ အခမဲ့ ဖတ်ပြီးသော စာများ၊ ဆက်ကြည့်ရန် နေရာ၊ ရွေးထားသော ဘာသာစကား၊ စာတန်းထိုး အရွယ်အစား၊ ဂီတနှင့် အသိပေးချက် ဆက်တင်များ၊ ပင်မစခရင် ဝစ်ဂျက်အတွက် ယနေ့ ပန်းချီကား၊ နောက်ဆုံး လက်ခံရရှိသော ဆာဗာအချိန် (စာရင်းသွင်းမှု အကြွေစေ့များကို မှန်ကန်သောနေ့တွင် ပေးနိုင်ရန်နှင့် ကြော်ငြာမှ အကြွေစေ့ရရှိသည့် အကြိမ်ရေကို အပတ်စဉ် ရေတွက်ရန်)၊ အက်ပ်ကို အဆင့်သတ်မှတ်ရန် သင့်ကို တောင်းဆိုခဲ့သည့် မှတ်တမ်း (ပထမဆုံး ဖွင့်သည့်နေ့၊ တောင်းဆိုသည့်အကြိမ်ရေ၊ နောက်ဆုံးအကြိမ်)၊ ကြော်ငြာလိမ်လည်မှု တားဆီးရန် သိမ်းထားသော ကြော်ငြာနှိပ်မှု မှတ်တမ်းနှင့် ဒေါင်းလုဒ်လုပ်ထားသော ကြော်ငြာဆက်တင်များ၏ မိတ္တူ။ ၎င်းတို့သည် စက်ပေါ်တွင်သာ ရှိပြီး အက်ပ်ကို ဖျက်လျှင် အတူ ပျက်သွားပါမည်။ သင့်ကို ခွဲခြားသိနိုင်သော တန်ဖိုး မပါဝင်ပါ။</p>
 <p>EEA၊ ယူကေနှင့် ဆွစ်ဇာလန်တွင် ကိုယ်ပိုင်ပြင်ဆင်ထားသော ကြော်ငြာများကို သဘောတူခဲ့သလား ငြင်းခဲ့သလား (အပိုင်း 4) ဆိုသည်ကိုလည်း သင့်စက်ပေါ်တွင် သိမ်းဆည်းပါသည်။</p>
 
 <h2>7. ပြင်ပအဖွဲ့ထံ ပေးခြင်း၊ လုပ်ငန်းဆောင်ရွက်သူများ၊ နိုင်ငံခြားသို့ လွှဲပြောင်းခြင်း၊ ရောင်းချခြင်း</h2>
