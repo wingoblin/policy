@@ -49,7 +49,7 @@
 
 <h2>5. Mọi yêu cầu mà ứng dụng gửi ra ngoài</h2>
 <ul>
-<li><strong>Tải tranh và bài thuyết minh (Cloudflare)</strong> — Ứng dụng tải danh sách tranh và bài thuyết minh mới, bản dịch theo ngôn ngữ bạn chọn, và tệp tranh từ nơi phân phối tranh của chúng tôi (museum-art.art-cdn.workers.dev, tệp tĩnh trên Cloudflare). Chỉ tải về; không gửi kèm bất kỳ dữ liệu nào của bạn. Ứng dụng gửi một yêu cầu tới cùng nơi đó chỉ để hỏi giờ hiện tại, nhằm trao xu của gói đăng ký đúng ngày và đếm số lần nhận xu từ quảng cáo theo tuần.</li>
+<li><strong>Tải tranh và bài thuyết minh (Cloudflare)</strong> — Ứng dụng tải danh sách tranh và bài thuyết minh mới, bản dịch theo ngôn ngữ bạn chọn, và tệp tranh từ nơi phân phối tranh của chúng tôi (museum-art.art-cdn.workers.dev, tệp tĩnh trên Cloudflare). Chỉ tải về; không gửi kèm bất kỳ dữ liệu nào của bạn. Khi bạn mở ứng dụng và mỗi lần bạn quay lại ứng dụng, cũng như ngay trước quảng cáo nhận xu nếu lúc đó chưa nhận được giờ, ứng dụng gửi yêu cầu tới cùng nơi đó chỉ để hỏi giờ hiện tại, nhằm trao xu của gói đăng ký đúng ngày và đếm số lần nhận xu từ quảng cáo theo tuần.</li>
 <li><strong>Kiểm tra phiên bản (Netlify)</strong> — Khi mở ứng dụng, ứng dụng đọc một tệp nhỏ ghi "phiên bản hiện tại có được tiếp tục dùng hay không" và cài đặt quảng cáo (giá trị dùng khi cần tắt quảng cáo khẩn cấp). Chỉ đọc; không gửi kèm bất kỳ dữ liệu nào của bạn.</li>
 <li><strong>Kiểm tra cập nhật ứng dụng (Expo)</strong> — Khi mở ứng dụng, ứng dụng hỏi máy chủ cập nhật của Expo xem có bản cập nhật màn hình mới không. Không kèm thông tin cá nhân.</li>
 <li><strong>Yêu cầu quảng cáo</strong> — Người dùng chưa đăng ký gói kết nối với mạng quảng cáo để nhận quảng cáo (mục 4). Sau khi bạn đăng ký, ứng dụng không còn kết nối với mạng quảng cáo.</li>

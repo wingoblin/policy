@@ -137,7 +137,7 @@
 
 <h2>5. 앱이 밖으로 보내는 요청 — 전부</h2>
 <ul>
-<li><strong>그림과 해설 받기 (Cloudflare)</strong> — 새 그림·해설 목록, 고른 언어의 번역, 그림 파일을 저희 그림 배포처(museum-art.art-cdn.workers.dev, Cloudflare 정적 파일)에서 받습니다. 받기만 하며 이용자의 어떤 값도 실어 보내지 않습니다. 같은 곳에 시각만 묻는 요청을 한 번 보내 구독 금화를 날짜에 맞게 드리고 광고로 금화를 받은 횟수를 주마다 세는 데 씁니다.</li>
+<li><strong>그림과 해설 받기 (Cloudflare)</strong> — 새 그림·해설 목록, 고른 언어의 번역, 그림 파일을 저희 그림 배포처(museum-art.art-cdn.workers.dev, Cloudflare 정적 파일)에서 받습니다. 받기만 하며 이용자의 어떤 값도 실어 보내지 않습니다. 같은 곳에 시각만 묻는 요청을 앱을 켤 때와 앱으로 돌아올 때마다, 그리고 그때 시각을 받지 못했으면 금화를 받는 광고를 틀기 직전에도 보내 구독 금화를 날짜에 맞게 드리고 광고로 금화를 받은 횟수를 주마다 세는 데 씁니다.</li>
 <li><strong>버전 확인 (Netlify)</strong> — 앱을 켤 때 「지금 판을 계속 써도 되는지」와 광고 설정(광고를 급히 꺼야 할 때 쓰는 값)을 적어 둔 작은 파일 하나를 읽습니다. 읽기만 하며 이용자의 어떤 값도 실어 보내지 않습니다.</li>
 <li><strong>앱 업데이트 확인 (Expo)</strong> — 앱을 켤 때 새 화면 업데이트가 있는지 Expo 업데이트 서버에 묻습니다. 개인정보를 싣지 않습니다.</li>
 <li><strong>광고 요청</strong> — 구독하지 않은 이용자는 광고 네트워크에 연결해 광고를 받습니다(4항). 구독하신 뒤에는 광고 네트워크에 연결하지 않습니다.</li>
@@ -265,7 +265,7 @@
 
 <h2>5. Every request the app sends</h2>
 <ul>
-<li><strong>Paintings and stories (Cloudflare)</strong> — The app downloads the painting and story list, translations for your chosen language, and image files from our art host (museum-art.art-cdn.workers.dev, Cloudflare static files). These are downloads only; none of your data is sent. One request to the same host asks only for the current time, so subscription coins are given on the right date and coins earned from ads are counted by week.</li>
+<li><strong>Paintings and stories (Cloudflare)</strong> — The app downloads the painting and story list, translations for your chosen language, and image files from our art host (museum-art.art-cdn.workers.dev, Cloudflare static files). These are downloads only; none of your data is sent. The app also asks the same host only for the current time when you open the app and each time you return to it, and, if no time was received then, right before an ad that earns a coin, so subscription coins are given on the right date and coins earned from ads are counted by week.</li>
 <li><strong>Version check (Netlify)</strong> — When the app starts, it reads one small file stating whether the current version may keep running and the ad settings (used to switch ads off in an emergency). It only reads; none of your data is sent.</li>
 <li><strong>App update check (Expo)</strong> — When the app starts, it asks Expo's update server whether a new screen update is available. No personal information is included.</li>
 <li><strong>Ad requests</strong> — Users without a subscription connect to the ad network to receive ads (section 4). After you subscribe, the app no longer connects to the ad network.</li>
@@ -394,7 +394,7 @@
 
 <h2>5. アプリが外部に送るリクエスト — すべて</h2>
 <ul>
-<li><strong>絵と解説の取得（Cloudflare）</strong> — 新しい絵・解説の一覧、選んだ言語の翻訳、絵のファイルを当社の配信元（museum-art.art-cdn.workers.dev、Cloudflare の静的ファイル）から受け取ります。受け取るだけで、利用者のいかなる値も送りません。同じ配信元に時刻だけを尋ねるリクエストを一度送り、サブスクリプションの金貨を正しい日付でお渡しし、広告で金貨を受け取った回数を週ごとに数えるために使います。</li>
+<li><strong>絵と解説の取得（Cloudflare）</strong> — 新しい絵・解説の一覧、選んだ言語の翻訳、絵のファイルを当社の配信元（museum-art.art-cdn.workers.dev、Cloudflare の静的ファイル）から受け取ります。受け取るだけで、利用者のいかなる値も送りません。同じ配信元に時刻だけを尋ねるリクエストを、アプリを開いたときとアプリに戻るたびに、またそのとき時刻を受け取れなかった場合は金貨を受け取る広告を再生する直前にも送り、サブスクリプションの金貨を正しい日付でお渡しし、広告で金貨を受け取った回数を週ごとに数えるために使います。</li>
 <li><strong>バージョン確認 (Netlify)</strong> — アプリを開くとき、「いまのバージョンを使い続けてよいか」と広告設定（広告を急いで止める必要があるときに使う値）を記した小さなファイルを一つ読みます。読むだけで、利用者のいかなる値も送りません。</li>
 <li><strong>アプリのアップデート確認（Expo）</strong> — アプリを開くとき、新しい画面のアップデートがあるかを Expo のアップデートサーバーに問い合わせます。個人情報は含みません。</li>
 <li><strong>広告リクエスト</strong> — サブスクリプションに登録していない利用者は、広告ネットワークに接続して広告を受け取ります（第4条）。登録後は広告ネットワークに接続しません。</li>
@@ -520,7 +520,7 @@
 
 <h2>5. App 對外發出的請求——全部</h2>
 <ul>
-<li><strong>下載畫作與解說（Cloudflare）</strong>——從我們的畫作發布處（museum-art.art-cdn.workers.dev，Cloudflare 靜態檔案）下載新的畫作與解說清單、所選語言的翻譯，以及畫作檔案。只會下載，不會附帶你的任何資料。App 會向同一處發出一次只詢問目前時間的請求，用來在正確的日期發放訂閱金幣，並按週計算透過廣告取得金幣的次數。</li>
+<li><strong>下載畫作與解說（Cloudflare）</strong>——從我們的畫作發布處（museum-art.art-cdn.workers.dev，Cloudflare 靜態檔案）下載新的畫作與解說清單、所選語言的翻譯，以及畫作檔案。只會下載，不會附帶你的任何資料。每次開啟 App 和回到 App 時，以及當時未能取得時間的話，在播放可取得金幣的廣告之前，App 會向同一處發出只詢問目前時間的請求，用來在正確的日期發放訂閱金幣，並按週計算透過廣告取得金幣的次數。</li>
 <li><strong>版本確認（Netlify）</strong>——開啟 App 時，會讀取一個小檔案，上面記載「目前的版本是否可以繼續使用」以及廣告設定（需要緊急關閉廣告時使用的值）。只會讀取，不會附帶你的任何資料。</li>
 <li><strong>App 更新確認（Expo）</strong>——開啟 App 時，會向 Expo 更新伺服器詢問是否有新的畫面更新。不包含個人資料。</li>
 <li><strong>廣告請求</strong>——未訂閱的使用者會連線到廣告聯播網接收廣告（第 4 條）。訂閱之後，App 就不再連線到廣告聯播網。</li>
@@ -614,7 +614,7 @@
 <h2>1. Información personal que recopilamos</h2>
 <p>Ninguna. Ningún dato personal —nombre, datos de contacto, correo electrónico, fotos ni nada más— llega a nosotros. No hay cuentas, así que no hay registro ni inicio de sesión.</p>
 <p>Sin embargo, para mostrar anuncios, la red publicitaria lee el identificador publicitario de tu dispositivo e información general del dispositivo directamente desde tu dispositivo (sección 4). Nosotros nunca recibimos ni guardamos esos valores.</p>
-<p>Al tocar Contacto al final de Ajustes se muestra nuestra dirección de correo. Al tocar la dirección se abre tu app de correo, y el mensaje que escribas nos llega a nosotros. Quien lo envía es tu app de correo; la app en sí no recopila nada.</p>
+<p>Al tocar «Contacto y sugerencias» al final de Ajustes se muestra nuestra dirección de correo. Al tocar la dirección se abre tu app de correo, y el mensaje que escribas nos llega a nosotros. Quien lo envía es tu app de correo; la app en sí no recopila nada.</p>
 
 <h2>2. Permisos</h2>
 <table>
@@ -633,7 +633,7 @@
 <p>Las monedas recibidas por una compra reembolsada, y los relatos desbloqueados con esas monedas, se retiran.</p>
 
 <h2>4. Anuncios</h2>
-<p>Los anuncios se muestran solo a usuarios sin suscripción: un banner en la parte inferior de la pantalla y un anuncio en video con recompensa que se reproduce solo cuando tú mismo tocas «Ver un anuncio». Al suscribirte se eliminan todos los anuncios.</p>
+<p>Los anuncios se muestran solo a usuarios sin suscripción: un banner en la parte inferior de la pantalla y un anuncio en video con recompensa que se reproduce solo cuando tú mismo tocas un botón como «Ver un anuncio y la guía». Al suscribirte se eliminan todos los anuncios.</p>
 <ul>
 <li><strong>Red publicitaria</strong> — Los anuncios se sirven a través de LevelPlay de Unity (antes ironSource). También pueden participar otras redes publicitarias mediadas por LevelPlay. Entre las redes publicitarias que LevelPlay media se incluyen Unity Ads, Liftoff Monetize, Meta Audience Network (Meta Platforms, Inc.).</li>
 <li><strong>Lo que lee</strong> — Identificadores publicitarios (IDFA/IDFV, ID de publicidad), información del dispositivo como el modelo, el sistema operativo, la versión de la app y el idioma, el país o la ciudad aproximados deducidos de tu dirección IP, las visualizaciones y toques de anuncios, y diagnósticos del SDK de anuncios. La red publicitaria los lee directamente desde tu dispositivo; nosotros nunca los recibimos ni los guardamos.</li>
@@ -646,7 +646,7 @@
 
 <h2>5. Todas las solicitudes que envía la app</h2>
 <ul>
-<li><strong>Pinturas y relatos (Cloudflare)</strong> — La app descarga la lista de pinturas y relatos, las traducciones del idioma que elegiste y los archivos de imagen desde nuestro servidor de arte (museum-art.art-cdn.workers.dev, archivos estáticos de Cloudflare). Son solo descargas; no se envía ninguno de tus datos. Una solicitud al mismo servidor pide solo la hora actual, para que las monedas de la suscripción se entreguen en la fecha correcta y las monedas conseguidas con anuncios se cuenten por semana.</li>
+<li><strong>Pinturas y relatos (Cloudflare)</strong> — La app descarga la lista de pinturas y relatos, las traducciones del idioma que elegiste y los archivos de imagen desde nuestro servidor de arte (museum-art.art-cdn.workers.dev, archivos estáticos de Cloudflare). Son solo descargas; no se envía ninguno de tus datos. La app también pide al mismo servidor solo la hora actual al abrirla y cada vez que vuelves a ella y, si entonces no la recibió, justo antes de un anuncio que da una moneda, para que las monedas de la suscripción se entreguen en la fecha correcta y las monedas conseguidas con anuncios se cuenten por semana.</li>
 <li><strong>Verificación de versión (Netlify)</strong> — Al iniciarse, la app lee un pequeño archivo que indica si la versión actual puede seguir funcionando y la configuración de anuncios (usada para desactivar los anuncios en caso de emergencia). Solo lee; no se envía ninguno de tus datos.</li>
 <li><strong>Verificación de actualizaciones de la app (Expo)</strong> — Al iniciarse, la app pregunta al servidor de actualizaciones de Expo si hay una nueva actualización de pantallas. No incluye información personal.</li>
 <li><strong>Solicitudes de anuncios</strong> — Los usuarios sin suscripción se conectan a la red publicitaria para recibir anuncios (sección 4). Después de suscribirte, la app ya no se conecta a la red publicitaria.</li>
@@ -698,7 +698,7 @@
 <h2>12. Tus derechos</h2>
 <p>Según la legislación de privacidad aplicable, puedes solicitar el acceso, la rectificación, la supresión o la suspensión del tratamiento de tus datos personales. Como no tenemos ningún dato personal, no hay nada que solicitar, y puedes borrar los datos de tu dispositivo en cualquier momento eliminando la app.</p>
 <p><strong>Cómo ejercer tus derechos</strong> — Escríbenos al correo de la sección 14. Un representante legal o una persona que autorices también puede solicitarlo en tu nombre adjuntando una carta de autorización. Actuamos en un plazo de 10 días desde que recibimos la solicitud y te comunicamos el resultado por correo; si la rechazamos o la retrasamos, explicamos el motivo y cómo oponerte. Si se trata de un correo de soporte que nos enviaste, pídelo por correo y te lo mostraremos, corregiremos o eliminaremos de inmediato.</p>
-<p><strong>Cómo desactivar el identificador publicitario</strong> — iPhone: Ajustes → Privacidad y seguridad → Rastreo, y desactiva esta app (o «Permitir que las apps soliciten rastrear»). También puedes desactivar los anuncios personalizados en Ajustes → Privacidad y seguridad → Publicidad de Apple. Android: Ajustes → Privacidad (o Google) → Anuncios → Borrar ID de publicidad. En el EEE, el Reino Unido y Suiza también puedes cambiarlo en Ajustes → Anuncios personalizados dentro de la app. En la app de los suscriptores no hay conexión con redes publicitarias.</p>
+<p><strong>Cómo desactivar el identificador publicitario</strong> — iPhone: Ajustes → Privacidad y seguridad → Rastreo, y desactiva esta app (o «Permitir que las apps soliciten rastrear»). También puedes desactivar los anuncios personalizados en Ajustes → Privacidad y seguridad → Publicidad de Apple. Android: Ajustes → Privacidad (o Google) → Anuncios → Borrar ID de publicidad. En el EEE, el Reino Unido y Suiza también puedes cambiarlo en Ajustes → Privacidad de anuncios dentro de la app. En la app de los suscriptores no hay conexión con redes publicitarias.</p>
 <p><strong>Portabilidad de los datos</strong> — No guardamos datos de usuarios, así que no hay nada que trasladar a otro lugar.</p>
 <p><strong>Decisiones automatizadas</strong> — No tomamos decisiones que te afecten por medios totalmente automatizados (art. 37-2 de la Ley coreana de Protección de la Información Personal). Qué anuncio muestra una red publicitaria depende de la política de esa red.</p>
 
@@ -740,7 +740,7 @@
 <h2>1. Informações pessoais que coletamos</h2>
 <p>Nenhuma. Nenhuma informação pessoal — nome, contato, e-mail, fotos ou qualquer outra coisa — chega até nós. Não há contas, então não há cadastro nem login.</p>
 <p>No entanto, para exibir anúncios, a rede de anúncios lê o identificador de publicidade do seu aparelho e informações gerais do aparelho diretamente do seu aparelho (seção 4). Nós nunca recebemos nem armazenamos esses valores.</p>
-<p>Ao tocar em Contato, no final de Ajustes, nosso endereço de e-mail é exibido. Ao tocar no endereço, seu app de e-mail é aberto, e o e-mail que você escrever é entregue a nós. Quem envia é o seu app de e-mail; o app em si não coleta nada.</p>
+<p>Ao tocar em "Contato e sugestões", no final de Ajustes, nosso endereço de e-mail é exibido. Ao tocar no endereço, seu app de e-mail é aberto, e o e-mail que você escrever é entregue a nós. Quem envia é o seu app de e-mail; o app em si não coleta nada.</p>
 
 <h2>2. Permissões</h2>
 <table>
@@ -759,7 +759,7 @@
 <p>As moedas recebidas em uma compra reembolsada, e as histórias desbloqueadas com essas moedas, são retiradas.</p>
 
 <h2>4. Anúncios</h2>
-<p>Os anúncios são exibidos apenas para usuários sem assinatura — um banner na parte inferior da tela e um anúncio em vídeo premiado que só é reproduzido quando você mesmo toca em "Assistir a um anúncio". Ao assinar, todos os anúncios são removidos.</p>
+<p>Os anúncios são exibidos apenas para usuários sem assinatura — um banner na parte inferior da tela e um anúncio em vídeo premiado que só é reproduzido quando você mesmo toca em um botão como "Ver um anúncio e o guia". Ao assinar, todos os anúncios são removidos.</p>
 <ul>
 <li><strong>Rede de anúncios</strong> — Os anúncios são veiculados pelo LevelPlay da Unity (antigo ironSource). Outras redes de anúncios mediadas pelo LevelPlay também podem participar. Entre as redes de anúncios intermediadas pelo LevelPlay estão Unity Ads, Liftoff Monetize, Meta Audience Network (Meta Platforms, Inc.).</li>
 <li><strong>O que ela lê</strong> — Identificadores de publicidade (IDFA/IDFV, ID de publicidade), informações do aparelho como modelo, sistema operacional, versão do app e idioma, país ou cidade aproximados deduzidos do seu endereço IP, visualizações e toques em anúncios, e diagnósticos do SDK de anúncios. A rede de anúncios lê esses dados diretamente do seu aparelho; nós nunca os recebemos nem armazenamos.</li>
@@ -772,7 +772,7 @@
 
 <h2>5. Todas as solicitações que o app envia</h2>
 <ul>
-<li><strong>Pinturas e histórias (Cloudflare)</strong> — O app baixa a lista de pinturas e histórias, as traduções do idioma escolhido e os arquivos de imagem do nosso servidor de arte (museum-art.art-cdn.workers.dev, arquivos estáticos da Cloudflare). São apenas downloads; nenhum dado seu é enviado. Uma solicitação ao mesmo servidor pede apenas a hora atual, para que as moedas da assinatura sejam entregues na data certa e as moedas ganhas com anúncios sejam contadas por semana.</li>
+<li><strong>Pinturas e histórias (Cloudflare)</strong> — O app baixa a lista de pinturas e histórias, as traduções do idioma escolhido e os arquivos de imagem do nosso servidor de arte (museum-art.art-cdn.workers.dev, arquivos estáticos da Cloudflare). São apenas downloads; nenhum dado seu é enviado. O app também pede ao mesmo servidor apenas a hora atual ao ser aberto e sempre que você volta a ele e, se não a recebeu nesse momento, logo antes de um anúncio que dá uma moeda, para que as moedas da assinatura sejam entregues na data certa e as moedas ganhas com anúncios sejam contadas por semana.</li>
 <li><strong>Verificação de versão (Netlify)</strong> — Ao iniciar, o app lê um pequeno arquivo que informa se a versão atual pode continuar funcionando e as configurações de anúncios (usadas para desligar os anúncios em caso de emergência). Ele apenas lê; nenhum dado seu é enviado.</li>
 <li><strong>Verificação de atualização do app (Expo)</strong> — Ao iniciar, o app pergunta ao servidor de atualizações da Expo se há uma nova atualização de telas disponível. Nenhuma informação pessoal é incluída.</li>
 <li><strong>Solicitações de anúncios</strong> — Usuários sem assinatura se conectam à rede de anúncios para receber anúncios (seção 4). Depois que você assina, o app não se conecta mais à rede de anúncios.</li>
@@ -825,7 +825,7 @@
 <h2>12. Seus direitos</h2>
 <p>De acordo com as leis de privacidade aplicáveis, você pode solicitar acesso, correção, exclusão ou suspensão do tratamento dos seus dados pessoais. Como não temos nenhum dado pessoal, não há o que solicitar, e você pode apagar os dados do seu aparelho a qualquer momento excluindo o app.</p>
 <p><strong>Como exercer seus direitos</strong> — Envie um e-mail para o endereço da seção 14. O responsável legal ou alguém que você autorize também pode fazer o pedido em seu nome, anexando uma carta de autorização. Agimos em até 10 dias após receber o pedido e informamos o resultado por e-mail; se recusarmos ou adiarmos, explicamos o motivo e como contestar. Para um e-mail de contato que você nos enviou, peça por e-mail e o mostraremos, corrigiremos ou apagaremos imediatamente.</p>
-<p><strong>Recusar o identificador de publicidade</strong> — iPhone: Ajustes → Privacidade e Segurança → Rastreamento, e desative este app (ou "Permitir que Apps Solicitem Rastreamento"). Você também pode desativar Anúncios Personalizados em Ajustes → Privacidade e Segurança → Publicidade da Apple. Android: Configurações → Privacidade (ou Google) → Anúncios → Excluir ID de publicidade. No EEE, no Reino Unido e na Suíça, você também pode alterar isso em Configurações do app → Anúncios personalizados. O app de quem assina não se conecta às redes de anúncios.</p>
+<p><strong>Recusar o identificador de publicidade</strong> — iPhone: Ajustes → Privacidade e Segurança → Rastreamento, e desative este app (ou "Permitir que Apps Solicitem Rastreamento"). Você também pode desativar Anúncios Personalizados em Ajustes → Privacidade e Segurança → Publicidade da Apple. Android: Configurações → Privacidade (ou Google) → Anúncios → Excluir ID de publicidade. No EEE, no Reino Unido e na Suíça, você também pode alterar isso em Ajustes do app → Privacidade de anúncios. O app de quem assina não se conecta às redes de anúncios.</p>
 <p><strong>Portabilidade de dados</strong> — Não guardamos dados de usuários, então não há nada para transferir a outro lugar.</p>
 <p><strong>Decisões automatizadas</strong> — Não tomamos nenhuma decisão que afete você por meios totalmente automatizados (artigo 37-2 da Lei de Proteção de Informações Pessoais da Coreia). Qual anúncio uma rede de anúncios exibe segue a política dessa rede.</p>
 
@@ -866,7 +866,7 @@
 <h2>1. Données personnelles que nous collectons</h2>
 <p>Aucune. Aucune donnée personnelle — nom, coordonnées, adresse e-mail, photos ou quoi que ce soit d’autre — ne nous parvient. Il n’y a pas de compte, donc ni inscription ni connexion.</p>
 <p>Toutefois, pour afficher des publicités, le réseau publicitaire lit l’identifiant publicitaire de votre appareil et des informations générales sur l’appareil directement depuis votre appareil (section 4). Nous ne recevons ni ne conservons jamais ces valeurs.</p>
-<p>Toucher Contact en bas des Réglages affiche notre adresse e-mail. Toucher l’adresse ouvre votre app de messagerie, et l’e-mail que vous rédigez nous est remis. C’est votre app de messagerie qui l’envoie ; l’app elle-même ne collecte rien.</p>
+<p>Toucher « Contact et signalement » en bas des Réglages affiche notre adresse e-mail. Toucher l’adresse ouvre votre app de messagerie, et l’e-mail que vous rédigez nous est remis. C’est votre app de messagerie qui l’envoie ; l’app elle-même ne collecte rien.</p>
 
 <h2>2. Autorisations</h2>
 <table>
@@ -885,7 +885,7 @@
 <p>Les pièces reçues lors d’un achat remboursé, ainsi que les récits débloqués avec ces pièces, sont retirés.</p>
 
 <h2>4. Publicité</h2>
-<p>Les publicités ne sont affichées qu’aux utilisateurs sans abonnement — une bannière en bas de l’écran et une vidéo publicitaire avec récompense qui ne se lance que lorsque vous touchez vous-même « Regarder une pub ». S’abonner supprime toutes les publicités.</p>
+<p>Les publicités ne sont affichées qu’aux utilisateurs sans abonnement — une bannière en bas de l’écran et une vidéo publicitaire avec récompense qui ne se lance que lorsque vous touchez vous-même un bouton comme « Voir une pub, puis le guide ». S’abonner supprime toutes les publicités.</p>
 <ul>
 <li><strong>Réseau publicitaire</strong> — Les publicités sont diffusées via LevelPlay d’Unity (anciennement ironSource). D’autres réseaux publicitaires en médiation via LevelPlay peuvent aussi participer. Parmi les réseaux publicitaires médiatisés par LevelPlay figurent Unity Ads, Liftoff Monetize, Meta Audience Network (Meta Platforms, Inc.).</li>
 <li><strong>Ce qu’il lit</strong> — Les identifiants publicitaires (IDFA/IDFV, identifiant publicitaire Android), des informations sur l’appareil comme le modèle, le système d’exploitation, la version de l’app et la langue, le pays ou la ville approximatifs déduits de votre adresse IP, les affichages et les touches sur les publicités, ainsi que les diagnostics du SDK publicitaire. Le réseau publicitaire les lit directement depuis votre appareil ; nous ne les recevons ni ne les conservons jamais.</li>
@@ -898,7 +898,7 @@
 
 <h2>5. Toutes les requêtes envoyées par l’app</h2>
 <ul>
-<li><strong>Tableaux et récits (Cloudflare)</strong> — L’app télécharge la liste des tableaux et des récits, les traductions dans la langue choisie et les fichiers d’images depuis notre hébergement d’œuvres (museum-art.art-cdn.workers.dev, fichiers statiques Cloudflare). Ce sont uniquement des téléchargements ; aucune de vos données n’est envoyée. Une requête vers le même hébergement demande seulement l’heure actuelle, afin que les pièces d’abonnement soient attribuées à la bonne date et que les pièces obtenues grâce aux publicités soient comptées par semaine.</li>
+<li><strong>Tableaux et récits (Cloudflare)</strong> — L’app télécharge la liste des tableaux et des récits, les traductions dans la langue choisie et les fichiers d’images depuis notre hébergement d’œuvres (museum-art.art-cdn.workers.dev, fichiers statiques Cloudflare). Ce sont uniquement des téléchargements ; aucune de vos données n’est envoyée. L’app demande aussi au même hébergement uniquement l’heure actuelle à son ouverture et chaque fois que vous y revenez, ainsi que, si elle ne l’a pas reçue à ce moment-là, juste avant une publicité qui rapporte une pièce, afin que les pièces d’abonnement soient attribuées à la bonne date et que les pièces obtenues grâce aux publicités soient comptées par semaine.</li>
 <li><strong>Vérification de version (Netlify)</strong> — Au démarrage, l’app lit un petit fichier indiquant si la version actuelle peut continuer à fonctionner, ainsi que les réglages publicitaires (utilisés pour couper les publicités en cas d’urgence). Elle ne fait que lire ; aucune de vos données n’est envoyée.</li>
 <li><strong>Vérification des mises à jour de l’app (Expo)</strong> — Au démarrage, l’app demande au serveur de mises à jour d’Expo si une nouvelle mise à jour des écrans est disponible. Aucune donnée personnelle n’est incluse.</li>
 <li><strong>Requêtes publicitaires</strong> — Les utilisateurs sans abonnement se connectent au réseau publicitaire pour recevoir des publicités (section 4). Une fois abonné, l’app ne se connecte plus au réseau publicitaire.</li>
@@ -950,7 +950,7 @@
 <h2>12. Vos droits</h2>
 <p>Conformément aux lois applicables en matière de protection des données, vous pouvez demander l’accès, la rectification, l’effacement ou la suspension du traitement de vos données personnelles. Comme nous ne détenons aucune donnée personnelle, il n’y a rien à demander, et vous pouvez effacer à tout moment les données de votre appareil en supprimant l’app.</p>
 <p><strong>Comment exercer vos droits</strong> — Écrivez-nous à l’adresse e-mail de la section 14. Un représentant légal ou une personne que vous autorisez peut aussi faire la demande en votre nom en joignant une lettre d’autorisation. Nous agissons dans les 10 jours suivant la réception de la demande et vous communiquons le résultat par e-mail ; si nous refusons ou retardons, nous expliquons pourquoi et comment contester. Pour un e-mail d’assistance que vous nous avez envoyé, demandez-le par e-mail et nous vous le montrerons, le corrigerons ou le supprimerons immédiatement.</p>
-<p><strong>Refuser l’identifiant publicitaire</strong> — iPhone : Réglages → Confidentialité et sécurité → Suivi, puis désactivez cette app (ou « Autoriser les demandes de suivi des apps »). Vous pouvez aussi désactiver les publicités personnalisées dans Réglages → Confidentialité et sécurité → Publicité Apple. Android : Paramètres → Confidentialité (ou Google) → Annonces → Supprimer l’identifiant publicitaire. Dans l’EEE, au Royaume-Uni et en Suisse, vous pouvez aussi modifier ce choix dans Réglages → Annonces personnalisées de l’app. L’app des abonnés ne se connecte pas aux réseaux publicitaires.</p>
+<p><strong>Refuser l’identifiant publicitaire</strong> — iPhone : Réglages → Confidentialité et sécurité → Suivi, puis désactivez cette app (ou « Autoriser les demandes de suivi des apps »). Vous pouvez aussi désactiver les publicités personnalisées dans Réglages → Confidentialité et sécurité → Publicité Apple. Android : Paramètres → Confidentialité (ou Google) → Annonces → Supprimer l’identifiant publicitaire. Dans l’EEE, au Royaume-Uni et en Suisse, vous pouvez aussi modifier ce choix dans Réglages → Confidentialité des annonces de l’app. L’app des abonnés ne se connecte pas aux réseaux publicitaires.</p>
 <p><strong>Portabilité des données</strong> — Nous ne conservons aucune donnée d’utilisateur ; il n’y a donc rien à transférer ailleurs.</p>
 <p><strong>Décisions automatisées</strong> — Nous ne prenons aucune décision vous concernant par des moyens entièrement automatisés (article 37-2 de la loi coréenne sur la protection des informations personnelles). La publicité qu’un réseau publicitaire affiche relève de la politique de ce réseau.</p>
 
@@ -1024,7 +1024,7 @@
 
 <h2>5. Semua permintaan yang dikirim aplikasi</h2>
 <ul>
-<li><strong>Lukisan dan kisah (Cloudflare)</strong> — Aplikasi mengunduh daftar lukisan dan kisah, terjemahan untuk bahasa yang Anda pilih, dan file gambar dari host karya seni kami (museum-art.art-cdn.workers.dev, file statis Cloudflare). Ini hanya unduhan; tidak ada data Anda yang dikirim. Satu permintaan ke host yang sama hanya menanyakan waktu saat ini, agar koin langganan diberikan pada tanggal yang tepat dan koin dari iklan dihitung per minggu.</li>
+<li><strong>Lukisan dan kisah (Cloudflare)</strong> — Aplikasi mengunduh daftar lukisan dan kisah, terjemahan untuk bahasa yang Anda pilih, dan file gambar dari host karya seni kami (museum-art.art-cdn.workers.dev, file statis Cloudflare). Ini hanya unduhan; tidak ada data Anda yang dikirim. Aplikasi juga menanyakan hanya waktu saat ini ke host yang sama saat Anda membuka aplikasi dan setiap kali Anda kembali ke aplikasi, serta, jika saat itu waktu tidak diterima, tepat sebelum iklan yang memberi koin, agar koin langganan diberikan pada tanggal yang tepat dan koin dari iklan dihitung per minggu.</li>
 <li><strong>Pemeriksaan versi (Netlify)</strong> — Saat aplikasi dimulai, aplikasi membaca satu file kecil yang menyatakan apakah versi saat ini boleh tetap berjalan, serta pengaturan iklan (digunakan untuk mematikan iklan dalam keadaan darurat). Aplikasi hanya membaca; tidak ada data Anda yang dikirim.</li>
 <li><strong>Pemeriksaan pembaruan aplikasi (Expo)</strong> — Saat aplikasi dimulai, aplikasi menanyakan ke server pembaruan Expo apakah ada pembaruan layar baru. Tidak ada informasi pribadi yang disertakan.</li>
 <li><strong>Permintaan iklan</strong> — Pengguna tanpa langganan terhubung ke jaringan iklan untuk menerima iklan (bagian 4). Setelah Anda berlangganan, aplikasi tidak lagi terhubung ke jaringan iklan.</li>
@@ -1150,7 +1150,7 @@
 
 <h2>5. Semua permintaan yang dihantar oleh apl</h2>
 <ul>
-<li><strong>Lukisan dan kisah (Cloudflare)</strong> — Apl memuat turun senarai lukisan dan kisah, terjemahan bagi bahasa pilihan anda, dan fail imej daripada hos karya seni kami (museum-art.art-cdn.workers.dev, fail statik Cloudflare). Ini hanya muat turun; tiada data anda dihantar. Satu permintaan ke hos yang sama hanya bertanya waktu semasa, supaya syiling langganan diberikan pada tarikh yang betul dan syiling daripada iklan dikira mengikut minggu.</li>
+<li><strong>Lukisan dan kisah (Cloudflare)</strong> — Apl memuat turun senarai lukisan dan kisah, terjemahan bagi bahasa pilihan anda, dan fail imej daripada hos karya seni kami (museum-art.art-cdn.workers.dev, fail statik Cloudflare). Ini hanya muat turun; tiada data anda dihantar. Apl juga bertanya hanya waktu semasa kepada hos yang sama apabila anda membuka apl dan setiap kali anda kembali kepadanya, serta, jika waktu tidak diterima ketika itu, sejurus sebelum iklan yang memberi syiling, supaya syiling langganan diberikan pada tarikh yang betul dan syiling daripada iklan dikira mengikut minggu.</li>
 <li><strong>Semakan versi (Netlify)</strong> — Apabila apl dimulakan, ia membaca satu fail kecil yang menyatakan sama ada versi semasa boleh terus berjalan, serta tetapan iklan (digunakan untuk mematikan iklan dalam kecemasan). Ia hanya membaca; tiada data anda dihantar.</li>
 <li><strong>Semakan kemas kini apl (Expo)</strong> — Apabila apl dimulakan, ia bertanya kepada pelayan kemas kini Expo sama ada kemas kini skrin baharu tersedia. Tiada maklumat peribadi disertakan.</li>
 <li><strong>Permintaan iklan</strong> — Pengguna tanpa langganan bersambung ke rangkaian iklan untuk menerima iklan (seksyen 4). Selepas anda melanggan, apl tidak lagi bersambung ke rangkaian iklan.</li>
@@ -1276,7 +1276,7 @@
 
 <h2>5. Mọi yêu cầu mà ứng dụng gửi ra ngoài</h2>
 <ul>
-<li><strong>Tải tranh và bài thuyết minh (Cloudflare)</strong> — Ứng dụng tải danh sách tranh và bài thuyết minh mới, bản dịch theo ngôn ngữ bạn chọn, và tệp tranh từ nơi phân phối tranh của chúng tôi (museum-art.art-cdn.workers.dev, tệp tĩnh trên Cloudflare). Chỉ tải về; không gửi kèm bất kỳ dữ liệu nào của bạn. Ứng dụng gửi một yêu cầu tới cùng nơi đó chỉ để hỏi giờ hiện tại, nhằm trao xu của gói đăng ký đúng ngày và đếm số lần nhận xu từ quảng cáo theo tuần.</li>
+<li><strong>Tải tranh và bài thuyết minh (Cloudflare)</strong> — Ứng dụng tải danh sách tranh và bài thuyết minh mới, bản dịch theo ngôn ngữ bạn chọn, và tệp tranh từ nơi phân phối tranh của chúng tôi (museum-art.art-cdn.workers.dev, tệp tĩnh trên Cloudflare). Chỉ tải về; không gửi kèm bất kỳ dữ liệu nào của bạn. Khi bạn mở ứng dụng và mỗi lần bạn quay lại ứng dụng, cũng như ngay trước quảng cáo nhận xu nếu lúc đó chưa nhận được giờ, ứng dụng gửi yêu cầu tới cùng nơi đó chỉ để hỏi giờ hiện tại, nhằm trao xu của gói đăng ký đúng ngày và đếm số lần nhận xu từ quảng cáo theo tuần.</li>
 <li><strong>Kiểm tra phiên bản (Netlify)</strong> — Khi mở ứng dụng, ứng dụng đọc một tệp nhỏ ghi "phiên bản hiện tại có được tiếp tục dùng hay không" và cài đặt quảng cáo (giá trị dùng khi cần tắt quảng cáo khẩn cấp). Chỉ đọc; không gửi kèm bất kỳ dữ liệu nào của bạn.</li>
 <li><strong>Kiểm tra cập nhật ứng dụng (Expo)</strong> — Khi mở ứng dụng, ứng dụng hỏi máy chủ cập nhật của Expo xem có bản cập nhật màn hình mới không. Không kèm thông tin cá nhân.</li>
 <li><strong>Yêu cầu quảng cáo</strong> — Người dùng chưa đăng ký gói kết nối với mạng quảng cáo để nhận quảng cáo (mục 4). Sau khi bạn đăng ký, ứng dụng không còn kết nối với mạng quảng cáo.</li>
@@ -1402,7 +1402,7 @@
 
 <h2>5. คำขอทั้งหมดที่แอปส่งออกไป</h2>
 <ul>
-<li><strong>การดาวน์โหลดภาพวาดและบทบรรยาย (Cloudflare)</strong> — แอปดาวน์โหลดรายการภาพวาดและบทบรรยายใหม่ คำแปลในภาษาที่คุณเลือก และไฟล์ภาพวาด จากแหล่งเผยแพร่ภาพวาดของเรา (museum-art.art-cdn.workers.dev, ไฟล์แบบสแตติกบน Cloudflare) เป็นการดาวน์โหลดเท่านั้น ไม่มีการส่งข้อมูลใด ๆ ของคุณไป แอปส่งคำขอหนึ่งครั้งไปยังแหล่งเดียวกันเพื่อถามเพียงเวลาปัจจุบัน เพื่อให้เหรียญของการสมัครสมาชิกตรงตามวันที่ และเพื่อนับจำนวนครั้งที่ได้รับเหรียญจากโฆษณาเป็นรายสัปดาห์</li>
+<li><strong>การดาวน์โหลดภาพวาดและบทบรรยาย (Cloudflare)</strong> — แอปดาวน์โหลดรายการภาพวาดและบทบรรยายใหม่ คำแปลในภาษาที่คุณเลือก และไฟล์ภาพวาด จากแหล่งเผยแพร่ภาพวาดของเรา (museum-art.art-cdn.workers.dev, ไฟล์แบบสแตติกบน Cloudflare) เป็นการดาวน์โหลดเท่านั้น ไม่มีการส่งข้อมูลใด ๆ ของคุณไป แอปส่งคำขอไปยังแหล่งเดียวกันเพื่อถามเพียงเวลาปัจจุบันเมื่อคุณเปิดแอปและทุกครั้งที่คุณกลับมาที่แอป และหากตอนนั้นไม่ได้รับเวลา ก็จะส่งอีกก่อนเล่นโฆษณาที่ให้เหรียญ เพื่อให้เหรียญของการสมัครสมาชิกตรงตามวันที่ และเพื่อนับจำนวนครั้งที่ได้รับเหรียญจากโฆษณาเป็นรายสัปดาห์</li>
 <li><strong>การตรวจสอบเวอร์ชัน (Netlify)</strong> — เมื่อเปิดแอป แอปจะอ่านไฟล์เล็ก ๆ หนึ่งไฟล์ที่ระบุว่า "เวอร์ชันปัจจุบันใช้งานต่อได้หรือไม่" และการตั้งค่าโฆษณา (ค่าที่ใช้เมื่อต้องปิดโฆษณาอย่างเร่งด่วน) เป็นการอ่านเท่านั้น ไม่มีการส่งข้อมูลใด ๆ ของคุณไป</li>
 <li><strong>การตรวจสอบอัปเดตแอป (Expo)</strong> — เมื่อเปิดแอป แอปจะถามเซิร์ฟเวอร์อัปเดตของ Expo ว่ามีอัปเดตหน้าจอใหม่หรือไม่ ไม่มีข้อมูลส่วนบุคคลรวมอยู่ด้วย</li>
 <li><strong>คำขอโฆษณา</strong> — ผู้ใช้ที่ไม่ได้สมัครสมาชิกจะเชื่อมต่อกับเครือข่ายโฆษณาเพื่อรับโฆษณา (ข้อ 4) หลังจากสมัครสมาชิกแล้ว แอปจะไม่เชื่อมต่อกับเครือข่ายโฆษณาอีก</li>
@@ -1528,7 +1528,7 @@
 
 <h2>5. ऐप द्वारा भेजे जाने वाले सभी अनुरोध</h2>
 <ul>
-<li><strong>चित्र और कहानियाँ (Cloudflare)</strong> — ऐप चित्रों और कहानियों की सूची, आपकी चुनी भाषा के अनुवाद, और चित्र फ़ाइलें हमारे आर्ट होस्ट (museum-art.art-cdn.workers.dev, Cloudflare स्थिर फ़ाइलें) से डाउनलोड करता है। ये केवल डाउनलोड हैं; आपका कोई भी डेटा नहीं भेजा जाता। उसी होस्ट को भेजा जाने वाला एक अनुरोध केवल मौजूदा समय पूछता है, ताकि सब्सक्रिप्शन के सिक्के सही तारीख़ पर दिए जा सकें और विज्ञापनों से मिले सिक्कों की गिनती हफ़्ते के हिसाब से हो सके।</li>
+<li><strong>चित्र और कहानियाँ (Cloudflare)</strong> — ऐप चित्रों और कहानियों की सूची, आपकी चुनी भाषा के अनुवाद, और चित्र फ़ाइलें हमारे आर्ट होस्ट (museum-art.art-cdn.workers.dev, Cloudflare स्थिर फ़ाइलें) से डाउनलोड करता है। ये केवल डाउनलोड हैं; आपका कोई भी डेटा नहीं भेजा जाता। ऐप खोलने पर और हर बार ऐप पर लौटने पर, और तब समय न मिला हो तो सिक्का देने वाले विज्ञापन से ठीक पहले भी, ऐप उसी होस्ट से केवल मौजूदा समय पूछता है, ताकि सब्सक्रिप्शन के सिक्के सही तारीख़ पर दिए जा सकें और विज्ञापनों से मिले सिक्कों की गिनती हफ़्ते के हिसाब से हो सके।</li>
 <li><strong>वर्ज़न जाँच (Netlify)</strong> — ऐप शुरू होने पर यह एक छोटी फ़ाइल पढ़ता है, जिसमें लिखा होता है कि मौजूदा वर्ज़न चलता रह सकता है या नहीं, और विज्ञापन सेटिंग (आपात स्थिति में विज्ञापन बंद करने के लिए इस्तेमाल)। यह केवल पढ़ता है; आपका कोई भी डेटा नहीं भेजा जाता।</li>
 <li><strong>ऐप अपडेट जाँच (Expo)</strong> — ऐप शुरू होने पर यह Expo के अपडेट सर्वर से पूछता है कि कोई नया स्क्रीन अपडेट उपलब्ध है या नहीं। इसमें कोई व्यक्तिगत जानकारी नहीं होती।</li>
 <li><strong>विज्ञापन अनुरोध</strong> — जिन उपयोगकर्ताओं के पास सब्सक्रिप्शन नहीं है, वे विज्ञापन पाने के लिए विज्ञापन नेटवर्क से जुड़ते हैं (खंड 4)। सब्सक्राइब करने के बाद ऐप विज्ञापन नेटवर्क से नहीं जुड़ता।</li>
@@ -1654,7 +1654,7 @@
 
 <h2>5. كل الطلبات التي يرسلها التطبيق</h2>
 <ul>
-<li><strong>اللوحات والقصص (Cloudflare)</strong> — ينزّل التطبيق قائمة اللوحات والقصص، والترجمات للغة التي اخترتها، وملفات الصور من مضيف الأعمال الفنية لدينا (museum-art.art-cdn.workers.dev، ملفات ثابتة على Cloudflare). هذه تنزيلات فقط، ولا تُرسَل أي من بياناتك. وهناك طلب واحد إلى المضيف نفسه يسأل عن الوقت الحالي فقط، كي تُمنح عملات الاشتراك في التاريخ الصحيح وتُحتسب العملات التي تحصل عليها من الإعلانات أسبوعيًا.</li>
+<li><strong>اللوحات والقصص (Cloudflare)</strong> — ينزّل التطبيق قائمة اللوحات والقصص، والترجمات للغة التي اخترتها، وملفات الصور من مضيف الأعمال الفنية لدينا (museum-art.art-cdn.workers.dev، ملفات ثابتة على Cloudflare). هذه تنزيلات فقط، ولا تُرسَل أي من بياناتك. ويسأل التطبيق المضيف نفسه عن الوقت الحالي فقط عند فتح التطبيق وفي كل مرة تعود إليه، وكذلك قبل تشغيل إعلان يمنح عملة مباشرةً إذا لم يحصل على الوقت حينها، كي تُمنح عملات الاشتراك في التاريخ الصحيح وتُحتسب العملات التي تحصل عليها من الإعلانات أسبوعيًا.</li>
 <li><strong>التحقق من الإصدار (Netlify)</strong> — عند بدء التطبيق يقرأ ملفًا صغيرًا واحدًا يذكر ما إذا كان الإصدار الحالي يمكنه الاستمرار في العمل، إلى جانب إعدادات الإعلانات (تُستخدم لإيقاف الإعلانات في حالات الطوارئ). يُقرأ فقط، ولا تُرسَل أي من بياناتك.</li>
 <li><strong>التحقق من تحديثات التطبيق (Expo)</strong> — عند بدء التطبيق يسأل خادم تحديثات Expo عمّا إذا كان هناك تحديث جديد للشاشات. لا يتضمن أي معلومات شخصية.</li>
 <li><strong>طلبات الإعلانات</strong> — يتصل المستخدمون غير المشتركين بشبكة الإعلانات لتلقي الإعلانات (القسم 4). وبعد الاشتراك لا يتصل التطبيق بشبكة الإعلانات.</li>
@@ -1780,7 +1780,7 @@
 
 <h2>5. 应用对外发出的请求——全部</h2>
 <ul>
-<li><strong>下载画作与解说（Cloudflare）</strong>——从我们的画作分发处（museum-art.art-cdn.workers.dev，Cloudflare 静态文件）下载新的画作与解说列表、所选语言的翻译，以及画作文件。只下载，不附带你的任何数据。应用会向同一处发出一次只询问当前时间的请求，用来在正确的日期发放订阅金币，并按周统计通过广告获得金币的次数。</li>
+<li><strong>下载画作与解说（Cloudflare）</strong>——从我们的画作分发处（museum-art.art-cdn.workers.dev，Cloudflare 静态文件）下载新的画作与解说列表、所选语言的翻译，以及画作文件。只下载，不附带你的任何数据。每次打开应用和回到应用时，以及当时未能取得时间的话，在播放可获得金币的广告之前，应用会向同一处发出只询问当前时间的请求，用来在正确的日期发放订阅金币，并按周统计通过广告获得金币的次数。</li>
 <li><strong>版本确认（Netlify）</strong>——打开应用时，会读取一个小文件，里面记录了「当前版本是否可以继续使用」以及广告设置（需要紧急关闭广告时使用的值）。只读取，不附带你的任何数据。</li>
 <li><strong>应用更新确认（Expo）</strong>——打开应用时，会向 Expo 更新服务器询问是否有新的界面更新。不包含个人信息。</li>
 <li><strong>广告请求</strong>——未订阅的用户会连接广告网络接收广告（第 4 条）。订阅之后，应用不再连接广告网络。</li>
@@ -1906,7 +1906,7 @@
 
 <h2>5. অ্যাপ যে সব অনুরোধ পাঠায়</h2>
 <ul>
-<li><strong>ছবি ও গল্প (Cloudflare)</strong> — অ্যাপটি ছবি ও গল্পের তালিকা, আপনার বেছে নেওয়া ভাষার অনুবাদ, এবং ছবির ফাইল আমাদের আর্ট হোস্ট (museum-art.art-cdn.workers.dev, Cloudflare স্ট্যাটিক ফাইল) থেকে ডাউনলোড করে। এগুলো শুধু ডাউনলোড; আপনার কোনো ডেটা পাঠানো হয় না। একই হোস্টে একটি অনুরোধ শুধু বর্তমান সময় জানতে চায়, যাতে সাবস্ক্রিপশনের কয়েন সঠিক তারিখে দেওয়া যায় এবং বিজ্ঞাপন থেকে পাওয়া কয়েন সপ্তাহ অনুযায়ী গোনা যায়।</li>
+<li><strong>ছবি ও গল্প (Cloudflare)</strong> — অ্যাপটি ছবি ও গল্পের তালিকা, আপনার বেছে নেওয়া ভাষার অনুবাদ, এবং ছবির ফাইল আমাদের আর্ট হোস্ট (museum-art.art-cdn.workers.dev, Cloudflare স্ট্যাটিক ফাইল) থেকে ডাউনলোড করে। এগুলো শুধু ডাউনলোড; আপনার কোনো ডেটা পাঠানো হয় না। অ্যাপ খোলার সময় ও প্রতিবার অ্যাপে ফিরে এলে, আর তখন সময় না পাওয়া গেলে কয়েন পাওয়ার বিজ্ঞাপনের ঠিক আগেও, অ্যাপ একই হোস্টের কাছে শুধু বর্তমান সময় জানতে চায়, যাতে সাবস্ক্রিপশনের কয়েন সঠিক তারিখে দেওয়া যায় এবং বিজ্ঞাপন থেকে পাওয়া কয়েন সপ্তাহ অনুযায়ী গোনা যায়।</li>
 <li><strong>সংস্করণ যাচাই (Netlify)</strong> — অ্যাপ চালু হলে এটি একটি ছোট ফাইল পড়ে, যাতে লেখা থাকে বর্তমান সংস্করণ চালু থাকতে পারবে কি না, এবং বিজ্ঞাপন সেটিং (জরুরি অবস্থায় বিজ্ঞাপন বন্ধ করতে ব্যবহৃত)। এটি শুধু পড়ে; আপনার কোনো ডেটা পাঠানো হয় না।</li>
 <li><strong>অ্যাপ আপডেট যাচাই (Expo)</strong> — অ্যাপ চালু হলে এটি Expo-র আপডেট সার্ভারকে জিজ্ঞেস করে নতুন কোনো স্ক্রিন আপডেট আছে কি না। এতে কোনো ব্যক্তিগত তথ্য থাকে না।</li>
 <li><strong>বিজ্ঞাপন অনুরোধ</strong> — সাবস্ক্রিপশন ছাড়া ব্যবহারকারীরা বিজ্ঞাপন পেতে বিজ্ঞাপন নেটওয়ার্কের সঙ্গে সংযুক্ত হন (অনুচ্ছেদ 4)। সাবস্ক্রাইব করার পর অ্যাপটি আর বিজ্ঞাপন নেটওয়ার্কের সঙ্গে সংযুক্ত হয় না।</li>
@@ -2032,7 +2032,7 @@
 
 <h2>5. ایپ کی بھیجی جانے والی تمام درخواستیں</h2>
 <ul>
-<li><strong>تصاویر اور کہانیاں (Cloudflare)</strong> — ایپ تصاویر اور کہانیوں کی فہرست، آپ کی منتخب زبان کے ترجمے، اور تصویری فائلیں ہمارے آرٹ ہوسٹ (museum-art.art-cdn.workers.dev، Cloudflare کی جامد فائلیں) سے ڈاؤن لوڈ کرتی ہے۔ یہ صرف ڈاؤن لوڈ ہیں؛ آپ کا کوئی ڈیٹا نہیں بھیجا جاتا۔ اسی ہوسٹ کو بھیجی جانے والی ایک درخواست صرف موجودہ وقت پوچھتی ہے، تاکہ سبسکرپشن کے سکے درست تاریخ پر دیے جائیں اور اشتہارات سے ملے سکوں کی گنتی ہفتہ وار ہو۔</li>
+<li><strong>تصاویر اور کہانیاں (Cloudflare)</strong> — ایپ تصاویر اور کہانیوں کی فہرست، آپ کی منتخب زبان کے ترجمے، اور تصویری فائلیں ہمارے آرٹ ہوسٹ (museum-art.art-cdn.workers.dev، Cloudflare کی جامد فائلیں) سے ڈاؤن لوڈ کرتی ہے۔ یہ صرف ڈاؤن لوڈ ہیں؛ آپ کا کوئی ڈیٹا نہیں بھیجا جاتا۔ ایپ کھولنے پر اور ہر بار ایپ پر واپس آنے پر، اور اگر اس وقت وقت موصول نہ ہوا ہو تو سکہ دینے والے اشتہار سے عین پہلے بھی، ایپ اسی ہوسٹ سے صرف موجودہ وقت پوچھتی ہے، تاکہ سبسکرپشن کے سکے درست تاریخ پر دیے جائیں اور اشتہارات سے ملے سکوں کی گنتی ہفتہ وار ہو۔</li>
 <li><strong>ورژن کی جانچ (Netlify)</strong> — ایپ شروع ہونے پر ایک چھوٹی فائل پڑھتی ہے جس میں لکھا ہوتا ہے کہ موجودہ ورژن چلتا رہ سکتا ہے یا نہیں، اور اشتہاری ترتیبات (ہنگامی صورت میں اشتہارات بند کرنے کے لیے استعمال ہوتی ہیں)۔ یہ صرف پڑھتی ہے؛ آپ کا کوئی ڈیٹا نہیں بھیجا جاتا۔</li>
 <li><strong>ایپ اپ ڈیٹ کی جانچ (Expo)</strong> — ایپ شروع ہونے پر Expo کے اپ ڈیٹ سرور سے پوچھتی ہے کہ کوئی نئی اسکرین اپ ڈیٹ دستیاب ہے یا نہیں۔ اس میں کوئی ذاتی معلومات شامل نہیں ہوتیں۔</li>
 <li><strong>اشتہاری درخواستیں</strong> — سبسکرپشن کے بغیر صارفین اشتہارات وصول کرنے کے لیے اشتہاری نیٹ ورک سے جڑتے ہیں (حصہ 4)۔ سبسکرائب کرنے کے بعد ایپ اشتہاری نیٹ ورک سے نہیں جڑتی۔</li>
@@ -2158,7 +2158,7 @@
 
 <h2>5. Bawat request na ipinapadala ng app palabas — lahat</h2>
 <ul>
-<li><strong>Mga painting at story (Cloudflare)</strong> — Dina-download ng app ang listahan ng mga painting at story, mga salin para sa wikang pinili mo, at mga image file mula sa art host namin (museum-art.art-cdn.workers.dev, mga static file ng Cloudflare). Pag-download lang ito; walang data mo na ipinapadala. Isang request sa parehong host ang nagtatanong lang ng kasalukuyang oras, para maibigay ang mga subscription coin sa tamang petsa at mabilang kada linggo ang mga coin na nakuha sa ads.</li>
+<li><strong>Mga painting at story (Cloudflare)</strong> — Dina-download ng app ang listahan ng mga painting at story, mga salin para sa wikang pinili mo, at mga image file mula sa art host namin (museum-art.art-cdn.workers.dev, mga static file ng Cloudflare). Pag-download lang ito; walang data mo na ipinapadala. Kasalukuyang oras lang din ang itinatanong ng app sa parehong host kapag binuksan mo ang app at tuwing babalik ka rito, at, kung walang natanggap na oras noon, bago mismo ang ad na nagbibigay ng coin, para maibigay ang mga subscription coin sa tamang petsa at mabilang kada linggo ang mga coin na nakuha sa ads.</li>
 <li><strong>Pag-check ng bersyon (Netlify)</strong> — Pagbukas ng app, binabasa nito ang isang maliit na file na nagsasabi kung puwedeng magpatuloy ang kasalukuyang bersyon, at ang mga ad setting (ginagamit para patayin ang ads kapag may emergency). Nagbabasa lang ito; walang data mo na ipinapadala.</li>
 <li><strong>Pag-check ng update ng app (Expo)</strong> — Pagbukas ng app, tinatanong nito ang update server ng Expo kung may bagong screen update. Walang kasamang personal na impormasyon.</li>
 <li><strong>Mga ad request</strong> — Kumokonekta sa ad network ang mga user na walang subscription para makatanggap ng ads (seksyon 4). Pagkatapos mong mag-subscribe, hindi na kumokonekta ang app sa ad network.</li>
@@ -2284,7 +2284,7 @@
 
 <h2>5. செயலி அனுப்பும் எல்லாக் கோரிக்கைகளும்</h2>
 <ul>
-<li><strong>ஓவியங்களும் கதைகளும் (Cloudflare)</strong> — செயலி ஓவியம் மற்றும் கதைப் பட்டியல், நீங்கள் தேர்ந்தெடுத்த மொழிக்கான மொழிபெயர்ப்புகள், படக் கோப்புகள் ஆகியவற்றை எங்கள் கலை ஹோஸ்டிலிருந்து (museum-art.art-cdn.workers.dev, Cloudflare நிலைக் கோப்புகள்) பதிவிறக்குகிறது. இவை பதிவிறக்கங்கள் மட்டுமே; உங்கள் தரவு எதுவும் அனுப்பப்படுவதில்லை. அதே ஹோஸ்டுக்கான ஒரு கோரிக்கை தற்போதைய நேரத்தை மட்டுமே கேட்கிறது; சந்தா நாணயங்கள் சரியான தேதியில் வழங்கப்படுவதற்காகவும், விளம்பரங்களில் பெற்ற நாணயங்கள் வாரந்தோறும் கணக்கிடப்படுவதற்காகவும்.</li>
+<li><strong>ஓவியங்களும் கதைகளும் (Cloudflare)</strong> — செயலி ஓவியம் மற்றும் கதைப் பட்டியல், நீங்கள் தேர்ந்தெடுத்த மொழிக்கான மொழிபெயர்ப்புகள், படக் கோப்புகள் ஆகியவற்றை எங்கள் கலை ஹோஸ்டிலிருந்து (museum-art.art-cdn.workers.dev, Cloudflare நிலைக் கோப்புகள்) பதிவிறக்குகிறது. இவை பதிவிறக்கங்கள் மட்டுமே; உங்கள் தரவு எதுவும் அனுப்பப்படுவதில்லை. செயலியைத் திறக்கும்போதும், ஒவ்வொரு முறை செயலிக்குத் திரும்பும்போதும், அப்போது நேரம் கிடைக்கவில்லை என்றால் நாணயம் தரும் விளம்பரத்துக்குச் சற்று முன்பும், செயலி அதே ஹோஸ்டிடம் தற்போதைய நேரத்தை மட்டுமே கேட்கிறது; சந்தா நாணயங்கள் சரியான தேதியில் வழங்கப்படுவதற்காகவும், விளம்பரங்களில் பெற்ற நாணயங்கள் வாரந்தோறும் கணக்கிடப்படுவதற்காகவும்.</li>
 <li><strong>பதிப்புச் சரிபார்ப்பு (Netlify)</strong> — செயலி தொடங்கும்போது, தற்போதைய பதிப்பு தொடர்ந்து இயங்கலாமா என்பதையும் விளம்பர அமைப்புகளையும் (அவசரநிலையில் விளம்பரங்களை முடக்கப் பயன்படுபவை) குறிப்பிடும் ஒரு சிறிய கோப்பைப் படிக்கிறது. இது படிக்க மட்டுமே; உங்கள் தரவு எதுவும் அனுப்பப்படுவதில்லை.</li>
 <li><strong>செயலிப் புதுப்பிப்புச் சரிபார்ப்பு (Expo)</strong> — செயலி தொடங்கும்போது, புதிய திரைப் புதுப்பிப்பு உள்ளதா என்று Expo-இன் புதுப்பிப்புச் சேவையகத்திடம் கேட்கிறது. தனிப்பட்ட தகவல் எதுவும் சேர்க்கப்படுவதில்லை.</li>
 <li><strong>விளம்பரக் கோரிக்கைகள்</strong> — சந்தா இல்லாத பயனர்கள் விளம்பரங்களைப் பெற விளம்பர நெட்வொர்க்குடன் இணைகிறார்கள் (பிரிவு 4). சந்தா செலுத்திய பிறகு செயலி விளம்பர நெட்வொர்க்குடன் இணைவதில்லை.</li>
@@ -2410,7 +2410,7 @@
 
 <h2>5. యాప్ పంపే అన్ని అభ్యర్థనలు</h2>
 <ul>
-<li><strong>చిత్రాలు, కథలు (Cloudflare)</strong> — యాప్ చిత్రాలు మరియు కథల జాబితాను, మీరు ఎంచుకున్న భాష అనువాదాలను, చిత్ర ఫైల్‌లను మా ఆర్ట్ హోస్ట్ (museum-art.art-cdn.workers.dev, Cloudflare స్టాటిక్ ఫైల్‌లు) నుండి డౌన్‌లోడ్ చేస్తుంది. ఇవి డౌన్‌లోడ్‌లు మాత్రమే; మీ డేటా ఏదీ పంపబడదు. అదే హోస్ట్‌కు వెళ్లే ఒక అభ్యర్థన ప్రస్తుత సమయాన్ని మాత్రమే అడుగుతుంది, సబ్‌స్క్రిప్షన్ నాణేలు సరైన తేదీన ఇవ్వడానికి, ప్రకటనల ద్వారా వచ్చిన నాణేలను వారం వారీగా లెక్కించడానికి.</li>
+<li><strong>చిత్రాలు, కథలు (Cloudflare)</strong> — యాప్ చిత్రాలు మరియు కథల జాబితాను, మీరు ఎంచుకున్న భాష అనువాదాలను, చిత్ర ఫైల్‌లను మా ఆర్ట్ హోస్ట్ (museum-art.art-cdn.workers.dev, Cloudflare స్టాటిక్ ఫైల్‌లు) నుండి డౌన్‌లోడ్ చేస్తుంది. ఇవి డౌన్‌లోడ్‌లు మాత్రమే; మీ డేటా ఏదీ పంపబడదు. యాప్‌ను తెరిచినప్పుడు, యాప్‌కు తిరిగి వచ్చిన ప్రతిసారీ, అప్పుడు సమయం అందకపోతే నాణెం ఇచ్చే ప్రకటనకు సరిగ్గా ముందు కూడా, యాప్ అదే హోస్ట్‌ను ప్రస్తుత సమయాన్ని మాత్రమే అడుగుతుంది, సబ్‌స్క్రిప్షన్ నాణేలు సరైన తేదీన ఇవ్వడానికి, ప్రకటనల ద్వారా వచ్చిన నాణేలను వారం వారీగా లెక్కించడానికి.</li>
 <li><strong>వెర్షన్ తనిఖీ (Netlify)</strong> — యాప్ ప్రారంభమైనప్పుడు, ప్రస్తుత వెర్షన్ కొనసాగవచ్చో లేదో మరియు ప్రకటన సెట్టింగ్‌లను (అత్యవసర పరిస్థితిలో ప్రకటనలను ఆపడానికి ఉపయోగించేవి) తెలిపే ఒక చిన్న ఫైల్‌ను చదువుతుంది. ఇది చదవడం మాత్రమే; మీ డేటా ఏదీ పంపబడదు.</li>
 <li><strong>యాప్ అప్‌డేట్ తనిఖీ (Expo)</strong> — యాప్ ప్రారంభమైనప్పుడు, కొత్త స్క్రీన్ అప్‌డేట్ అందుబాటులో ఉందో లేదో Expo అప్‌డేట్ సర్వర్‌ను అడుగుతుంది. వ్యక్తిగత సమాచారం ఏదీ ఉండదు.</li>
 <li><strong>ప్రకటన అభ్యర్థనలు</strong> — సబ్‌స్క్రిప్షన్ లేని వినియోగదారులు ప్రకటనలు పొందడానికి ప్రకటన నెట్‌వర్క్‌కు కనెక్ట్ అవుతారు (విభాగం 4). మీరు సబ్‌స్క్రైబ్ చేసిన తర్వాత యాప్ ప్రకటన నెట్‌వర్క్‌కు కనెక్ట్ కాదు.</li>
@@ -2536,7 +2536,7 @@
 
 <h2>5. အက်ပ်က အပြင်သို့ ပို့သော တောင်းဆိုမှုများ — အားလုံး</h2>
 <ul>
-<li><strong>ပန်းချီကားနှင့် ရှင်းလင်းချက် ရယူခြင်း (Cloudflare)</strong> — ပန်းချီကားနှင့် ရှင်းလင်းချက် စာရင်းအသစ်၊ သင်ရွေးထားသော ဘာသာစကား၏ ဘာသာပြန်နှင့် ပန်းချီကားဖိုင်များကို ကျွန်ုပ်တို့၏ ပန်းချီကား ဖြန့်ဝေရာ (museum-art.art-cdn.workers.dev၊ Cloudflare static ဖိုင်များ) မှ ဒေါင်းလုဒ်လုပ်ပါသည်။ ဒေါင်းလုဒ်သာ လုပ်ပြီး သင့်ဒေတာ မည်သည့်တန်ဖိုးမျှ မပို့ပါ။ စာရင်းသွင်းမှု အကြွေစေ့ကို မှန်ကန်သောနေ့တွင် ပေးနိုင်ရန်နှင့် ကြော်ငြာမှ အကြွေစေ့ရရှိသည့် အကြိမ်ရေကို အပတ်စဉ် ရေတွက်ရန် ထိုနေရာတည်းသို့ လက်ရှိအချိန်ကိုသာ မေးသော တောင်းဆိုမှု တစ်ကြိမ် ပို့ပါသည်။</li>
+<li><strong>ပန်းချီကားနှင့် ရှင်းလင်းချက် ရယူခြင်း (Cloudflare)</strong> — ပန်းချီကားနှင့် ရှင်းလင်းချက် စာရင်းအသစ်၊ သင်ရွေးထားသော ဘာသာစကား၏ ဘာသာပြန်နှင့် ပန်းချီကားဖိုင်များကို ကျွန်ုပ်တို့၏ ပန်းချီကား ဖြန့်ဝေရာ (museum-art.art-cdn.workers.dev၊ Cloudflare static ဖိုင်များ) မှ ဒေါင်းလုဒ်လုပ်ပါသည်။ ဒေါင်းလုဒ်သာ လုပ်ပြီး သင့်ဒေတာ မည်သည့်တန်ဖိုးမျှ မပို့ပါ။ စာရင်းသွင်းမှု အကြွေစေ့ကို မှန်ကန်သောနေ့တွင် ပေးနိုင်ရန်နှင့် ကြော်ငြာမှ အကြွေစေ့ရရှိသည့် အကြိမ်ရေကို အပတ်စဉ် ရေတွက်ရန် အက်ပ်ကို ဖွင့်သည့်အခါနှင့် အက်ပ်သို့ ပြန်လာသည့်အခါတိုင်း၊ ထိုအချိန်တွင် အချိန်ကို မရရှိခဲ့ပါက အကြွေစေ့ရသော ကြော်ငြာ မဖွင့်မီလေးတွင်လည်း ထိုနေရာတည်းသို့ လက်ရှိအချိန်ကိုသာ မေးသော တောင်းဆိုမှု ပို့ပါသည်။</li>
 <li><strong>ဗားရှင်း စစ်ဆေးခြင်း (Netlify)</strong> — အက်ပ်ဖွင့်သည့်အခါ "လက်ရှိဗားရှင်းကို ဆက်သုံးနိုင်သလား" နှင့် ကြော်ငြာဆက်တင်များ (ကြော်ငြာကို အရေးပေါ် ပိတ်ရသည့်အခါ သုံးသော တန်ဖိုး) ကို ရေးထားသော ဖိုင်ငယ်တစ်ခုကို ဖတ်ပါသည်။ ဖတ်ရုံသာဖြစ်ပြီး သင့်ဒေတာ မည်သည့်တန်ဖိုးမျှ မပို့ပါ။</li>
 <li><strong>အက်ပ် အပ်ဒိတ် စစ်ဆေးခြင်း (Expo)</strong> — အက်ပ်ဖွင့်သည့်အခါ စခရင် အပ်ဒိတ်အသစ် ရှိမရှိကို Expo ၏ အပ်ဒိတ်ဆာဗာထံ မေးပါသည်။ ကိုယ်ရေးအချက်အလက် မပါဝင်ပါ။</li>
 <li><strong>ကြော်ငြာ တောင်းဆိုမှု</strong> — စာရင်းမသွင်းထားသော အသုံးပြုသူများသည် ကြော်ငြာရယူရန် ကြော်ငြာကွန်ရက်နှင့် ချိတ်ဆက်ပါသည် (အပိုင်း 4)။ စာရင်းသွင်းပြီးနောက် အက်ပ်သည် ကြော်ငြာကွန်ရက်နှင့် မချိတ်ဆက်တော့ပါ။</li>
